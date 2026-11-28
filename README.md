@@ -114,6 +114,11 @@ android-flash-tool/
 
 欢迎提交 Issue 与 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，遵守 PEP8，并附上真实设备的测试记录。Bug 反馈请务必填写设备型号、系统版本与错误日志。
 
+## 工具矩阵
+
+- Android 通用刷机工具：本仓库
+- iOS 官方固件刷机工具：[iOS-Flash-Tool](https://github.com/fandai-VIP/iOS-Flash-Tool)
+
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)。

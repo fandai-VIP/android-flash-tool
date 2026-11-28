@@ -114,6 +114,11 @@ This project is provided "as is", without any express or implied warranty. Flash
 
 Issues and pull requests are welcome. Please read [CONTRIBUTING_EN.md](CONTRIBUTING_EN.md), follow PEP8, and include real-device test records. Bug reports must include device model, system version, and the full error log.
 
+## Tool Matrix
+
+- Android flashing tool: this repository
+- iOS official-firmware tool: [iOS-Flash-Tool](https://github.com/fandai-VIP/iOS-Flash-Tool)
+
 ## License
 
 Released under the [MIT License](LICENSE).
