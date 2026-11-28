@@ -1,1 +1,87 @@
-IiIi5pel5b+X57O757uf77ya5rua5Yqo5paH5Lu25pel5b+XICsg5o6n5Yi25Y+w6L6T5Ye6ICsg5LiA6ZSu5a+85Ye66K+K5pat5YyF44CCCgrmiYDmnInmlY/mhJ/mk43kvZzvvIjnoa7orqTjgIHliLflhpnjgIHlm57mu5rvvInpg73kvJrlhpnlhaXml6Xlv5fvvIzkvr/kuo7npL7ljLrlpI3njrDpl67popjjgIIK5pel5b+X5LiN5Lya5Li75Yqo5LiK5Lyg77yM5L+d5oqk55So5oi36ZqQ56eB44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHppcGZpbGUKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBsb2dnaW5nLmhhbmRsZXJzIGltcG9ydCBSb3RhdGluZ0ZpbGVIYW5kbGVyCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgSXRlcmFibGUsIE9wdGlvbmFsCgpmcm9tIC4gaW1wb3J0IHBhdGhzCgpfTE9HR0VSX05BTUUgPSAiYW5kcm9pZF9mbGFzaF90b29sIgpfY29uZmlndXJlZCA9IEZhbHNlCgoKZGVmIHNldHVwX2xvZ2dpbmcobGV2ZWw6IGludCA9IGxvZ2dpbmcuSU5GTykgLT4gbG9nZ2luZy5Mb2dnZXI6CiAgICAiIiLliJ3lp4vljJblhajlsYDml6Xlv5flmajvvIzph43lpI3osIPnlKjlronlhajjgIIiIiIKICAgIGdsb2JhbCBfY29uZmlndXJlZAogICAgbG9nZ2VyID0gbG9nZ2luZy5nZXRMb2dnZXIoX0xPR0dFUl9OQU1FKQogICAgaWYgX2NvbmZpZ3VyZWQ6CiAgICAgICAgcmV0dXJuIGxvZ2dlcgoKICAgIGxvZ2dlci5zZXRMZXZlbChsZXZlbCkKICAgIGxvZ2dlci5wcm9wYWdhdGUgPSBGYWxzZQogICAgcGF0aHMubG9nc19kaXIoKS5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgZm9ybWF0dGVyID0gbG9nZ2luZy5Gb3JtYXR0ZXIoCiAgICAgICAgZm10PSIlKGFzY3RpbWUpcyBbJShsZXZlbG5hbWUpc10gJShuYW1lKXM6ICUobWVzc2FnZSlzIiwKICAgICAgICBkYXRlZm10PSIlWS0lbS0lZCAlSDolTTolUyIsCiAgICApCgogICAgZmlsZV9oYW5kbGVyID0gUm90YXRpbmdGaWxlSGFuZGxlcigKICAgICAgICBwYXRocy5sb2dzX2RpcigpIC8gImFmdC5sb2ciLAogICAgICAgIG1heEJ5dGVzPTUgKiAxMDI0ICogMTAyNCwKICAgICAgICBiYWNrdXBDb3VudD01LAogICAgICAgIGVuY29kaW5nPSJ1dGYtOCIsCiAgICApCiAgICBmaWxlX2hhbmRsZXIuc2V0Rm9ybWF0dGVyKGZvcm1hdHRlcikKICAgIGxvZ2dlci5hZGRIYW5kbGVyKGZpbGVfaGFuZGxlcikKCiAgICBjb25zb2xlX2hhbmRsZXIgPSBsb2dnaW5nLlN0cmVhbUhhbmRsZXIoKQogICAgY29uc29sZV9oYW5kbGVyLnNldEZvcm1hdHRlcihmb3JtYXR0ZXIpCiAgICBjb25zb2xlX2hhbmRsZXIuc2V0TGV2ZWwobG9nZ2luZy5XQVJOSU5HKQogICAgbG9nZ2VyLmFkZEhhbmRsZXIoY29uc29sZV9oYW5kbGVyKQoKICAgIF9jb25maWd1cmVkID0gVHJ1ZQogICAgbG9nZ2VyLmluZm8oIuaXpeW/l+ezu+e7n+W3suWIneWni+WMlu+8jOebruW9le+8miVzIiwgcGF0aHMubG9nc19kaXIoKSkKICAgIHJldHVybiBsb2dnZXIKCgpkZWYgZ2V0X2xvZ2dlcihuYW1lOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gbG9nZ2luZy5Mb2dnZXI6CiAgICAiIiLojrflj5blrZDml6Xlv5flmajjgIIiIiIKICAgIHNldHVwX2xvZ2dpbmcoKQogICAgaWYgbm90IG5hbWU6CiAgICAgICAgcmV0dXJuIGxvZ2dpbmcuZ2V0TG9nZ2VyKF9MT0dHRVJfTkFNRSkKICAgIHJldHVybiBsb2dnaW5nLmdldExvZ2dlcihmIntfTE9HR0VSX05BTUV9LntuYW1lfSIpCgoKZGVmIGV4cG9ydF9kaWFnbm9zdGljcyhvdXRwdXRfcGF0aDogUGF0aCwgZXh0cmFfZmlsZXM6IE9wdGlvbmFsW0l0ZXJhYmxlW1BhdGhdXSA9IE5vbmUpIC0+IFBhdGg6CiAgICAiIiLmiorml6Xlv5fjgIHphY3nva7lj4rpmYTliqDmlofku7bmiZPljIXmiJAgemlw77yM5L6b55So5oi35omL5Yqo5o+Q5LqkIElzc3Vl44CCIiIiCiAgICBzZXR1cF9sb2dnaW5nKCkKICAgIG91dHB1dF9wYXRoID0gUGF0aChvdXRwdXRfcGF0aCkKICAgIG91dHB1dF9wYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgZmlsZXMgPSBbcCBmb3IgcCBpbiBwYXRocy5sb2dzX2RpcigpLmdsb2IoIioubG9nIikgaWYgcC5pc19maWxlKCldCiAgICBjb25maWcgPSBwYXRocy5jb25maWdfcGF0aCgpCiAgICBpZiBjb25maWcuaXNfZmlsZSgpOgogICAgICAgIGZpbGVzLmFwcGVuZChjb25maWcpCiAgICBpZiBleHRyYV9maWxlczoKICAgICAgICBmaWxlcy5leHRlbmQoUGF0aChwKSBmb3IgcCBpbiBleHRyYV9maWxlcyBpZiBQYXRoKHApLmlzX2ZpbGUoKSkKCiAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShvdXRwdXRfcGF0aCwgInciLCB6aXBmaWxlLlpJUF9ERUZMQVRFRCkgYXMgYXJjaGl2ZToKICAgICAgICBmb3IgZmlsZV9wYXRoIGluIGZpbGVzOgogICAgICAgICAgICBhcmNoaXZlLndyaXRlKGZpbGVfcGF0aCwgYXJjbmFtZT1mImRpYWdub3N0aWNzL3tmaWxlX3BhdGgubmFtZX0iKQogICAgICAgIGFyY2hpdmUud3JpdGVzdHIoCiAgICAgICAgICAgICJkaWFnbm9zdGljcy9SRUFETUUudHh0IiwKICAgICAgICAgICAgIkFuZHJvaWQgRmxhc2ggVG9vbCDor4rmlq3ljIXjgILmj5DkuqQgSXNzdWUg5YmN6K+36Ieq6KGM5qOA5p+l5bm25Yig6Zmk6ZqQ56eB5L+h5oGv44CCXG4iCiAgICAgICAgICAgIGYi55Sf5oiQ5pe26Ze077yae2RhdGV0aW1lLm5vdygpLmlzb2Zvcm1hdCh0aW1lc3BlYz0nc2Vjb25kcycpfVxuIiwKICAgICAgICApCiAgICBnZXRfbG9nZ2VyKCJkaWFnbm9zdGljcyIpLmluZm8oIuiviuaWreWMheW3suWvvOWHuu+8miVzIiwgb3V0cHV0X3BhdGgpCiAgICByZXR1cm4gb3V0cHV0X3BhdGgK
+"""日志系统：滚动文件日志 + 控制台输出 + 一键导出诊断包。
+
+所有敏感操作（确认、刷写、回滚）都会写入日志，便于社区复现问题。
+日志不会主动上传，保护用户隐私。
+"""
+
+from __future__ import annotations
+
+import logging
+import zipfile
+from datetime import datetime
+from logging.handlers import RotatingFileHandler
+from pathlib import Path
+from typing import Iterable, Optional
+
+from . import paths
+
+_LOGGER_NAME = "android_flash_tool"
+_configured = False
+
+
+def setup_logging(level: int = logging.INFO) -> logging.Logger:
+    """初始化全局日志器，重复调用安全。"""
+    global _configured
+    logger = logging.getLogger(_LOGGER_NAME)
+    if _configured:
+        return logger
+
+    logger.setLevel(level)
+    logger.propagate = False
+    paths.logs_dir().mkdir(parents=True, exist_ok=True)
+
+    formatter = logging.Formatter(
+        fmt="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+
+    file_handler = RotatingFileHandler(
+        paths.logs_dir() / "aft.log",
+        maxBytes=5 * 1024 * 1024,
+        backupCount=5,
+        encoding="utf-8",
+    )
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
+
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+    console_handler.setLevel(logging.WARNING)
+    logger.addHandler(console_handler)
+
+    _configured = True
+    logger.info(tr("日志系统已初始化，目录：%s"), paths.logs_dir())
+    return logger
+
+
+def get_logger(name: Optional[str] = None) -> logging.Logger:
+    """获取子日志器。"""
+    setup_logging()
+    if not name:
+        return logging.getLogger(_LOGGER_NAME)
+    return logging.getLogger(f"{_LOGGER_NAME}.{name}")
+
+
+def export_diagnostics(output_path: Path, extra_files: Optional[Iterable[Path]] = None) -> Path:
+    """把日志、配置及附加文件打包成 zip，供用户手动提交 Issue。"""
+    setup_logging()
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    files = [p for p in paths.logs_dir().glob("*.log") if p.is_file()]
+    config = paths.config_path()
+    if config.is_file():
+        files.append(config)
+    if extra_files:
+        files.extend(Path(p) for p in extra_files if Path(p).is_file())
+
+    with zipfile.ZipFile(output_path, "w", zipfile.ZIP_DEFLATED) as archive:
+        for file_path in files:
+            archive.write(file_path, arcname=f"diagnostics/{file_path.name}")
+        archive.writestr(
+            "diagnostics/README.txt",
+            tr("Android Flash Tool 诊断包。提交 Issue 前请自行检查并删除隐私信息。\n")
+            + f"生成时间：{datetime.now().isoformat(timespec='seconds')}\n",
+        )
+    get_logger("diagnostics").info(tr("诊断包已导出：%s"), output_path)
+    return output_path

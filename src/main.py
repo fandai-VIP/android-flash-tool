@@ -1,1 +1,45 @@
-IiIiQW5kcm9pZCBGbGFzaCBUb29sIOeoi+W6j+WFpeWPo+OAggoK6L+Q6KGM5pa55byP77yaCiAgICBweXRob24gLW0gc3JjLm1haW4K5oiWCiAgICBweXRob24gc3JjL21haW4ucHkKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKaWYgX19wYWNrYWdlX18gaW4gKE5vbmUsICIiKToKICAgIHN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0pKQogICAgZnJvbSBzcmMudWkubWFpbl93aW5kb3cgaW1wb3J0IE1haW5XaW5kb3cgICMgdHlwZTogaWdub3JlW25vLXJlZGVmXQogICAgZnJvbSBzcmMudXRpbHMgaW1wb3J0IHBhdGhzICAjIHR5cGU6IGlnbm9yZVtuby1yZWRlZl0KZWxzZToKICAgIGZyb20gLnVpLm1haW5fd2luZG93IGltcG9ydCBNYWluV2luZG93CiAgICBmcm9tIC51dGlscyBpbXBvcnQgcGF0aHMKCgpkZWYgbWFpbigpIC0+IGludDoKICAgICIiIuWIneWni+WMlueOr+Wig+W5tuWQr+WKqCBRdCDkuovku7blvqrnjq/jgIIiIiIKICAgIHBhdGhzLmVuc3VyZV9kaXJzKCkKCiAgICBmcm9tIFB5UXQ1LlF0Q29yZSBpbXBvcnQgUXQKICAgIGZyb20gUHlRdDUuUXRXaWRnZXRzIGltcG9ydCBRQXBwbGljYXRpb24KCiAgICBRQXBwbGljYXRpb24uc2V0QXR0cmlidXRlKFF0LkFBX0VuYWJsZUhpZ2hEcGlTY2FsaW5nLCBUcnVlKQogICAgUUFwcGxpY2F0aW9uLnNldEF0dHJpYnV0ZShRdC5BQV9Vc2VIaWdoRHBpUGl4bWFwcywgVHJ1ZSkKCiAgICBhcHAgPSBRQXBwbGljYXRpb24oc3lzLmFyZ3YpCiAgICBhcHAuc2V0QXBwbGljYXRpb25OYW1lKCJBbmRyb2lkIEZsYXNoIFRvb2wiKQogICAgYXBwLnNldE9yZ2FuaXphdGlvbk5hbWUoIk9wZW5Tb3VyY2UiKQoKICAgIHdpbmRvdyA9IE1haW5XaW5kb3coKQogICAgd2luZG93LnNob3coKQogICAgcmV0dXJuIGFwcC5leGVjXygpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+"""Android Flash Tool 程序入口。
+
+运行方式：
+    python -m src.main
+或
+    python src/main.py
+"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from src.ui.main_window import MainWindow  # type: ignore[no-redef]
+    from src.utils import paths  # type: ignore[no-redef]
+    from src.utils import i18n  # type: ignore[no-redef]
+else:
+    from .ui.main_window import MainWindow
+    from .utils import paths
+    from .utils import i18n
+
+
+def main() -> int:
+    """初始化环境并启动 Qt 事件循环。"""
+    paths.ensure_dirs()
+
+    from PyQt5.QtCore import Qt
+    from PyQt5.QtWidgets import QApplication
+
+    QApplication.setAttribute(Qt.AA_EnableHighDpiScaling, True)
+    QApplication.setAttribute(Qt.AA_UseHighDpiPixmaps, True)
+
+    app = QApplication(sys.argv)
+    app.setApplicationName(i18n.tr("Android Flash Tool - 无损刷机工具"))
+    app.setOrganizationName("OpenSource")
+
+    window = MainWindow()
+    window.show()
+    return app.exec_()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

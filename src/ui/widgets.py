@@ -1,1 +1,151 @@
-IiIi5Y+v5aSN55So55WM6Z2i5o6n5Lu25LiO57q/56iL5bel5YW344CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbG9nZ2luZwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IENhbGxhYmxlCgpmcm9tIFB5UXQ1LlF0Q29yZSBpbXBvcnQgUVRocmVhZCwgcHlxdFNpZ25hbApmcm9tIFB5UXQ1LlF0V2lkZ2V0cyBpbXBvcnQgKAogICAgUUZpbGVEaWFsb2csIFFGb3JtTGF5b3V0LCBRR3JvdXBCb3gsIFFIQm94TGF5b3V0LCBRTGFiZWwsCiAgICBRUGxhaW5UZXh0RWRpdCwgUVB1c2hCdXR0b24sIFFWQm94TGF5b3V0LCBRV2lkZ2V0LAopCgpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBleHBvcnRfZGlhZ25vc3RpY3MKCk1PREVfVEVYVCA9IHsKICAgICJhZGIiOiAi5byA5py65qih5byPIChBREIpIiwKICAgICJyZWNvdmVyeSI6ICJSZWNvdmVyeSIsCiAgICAiZmFzdGJvb3QiOiAiRmFzdGJvb3QiLAogICAgImVkbCI6ICLpq5jpgJogOTAwOCAoRURMKSIsCiAgICAidW5rbm93biI6ICLmnKrov57mjqUiLAp9CgoKY2xhc3MgVGFza1dvcmtlcihRVGhyZWFkKToKICAgICIiIuWcqOWQjuWPsOe6v+eoi+aJp+ihjOiAl+aXtuWHveaVsO+8jOmBv+WFjeeVjOmdouWNoeatu+OAgiIiIgoKICAgIHJlc3VsdCA9IHB5cXRTaWduYWwob2JqZWN0KQogICAgZXJyb3IgPSBweXF0U2lnbmFsKHN0cikKICAgIG1lc3NhZ2UgPSBweXF0U2lnbmFsKHN0cikKCiAgICBkZWYgX19pbml0X18oc2VsZiwgZnVuY3Rpb246IENhbGxhYmxlLCAqYXJncywgcGFyZW50PU5vbmUsICoqa3dhcmdzKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuX2Z1bmN0aW9uID0gZnVuY3Rpb24KICAgICAgICBzZWxmLl9hcmdzID0gYXJncwogICAgICAgIHNlbGYuX2t3YXJncyA9IGt3YXJncwoKICAgIGRlZiBydW4oc2VsZikgLT4gTm9uZToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHZhbHVlID0gc2VsZi5fZnVuY3Rpb24oKnNlbGYuX2FyZ3MsICoqc2VsZi5fa3dhcmdzKQogICAgICAgICAgICBzZWxmLnJlc3VsdC5lbWl0KHZhbHVlKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOiAgIyDnu5/kuIDovazmiJDnlYzpnaLlj6/or7vplJnor68KICAgICAgICAgICAgc2VsZi5lcnJvci5lbWl0KGYie3R5cGUoZXhjKS5fX25hbWVfX306IHtleGN9IikKCgpjbGFzcyBRdExvZ0hhbmRsZXIobG9nZ2luZy5IYW5kbGVyKToKICAgICIiIuaKiiBQeXRob24g5pel5b+X6L2s5Y+R5Yiw55WM6Z2i5pel5b+X6Z2i5p2/44CCIiIiCgogICAgbWVzc2FnZSA9IHB5cXRTaWduYWwoc3RyKQoKICAgIGRlZiBlbWl0KHNlbGYsIHJlY29yZDogbG9nZ2luZy5Mb2dSZWNvcmQpIC0+IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBzZWxmLm1lc3NhZ2UuZW1pdChzZWxmLmZvcm1hdChyZWNvcmQpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246ICAjIOeVjOmdoumUgOavgeaXtuW/veeVpQogICAgICAgICAgICBwYXNzCgoKY2xhc3MgTG9nUGFuZShRV2lkZ2V0KToKICAgICIiIuaXpeW/l+aYvuekuiArIOS4gOmUruWvvOWHuuiviuaWreWMheOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBwYXJlbnQ9Tm9uZSkgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKHBhcmVudCkKICAgICAgICBzZWxmLnZpZXcgPSBRUGxhaW5UZXh0RWRpdChzZWxmKQogICAgICAgIHNlbGYudmlldy5zZXRSZWFkT25seShUcnVlKQogICAgICAgIHNlbGYudmlldy5zZXRNYXhpbXVtQmxvY2tDb3VudCgzMDAwKQogICAgICAgIHNlbGYudmlldy5zZXRQbGFjZWhvbGRlclRleHQoIui/kOihjOaXpeW/l+S8muaYvuekuuWcqOi/memHjO+8jOWvvOWHuuiviuaWreWMheWPr+aPkOS6pOWIsCBHaXRIdWIgSXNzdWXjgIIiKQoKICAgICAgICBjbGVhcl9idXR0b24gPSBRUHVzaEJ1dHRvbigi5riF56m65pi+56S6Iiwgc2VsZikKICAgICAgICBjbGVhcl9idXR0b24uY2xpY2tlZC5jb25uZWN0KHNlbGYudmlldy5jbGVhcikKICAgICAgICBleHBvcnRfYnV0dG9uID0gUVB1c2hCdXR0b24oIuWvvOWHuuiviuaWreWMheKApiIsIHNlbGYpCiAgICAgICAgZXhwb3J0X2J1dHRvbi5jbGlja2VkLmNvbm5lY3Qoc2VsZi5fZXhwb3J0KQoKICAgICAgICBhY3Rpb25zID0gUUhCb3hMYXlvdXQoKQogICAgICAgIGFjdGlvbnMuYWRkU3RyZXRjaCgxKQogICAgICAgIGFjdGlvbnMuYWRkV2lkZ2V0KGNsZWFyX2J1dHRvbikKICAgICAgICBhY3Rpb25zLmFkZFdpZGdldChleHBvcnRfYnV0dG9uKQoKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi52aWV3KQogICAgICAgIGxheW91dC5hZGRMYXlvdXQoYWN0aW9ucykKCiAgICBkZWYgYXBwZW5kKHNlbGYsIHRleHQ6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLnZpZXcuYXBwZW5kUGxhaW5UZXh0KHRleHQpCgogICAgZGVmIF9leHBvcnQoc2VsZikgLT4gTm9uZToKICAgICAgICB0YXJnZXQsIF8gPSBRRmlsZURpYWxvZy5nZXRTYXZlRmlsZU5hbWUoCiAgICAgICAgICAgIHNlbGYsICLlr7zlh7ror4rmlq3ljIUiLCAiYWZ0LWRpYWdub3N0aWNzLnppcCIsICJaaXAg5paH5Lu2ICgqLnppcCkiCiAgICAgICAgKQogICAgICAgIGlmIG5vdCB0YXJnZXQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHRyeToKICAgICAgICAgICAgZXhwb3J0X2RpYWdub3N0aWNzKFBhdGgodGFyZ2V0KSkKICAgICAgICAgICAgc2VsZi5hcHBlbmQoZiLor4rmlq3ljIXlt7Llr7zlh7rvvJp7dGFyZ2V0fSIpCiAgICAgICAgZXhjZXB0IE9TRXJyb3IgYXMgZXhjOgogICAgICAgICAgICBzZWxmLmFwcGVuZChmIuiviuaWreWMheWvvOWHuuWksei0pe+8mntleGN9IikKCgpjbGFzcyBEZXZpY2VDYXJkKFFHcm91cEJveCk6CiAgICAiIiLorr7lpIfnirbmgIHljaHniYfjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcGFyZW50PU5vbmUpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXygi6K6+5aSH54q25oCBIiwgcGFyZW50KQogICAgICAgIHNlbGYuX21vZGUgPSBRTGFiZWwoIuacqui/nuaOpSIpCiAgICAgICAgc2VsZi5fc2VyaWFsID0gUUxhYmVsKCItIikKICAgICAgICBzZWxmLl9tb2RlbCA9IFFMYWJlbCgiLSIpCiAgICAgICAgc2VsZi5fY29kZW5hbWUgPSBRTGFiZWwoIi0iKQogICAgICAgIHNlbGYuX2FuZHJvaWQgPSBRTGFiZWwoIi0iKQogICAgICAgIHNlbGYuX2Jvb3Rsb2FkZXIgPSBRTGFiZWwoIi0iKQogICAgICAgIHNlbGYuX2JhdHRlcnkgPSBRTGFiZWwoIi0iKQogICAgICAgIHNlbGYuX3BhcnRpdGlvbnMgPSBRTGFiZWwoIi0iKQoKICAgICAgICBmb3JtID0gUUZvcm1MYXlvdXQoc2VsZikKICAgICAgICBmb3JtLmFkZFJvdygi6L+e5o6l54q25oCBIiwgc2VsZi5fbW9kZSkKICAgICAgICBmb3JtLmFkZFJvdygi6K6+5aSH5Y+3Iiwgc2VsZi5fc2VyaWFsKQogICAgICAgIGZvcm0uYWRkUm93KCLmnLrlnosiLCBzZWxmLl9tb2RlbCkKICAgICAgICBmb3JtLmFkZFJvdygi5Luj5Y+3Iiwgc2VsZi5fY29kZW5hbWUpCiAgICAgICAgZm9ybS5hZGRSb3coIuWuieWNk+eJiOacrCIsIHNlbGYuX2FuZHJvaWQpCiAgICAgICAgZm9ybS5hZGRSb3coIkJMIOmUgeeKtuaAgSIsIHNlbGYuX2Jvb3Rsb2FkZXIpCiAgICAgICAgZm9ybS5hZGRSb3coIueUtemHjyIsIHNlbGYuX2JhdHRlcnkpCiAgICAgICAgZm9ybS5hZGRSb3coIuWIhuWMuuaVsOmHjyIsIHNlbGYuX3BhcnRpdGlvbnMpCgogICAgZGVmIHNldF9kZXZpY2Uoc2VsZiwgaW5mbykgLT4gTm9uZToKICAgICAgICAiIiJpbmZvIOS4uiBEZXZpY2VJbmZvIOWunuS+i+OAgiIiIgogICAgICAgIHNlbGYuX21vZGUuc2V0VGV4dChNT0RFX1RFWFQuZ2V0KGluZm8ubW9kZSwgaW5mby5tb2RlKSkKICAgICAgICBzZWxmLl9zZXJpYWwuc2V0VGV4dChpbmZvLnNlcmlhbCBvciAiLSIpCiAgICAgICAgc2VsZi5fbW9kZWwuc2V0VGV4dChpbmZvLm1vZGVsIG9yICItIikKICAgICAgICBzZWxmLl9jb2RlbmFtZS5zZXRUZXh0KGluZm8uY29kZW5hbWUgb3IgIi0iKQogICAgICAgIHNlbGYuX2FuZHJvaWQuc2V0VGV4dChpbmZvLmFuZHJvaWRfdmVyc2lvbiBvciAiLSIpCiAgICAgICAgaWYgaW5mby5ib290bG9hZGVyX2xvY2tlZCBpcyBOb25lOgogICAgICAgICAgICBzZWxmLl9ib290bG9hZGVyLnNldFRleHQoIuacquefpSIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgc2VsZi5fYm9vdGxvYWRlci5zZXRUZXh0KCLlt7LplIHlrpoiIGlmIGluZm8uYm9vdGxvYWRlcl9sb2NrZWQgZWxzZSAi5bey6Kej6ZSBIikKICAgICAgICBpZiBpbmZvLmJhdHRlcnkgaXMgTm9uZToKICAgICAgICAgICAgc2VsZi5fYmF0dGVyeS5zZXRUZXh0KCLmnKrnn6UiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHN1ZmZpeCA9ICLvvIjlhYXnlLXkuK3vvIkiIGlmIGluZm8uY2hhcmdpbmcgZWxzZSAiIgogICAgICAgICAgICBzZWxmLl9iYXR0ZXJ5LnNldFRleHQoZiJ7aW5mby5iYXR0ZXJ5fSUge3N1ZmZpeH0iKQogICAgICAgIHNlbGYuX3BhcnRpdGlvbnMuc2V0VGV4dChzdHIobGVuKGluZm8ucGFydGl0aW9ucykpKQoKCmNsYXNzIFNlY3Rpb25UaXRsZShRTGFiZWwpOgogICAgIiIi6L276YeP5YiG57uE5qCH6aKY44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHRleHQ6IHN0ciwgcGFyZW50PU5vbmUpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhmIjxiPnt0ZXh0fTwvYj4iLCBwYXJlbnQpCiAgICAgICAgc2VsZi5zZXRTdHlsZVNoZWV0KCJwYWRkaW5nOiA2cHggMHB4IDJweCAwcHg7IikK
+"""可复用界面控件与线程工具。"""
+
+from __future__ import annotations
+
+import logging
+from pathlib import Path
+from typing import Callable
+
+from PyQt5.QtCore import QThread, pyqtSignal
+from PyQt5.QtWidgets import (
+    QFileDialog, QFormLayout, QGroupBox, QHBoxLayout, QLabel,
+    QPlainTextEdit, QPushButton, QVBoxLayout, QWidget,
+)
+
+from ..utils.logger import export_diagnostics
+from ..utils.i18n import tr
+
+def mode_text(mode: str) -> str:
+    """设备模式显示名；每次调用时按当前语言翻译。"""
+    mapping = {
+        "adb": tr("开机模式 (ADB)"),
+        "recovery": tr("Recovery"),
+        "fastboot": tr("Fastboot"),
+        "edl": tr("高通 9008 (EDL)"),
+        "unknown": tr("未连接"),
+    }
+    return mapping.get(mode, mode)
+
+
+class TaskWorker(QThread):
+    """在后台线程执行耗时函数，避免界面卡死。"""
+
+    result = pyqtSignal(object)
+    error = pyqtSignal(str)
+    message = pyqtSignal(str)
+
+    def __init__(self, function: Callable, *args, parent=None, **kwargs) -> None:
+        super().__init__(parent)
+        self._function = function
+        self._args = args
+        self._kwargs = kwargs
+
+    def run(self) -> None:
+        try:
+            value = self._function(*self._args, **self._kwargs)
+            self.result.emit(value)
+        except Exception as exc:  # 统一转成界面可读错误
+            self.error.emit(f"{type(exc).__name__}: {exc}")
+
+
+class QtLogHandler(logging.Handler):
+    """把 Python 日志转发到界面日志面板。"""
+
+    message = pyqtSignal(str)
+
+    def emit(self, record: logging.LogRecord) -> None:
+        try:
+            self.message.emit(self.format(record))
+        except Exception:  # 界面销毁时忽略
+            pass
+
+
+class LogPane(QWidget):
+    """日志显示 + 一键导出诊断包。"""
+
+    def __init__(self, parent=None) -> None:
+        super().__init__(parent)
+        self.view = QPlainTextEdit(self)
+        self.view.setReadOnly(True)
+        self.view.setMaximumBlockCount(3000)
+        self.view.setPlaceholderText(tr("运行日志会显示在这里，导出诊断包可提交到 GitHub Issue。"))
+
+        clear_button = QPushButton(tr("清空显示"), self)
+        clear_button.clicked.connect(self.view.clear)
+        export_button = QPushButton(tr("导出诊断包…"), self)
+        export_button.clicked.connect(self._export)
+
+        actions = QHBoxLayout()
+        actions.addStretch(1)
+        actions.addWidget(clear_button)
+        actions.addWidget(export_button)
+
+        layout = QVBoxLayout(self)
+        layout.addWidget(self.view)
+        layout.addLayout(actions)
+
+    def append(self, text: str) -> None:
+        self.view.appendPlainText(text)
+
+    def _export(self) -> None:
+        target, _ = QFileDialog.getSaveFileName(
+            self, tr("导出诊断包"), "aft-diagnostics.zip", tr("Zip 文件 (*.zip)")
+        )
+        if not target:
+            return
+        try:
+            export_diagnostics(Path(target))
+            self.append(f"诊断包已导出：{target}")
+        except OSError as exc:
+            self.append(f"诊断包导出失败：{exc}")
+
+
+class DeviceCard(QGroupBox):
+    """设备状态卡片。"""
+
+    def __init__(self, parent=None) -> None:
+        super().__init__(tr("设备状态"), parent)
+        self._mode = QLabel(tr("未连接"))
+        self._serial = QLabel("-")
+        self._model = QLabel("-")
+        self._codename = QLabel("-")
+        self._android = QLabel("-")
+        self._bootloader = QLabel("-")
+        self._battery = QLabel("-")
+        self._partitions = QLabel("-")
+
+        form = QFormLayout(self)
+        form.addRow(tr("连接状态"), self._mode)
+        form.addRow(tr("设备号"), self._serial)
+        form.addRow(tr("机型"), self._model)
+        form.addRow(tr("代号"), self._codename)
+        form.addRow(tr("安卓版本"), self._android)
+        form.addRow(tr("BL 锁状态"), self._bootloader)
+        form.addRow(tr("电量"), self._battery)
+        form.addRow(tr("分区数量"), self._partitions)
+
+    def set_device(self, info) -> None:
+        """info 为 DeviceInfo 实例。"""
+        self._mode.setText(mode_text(info.mode))
+        self._serial.setText(info.serial or "-")
+        self._model.setText(info.model or "-")
+        self._codename.setText(info.codename or "-")
+        self._android.setText(info.android_version or "-")
+        if info.bootloader_locked is None:
+            self._bootloader.setText(tr("未知"))
+        else:
+            self._bootloader.setText(tr("已锁定") if info.bootloader_locked else tr("已解锁"))
+        if info.battery is None:
+            self._battery.setText(tr("未知"))
+        else:
+            suffix = tr("（充电中）") if info.charging else ""
+            self._battery.setText(f"{info.battery}% {suffix}")
+        self._partitions.setText(str(len(info.partitions)))
+
+
+class SectionTitle(QLabel):
+    """轻量分组标题。"""
+
+    def __init__(self, text: str, parent=None) -> None:
+        super().__init__(f"<b>{text}</b>", parent)
+        self.setStyleSheet("padding: 6px 0px 2px 0px;")

@@ -1,1 +1,294 @@
-IiIi5Y+M5qih5byP5Yi35py65byV5pOO77ya5Y6f5a2Q5YyW5Yi35YaZICsg5pat54K557ut5Yi3ICsg5aSx6LSl5Zue5rua44CCCgrorr7orqHopoHngrnvvJoKLSDmr4/kuKrliIbljLrmmK/kuIDkuKrljp/lrZDku7vliqHvvIzmiJDlip/miY3lhpnmo4Dmn6XngrnvvJvlpLHotKXnq4vljbPmmoLlgZzogIzkuI3mmK/nu6fnu63noazliLfjgIIKLSDmo4Dmn6Xngrnkv53lrZjlrozmlbTku7vliqHooajkuI7plZzlg4/ot6/lvoTvvIzph43ov57orr7lpIflkI7lj6/ljp/moLfnu63liLfjgIIKLSDmiYDmnInliLflhpnpg73nu4/ov4cgU2FmZXR5R3VhcmQg6YCQ6aG556Gu6K6k77yM5byV5pOO5pys6Lqr5LiN5YW35aSH6Z2Z6buY5Yi35YaZ6IO95Yqb44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgRGljdCwgTGlzdCwgT3B0aW9uYWwKCmZyb20gLi51dGlscyBpbXBvcnQgY2hlY2tzdW0sIHBhdGhzCmZyb20gLi51dGlscy5jb25maWcgaW1wb3J0IENvbmZpZwpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCmZyb20gLmJhY2t1cCBpbXBvcnQgQmFja3VwTWFuYWdlcgpmcm9tIC5kZXZpY2UgaW1wb3J0IERldmljZUluZm8KZnJvbSAuZmFzdGJvb3QgaW1wb3J0IEZhc3Rib290V3JhcHBlcgpmcm9tIC5maXJtd2FyZSBpbXBvcnQgRmlybXdhcmVJbmZvCmZyb20gLnNhZmV0eSBpbXBvcnQgU2FmZXR5R3VhcmQKCmxvZyA9IGdldF9sb2dnZXIoImZsYXNoIikKClNBRkVfUEFSVElUSU9OUyA9IHsKICAgICJib290IiwgImluaXRfYm9vdCIsICJyZWNvdmVyeSIsICJ2ZW5kb3JfYm9vdCIsICJ2Ym1ldGEiLCAidmJtZXRhX3N5c3RlbSIsCiAgICAidmJtZXRhX3ZlbmRvciIsICJkdGJvIiwgInN5c3RlbSIsICJzeXN0ZW1fZXh0IiwgInByb2R1Y3QiLCAidmVuZG9yIiwgIm9kbSIsCn0KREFOR0VST1VTX1BBUlRJVElPTlMgPSB7CiAgICAiZWZzIiwgIm1vZGVtIiwgInBlcnNpc3QiLCAibnZkYXRhIiwgImZycCIsICJudnJhbSIsICJmc2ciLCAibWZnIiwKICAgICJwYXJ0aXRpb24iLCAiZ3B0IiwgIm1pc2MiLCAibWV0YWRhdGEiLAp9Cl9QQVJUSVRJT05fUkUgPSByZS5jb21waWxlKHIiXlthLXpBLVpdW2EtekEtWjAtOV8uLV17MCw2M30kIikKU1RBVFVTX0RPTkUgPSAiZG9uZSIKU1RBVFVTX0ZBSUxFRCA9ICJmYWlsZWQiClNUQVRVU19QRU5ESU5HID0gInBlbmRpbmciCgoKY2xhc3MgRmxhc2hFcnJvcihSdW50aW1lRXJyb3IpOgogICAgIiIi5Yi35py65rWB56iL5byC5bi444CCIiIiCgoKQGRhdGFjbGFzcwpjbGFzcyBGbGFzaFRhc2s6CiAgICAiIiLljZXkuKrljp/lrZDliLflhpnku7vliqHjgIIiIiIKCiAgICBwYXJ0aXRpb246IHN0cgogICAgaW1hZ2U6IHN0cgogICAgYWN0aW9uOiBzdHIgPSAiZmxhc2giCiAgICByaXNrOiBzdHIgPSAibm9ybWFsIgogICAgc3RhdHVzOiBzdHIgPSBTVEFUVVNfUEVORElORwogICAgc2hhMjU2OiBzdHIgPSAiIgoKICAgIGRlZiB0b19kaWN0KHNlbGYpIC0+IERpY3Rbc3RyLCBzdHJdOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJwYXJ0aXRpb24iOiBzZWxmLnBhcnRpdGlvbiwKICAgICAgICAgICAgImltYWdlIjogc2VsZi5pbWFnZSwKICAgICAgICAgICAgImFjdGlvbiI6IHNlbGYuYWN0aW9uLAogICAgICAgICAgICAicmlzayI6IHNlbGYucmlzaywKICAgICAgICAgICAgInN0YXR1cyI6IHNlbGYuc3RhdHVzLAogICAgICAgICAgICAic2hhMjU2Ijogc2VsZi5zaGEyNTYsCiAgICAgICAgfQoKICAgIEBjbGFzc21ldGhvZAogICAgZGVmIGZyb21fZGljdChjbHMsIGRhdGE6IERpY3Rbc3RyLCBzdHJdKSAtPiAiRmxhc2hUYXNrIjoKICAgICAgICByZXR1cm4gY2xzKCoqe2tleTogZGF0YS5nZXQoa2V5LCAiIikgZm9yIGtleSBpbgogICAgICAgICAgICAgICAgICAgICAgKCJwYXJ0aXRpb24iLCAiaW1hZ2UiLCAiYWN0aW9uIiwgInJpc2siLCAic3RhdHVzIiwgInNoYTI1NiIpfSkKCgpAZGF0YWNsYXNzCmNsYXNzIEZsYXNoUGxhbjoKICAgICIiIuS4gOasoeWIt+acuuS7u+WKoeihqOOAgiIiIgoKICAgIHBsYW5faWQ6IHN0cgogICAgc291cmNlOiBzdHIKICAgIHRhc2tzOiBMaXN0W0ZsYXNoVGFza10gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGNyZWF0ZWRfYXQ6IHN0ciA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1sYW1iZGE6IGRhdGV0aW1lLm5vdygpLmlzb2Zvcm1hdCh0aW1lc3BlYz0ic2Vjb25kcyIpKQogICAgc3RhdHVzOiBzdHIgPSBTVEFUVVNfUEVORElORwoKICAgIGRlZiB0b19kaWN0KHNlbGYpIC0+IERpY3Rbc3RyLCBvYmplY3RdOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJwbGFuX2lkIjogc2VsZi5wbGFuX2lkLAogICAgICAgICAgICAic291cmNlIjogc2VsZi5zb3VyY2UsCiAgICAgICAgICAgICJjcmVhdGVkX2F0Ijogc2VsZi5jcmVhdGVkX2F0LAogICAgICAgICAgICAic3RhdHVzIjogc2VsZi5zdGF0dXMsCiAgICAgICAgICAgICJ0YXNrcyI6IFt0YXNrLnRvX2RpY3QoKSBmb3IgdGFzayBpbiBzZWxmLnRhc2tzXSwKICAgICAgICB9CgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgZnJvbV9kaWN0KGNscywgZGF0YTogRGljdFtzdHIsIG9iamVjdF0pIC0+ICJGbGFzaFBsYW4iOgogICAgICAgIHJldHVybiBjbHMoCiAgICAgICAgICAgIHBsYW5faWQ9c3RyKGRhdGEuZ2V0KCJwbGFuX2lkIiwgIiIpKSwKICAgICAgICAgICAgc291cmNlPXN0cihkYXRhLmdldCgic291cmNlIiwgIiIpKSwKICAgICAgICAgICAgY3JlYXRlZF9hdD1zdHIoZGF0YS5nZXQoImNyZWF0ZWRfYXQiLCAiIikpLAogICAgICAgICAgICBzdGF0dXM9c3RyKGRhdGEuZ2V0KCJzdGF0dXMiLCBTVEFUVVNfUEVORElORykpLAogICAgICAgICAgICB0YXNrcz1bRmxhc2hUYXNrLmZyb21fZGljdChpdGVtKSBmb3IgaXRlbSBpbiBkYXRhLmdldCgidGFza3MiLCBbXSldLCAgIyB0eXBlOiBpZ25vcmVbYXJnLXR5cGVdCiAgICAgICAgKQoKCmNsYXNzIEZsYXNoRW5naW5lOgogICAgIiIi5Yi35py65omn6KGM5Zmo44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGZhc3Rib290OiBPcHRpb25hbFtGYXN0Ym9vdFdyYXBwZXJdID0gTm9uZSwKICAgICAgICAgICAgICAgICBndWFyZDogT3B0aW9uYWxbU2FmZXR5R3VhcmRdID0gTm9uZSwKICAgICAgICAgICAgICAgICBjb25maWc6IE9wdGlvbmFsW0NvbmZpZ10gPSBOb25lLAogICAgICAgICAgICAgICAgIGJhY2t1cF9tYW5hZ2VyOiBPcHRpb25hbFtCYWNrdXBNYW5hZ2VyXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5mYXN0Ym9vdCA9IGZhc3Rib290IG9yIEZhc3Rib290V3JhcHBlcigpCiAgICAgICAgc2VsZi5ndWFyZCA9IGd1YXJkIG9yIFNhZmV0eUd1YXJkKCkKICAgICAgICBzZWxmLmNvbmZpZyA9IGNvbmZpZyBvciBDb25maWcoKQogICAgICAgIHNlbGYuYmFja3VwcyA9IGJhY2t1cF9tYW5hZ2VyIG9yIEJhY2t1cE1hbmFnZXIoKQogICAgICAgIHNlbGYuY3VycmVudF9wbGFuOiBPcHRpb25hbFtGbGFzaFBsYW5dID0gTm9uZQogICAgICAgIHNlbGYuYWJvcnRlZCA9IEZhbHNlCgogICAgIyAtLS0tLS0tLS0tIOiuoeWIkuaehOW7uiAtLS0tLS0tLS0tCgogICAgZGVmIGJ1aWxkX3BsYW4oc2VsZiwgaW5mbzogRmlybXdhcmVJbmZvLCBkZXZpY2U6IERldmljZUluZm8sCiAgICAgICAgICAgICAgICAgICBzZWxlY3RlZDogT3B0aW9uYWxbTGlzdFtzdHJdXSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICBtb2RlOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gRmxhc2hQbGFuOgogICAgICAgICIiIuagueaNruWbuuS7tuS4juiuvuWkh+eUn+aIkOS7u+WKoeihqOOAgiIiIgogICAgICAgIGN1cnJlbnRfbW9kZSA9IG1vZGUgb3Igc2VsZi5jb25maWcuZ2V0KCJtb2RlIiwgImJlZ2lubmVyIikKICAgICAgICBpZiBub3QgaW5mby5maWxlczoKICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcigi5Zu65Lu25bCa5pyq6Kej5Y6L77yM5peg5rOV55Sf5oiQ5Yi35py66K6h5YiSIikKICAgICAgICBpZiBkZXZpY2UubW9kZSAhPSAiZmFzdGJvb3QiOgogICAgICAgICAgICByYWlzZSBGbGFzaEVycm9yKCLliLfmnLrliY3or7flhYjlsIborr7lpIfph43lkK/liLAgRmFzdGJvb3Qg5qih5byPIikKCiAgICAgICAgc2VsZWN0ZWRfc2V0ID0ge25hbWUubG93ZXIoKSBmb3IgbmFtZSBpbiBzZWxlY3RlZH0gaWYgc2VsZWN0ZWQgZWxzZSBOb25lCiAgICAgICAgdGFza3M6IExpc3RbRmxhc2hUYXNrXSA9IFtdCiAgICAgICAgZm9yIGZpbGVfcGF0aCBpbiBpbmZvLmZpbGVzOgogICAgICAgICAgICBmaWxlX3BhdGggPSBQYXRoKGZpbGVfcGF0aCkKICAgICAgICAgICAgcGFydGl0aW9uID0gZmlsZV9wYXRoLnN0ZW0ubG93ZXIoKQogICAgICAgICAgICBpZiBub3QgX1BBUlRJVElPTl9SRS5tYXRjaChwYXJ0aXRpb24pOgogICAgICAgICAgICAgICAgbG9nLndhcm5pbmcoIui3s+i/h+aXoOazleivhuWIq+eahOmVnOWDj++8miVzIiwgZmlsZV9wYXRoLm5hbWUpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBzZWxlY3RlZF9zZXQgYW5kIHBhcnRpdGlvbiBub3QgaW4gc2VsZWN0ZWRfc2V0OgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgcGFydGl0aW9uIGluIERBTkdFUk9VU19QQVJUSVRJT05TOgogICAgICAgICAgICAgICAgaWYgY3VycmVudF9tb2RlID09ICJiZWdpbm5lciI6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcihmIuaWsOaJi+aooeW8j+emgeatouWIt+WGmemrmOmjjumZqeWIhuWMuu+8mntwYXJ0aXRpb259IikKICAgICAgICAgICAgICAgIHJpc2sgPSAiaGlnaCIKICAgICAgICAgICAgZWxpZiBwYXJ0aXRpb24gaW4gU0FGRV9QQVJUSVRJT05TOgogICAgICAgICAgICAgICAgcmlzayA9ICJub3JtYWwiCiAgICAgICAgICAgIGVsaWYgY3VycmVudF9tb2RlID09ICJiZWdpbm5lciI6CiAgICAgICAgICAgICAgICByYWlzZSBGbGFzaEVycm9yKGYi5paw5omL5qih5byP5LiN5pSv5oyB5pyq55+l5YiG5Yy677yae3BhcnRpdGlvbn0iKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcmlzayA9ICJoaWdoIgoKICAgICAgICAgICAgZGlnZXN0ID0gY2hlY2tzdW0uaGFzaF9maWxlKGZpbGVfcGF0aCwgInNoYTI1NiIpIGlmIGZpbGVfcGF0aC5pc19maWxlKCkgZWxzZSAiIgogICAgICAgICAgICB0YXNrcy5hcHBlbmQoRmxhc2hUYXNrKHBhcnRpdGlvbj1wYXJ0aXRpb24sIGltYWdlPXN0cihmaWxlX3BhdGgpLCByaXNrPXJpc2ssIHNoYTI1Nj1kaWdlc3QpKQoKICAgICAgICBpZiBub3QgdGFza3M6CiAgICAgICAgICAgIHJhaXNlIEZsYXNoRXJyb3IoIuWIt+acuuiuoeWIkuS4uuepuu+8jOivt+ajgOafpeWbuuS7tuaIluWIhuWMuumAieaLqSIpCgogICAgICAgIHBsYW4gPSBGbGFzaFBsYW4oCiAgICAgICAgICAgIHBsYW5faWQ9ZiJ7ZGF0ZXRpbWUubm93KCk6JVklbSVkXyVIJU0lU31fe3JlLnN1YihyJ1teQS1aYS16MC05Xy1dJywgJ18nLCBkZXZpY2UuY29kZW5hbWUgb3IgJ2RldmljZScpfSIsCiAgICAgICAgICAgIHNvdXJjZT1zdHIoaW5mby5wYXRoKSwKICAgICAgICAgICAgdGFza3M9dGFza3MsCiAgICAgICAgKQogICAgICAgIGxvZy5pbmZvKCLliLfmnLrorqHliJLlt7LnlJ/miJDvvJolZCDkuKrku7vliqHvvIzmqKHlvI89JXMiLCBsZW4odGFza3MpLCBjdXJyZW50X21vZGUpCiAgICAgICAgcmV0dXJuIHBsYW4KCiAgICAjIC0tLS0tLS0tLS0g5qOA5p+l54K5IC0tLS0tLS0tLS0KCiAgICBkZWYgX2NoZWNrcG9pbnRfcGF0aChzZWxmLCBwbGFuX2lkOiBzdHIpIC0+IFBhdGg6CiAgICAgICAgcmV0dXJuIHBhdGhzLmNoZWNrcG9pbnRzX2RpcigpIC8gZiJ7cGxhbl9pZH0uanNvbiIKCiAgICBkZWYgc2F2ZV9jaGVja3BvaW50KHNlbGYsIHBsYW46IEZsYXNoUGxhbikgLT4gTm9uZToKICAgICAgICBwYXRoID0gc2VsZi5fY2hlY2twb2ludF9wYXRoKHBsYW4ucGxhbl9pZCkKICAgICAgICBwYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgcGF0aC53cml0ZV90ZXh0KGpzb24uZHVtcHMocGxhbi50b19kaWN0KCksIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpLCBlbmNvZGluZz0idXRmLTgiKQogICAgICAgIGxvZy5kZWJ1Zygi5qOA5p+l54K55bey5L+d5a2Y77yaJXMiLCBwYXRoKQoKICAgIGRlZiBsb2FkX2NoZWNrcG9pbnQoc2VsZiwgcGxhbl9pZDogc3RyKSAtPiBGbGFzaFBsYW46CiAgICAgICAgcGF0aCA9IHNlbGYuX2NoZWNrcG9pbnRfcGF0aChwbGFuX2lkKQogICAgICAgIGlmIG5vdCBwYXRoLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcihmIuajgOafpeeCueS4jeWtmOWcqO+8mntwYXRofSIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gRmxhc2hQbGFuLmZyb21fZGljdChqc29uLmxvYWRzKHBhdGgucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKSkKICAgICAgICBleGNlcHQgKE9TRXJyb3IsIGpzb24uSlNPTkRlY29kZUVycm9yLCBUeXBlRXJyb3IpIGFzIGV4YzoKICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcihmIuajgOafpeeCueaNn+Wdj++8mntleGN9IikgZnJvbSBleGMKCiAgICBkZWYgbGlzdF9jaGVja3BvaW50cyhzZWxmKSAtPiBMaXN0W0ZsYXNoUGxhbl06CiAgICAgICAgZGlyZWN0b3J5ID0gcGF0aHMuY2hlY2twb2ludHNfZGlyKCkKICAgICAgICBpZiBub3QgZGlyZWN0b3J5LmlzX2RpcigpOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICBwbGFuczogTGlzdFtGbGFzaFBsYW5dID0gW10KICAgICAgICBmb3IgcGF0aCBpbiBzb3J0ZWQoZGlyZWN0b3J5Lmdsb2IoIiouanNvbiIpKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcGxhbnMuYXBwZW5kKHNlbGYubG9hZF9jaGVja3BvaW50KHBhdGguc3RlbSkpCiAgICAgICAgICAgIGV4Y2VwdCBGbGFzaEVycm9yOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICByZXR1cm4gcGxhbnMKCiAgICAjIC0tLS0tLS0tLS0g5omn6KGMIC0tLS0tLS0tLS0KCiAgICBkZWYgZXhlY3V0ZShzZWxmLCBwbGFuOiBGbGFzaFBsYW4sIGRldmljZTogRGV2aWNlSW5mbywKICAgICAgICAgICAgICAgIHByb2dyZXNzX2NiOiBPcHRpb25hbFtDYWxsYWJsZVtbRmxhc2hUYXNrLCBpbnQsIGludF0sIE5vbmVdXSA9IE5vbmUsCiAgICAgICAgICAgICAgICBwYXVzZV9jYjogT3B0aW9uYWxbQ2FsbGFibGVbW3N0cl0sIE5vbmVdXSA9IE5vbmUpIC0+IGJvb2w6CiAgICAgICAgIiIi5oyJ6K6h5YiS6YCQ6aG55Yi35YaZ77yb5Lu75LiA5aSx6LSl56uL5Y2z5pqC5YGc5bm25L+d55WZ5qOA5p+l54K544CCIiIiCiAgICAgICAgaWYgZGV2aWNlLm1vZGUgIT0gImZhc3Rib290IjoKICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcigi6K6+5aSH5b+F6aG75aSE5LqOIEZhc3Rib290IOaooeW8j+aJjeiDveWIt+acuiIpCiAgICAgICAgc2VsZi5jdXJyZW50X3BsYW4gPSBwbGFuCiAgICAgICAgc2VsZi5hYm9ydGVkID0gRmFsc2UKICAgICAgICB0b3RhbCA9IGxlbihwbGFuLnRhc2tzKQoKICAgICAgICBmb3IgaW5kZXgsIHRhc2sgaW4gZW51bWVyYXRlKHBsYW4udGFza3MpOgogICAgICAgICAgICBpZiBzZWxmLmFib3J0ZWQ6CiAgICAgICAgICAgICAgICBsb2cud2FybmluZygi55So5oi35Lit5q2i5Yi35py677yM5bey5L+d55WZ5qOA5p+l54K5IikKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgICAgICBpZiB0YXNrLnN0YXR1cyA9PSBTVEFUVVNfRE9ORToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIHByb2dyZXNzX2NiOgogICAgICAgICAgICAgICAgcHJvZ3Jlc3NfY2IodGFzaywgaW5kZXggKyAxLCB0b3RhbCkKCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHNlbGYuX2V4ZWN1dGVfdGFzayh0YXNrLCBkZXZpY2UpCiAgICAgICAgICAgIGV4Y2VwdCBGbGFzaEVycm9yIGFzIGV4YzoKICAgICAgICAgICAgICAgIHRhc2suc3RhdHVzID0gU1RBVFVTX0ZBSUxFRAogICAgICAgICAgICAgICAgcGxhbi5zdGF0dXMgPSAicGF1c2VkIgogICAgICAgICAgICAgICAgc2VsZi5zYXZlX2NoZWNrcG9pbnQocGxhbikKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSAoCiAgICAgICAgICAgICAgICAgICAgZiLnrKwge2luZGV4ICsgMX0ve3RvdGFsfSDmraXlpLHotKXvvJp7dGFzay5wYXJ0aXRpb259XG57ZXhjfVxuXG4iCiAgICAgICAgICAgICAgICAgICAgIuWIt+acuuW3suaaguWBnO+8jOacquWIt+WGmeeahOWIhuWMuuS/neaMgeWOn+eKtuOAglxuIgogICAgICAgICAgICAgICAgICAgICLor7fmo4Dmn6UgVVNCIOi/nuaOpeWQjumAieaLqeOAjOe7reWIt+OAje+8jOaIluS9v+eUqOWkh+S7veaJp+ihjOWbnua7muOAgiIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGxvZy5lcnJvcihtZXNzYWdlKQogICAgICAgICAgICAgICAgaWYgcGF1c2VfY2I6CiAgICAgICAgICAgICAgICAgICAgcGF1c2VfY2IobWVzc2FnZSkKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQoKICAgICAgICAgICAgdGFzay5zdGF0dXMgPSBTVEFUVVNfRE9ORQogICAgICAgICAgICBzZWxmLnNhdmVfY2hlY2twb2ludChwbGFuKQoKICAgICAgICBwbGFuLnN0YXR1cyA9ICJjb21wbGV0ZWQiCiAgICAgICAgc2VsZi5zYXZlX2NoZWNrcG9pbnQocGxhbikKICAgICAgICBsb2cuaW5mbygi5Yi35py66K6h5YiS5a6M5oiQ77yaJXMiLCBwbGFuLnBsYW5faWQpCiAgICAgICAgcmV0dXJuIFRydWUKCiAgICBkZWYgX2V4ZWN1dGVfdGFzayhzZWxmLCB0YXNrOiBGbGFzaFRhc2ssIGRldmljZTogRGV2aWNlSW5mbykgLT4gTm9uZToKICAgICAgICBpbWFnZSA9IFBhdGgodGFzay5pbWFnZSkKICAgICAgICBpZiBub3QgaW1hZ2UuaXNfZmlsZSgpOgogICAgICAgICAgICByYWlzZSBGbGFzaEVycm9yKGYi6ZWc5YOP5paH5Lu25LiN5a2Y5Zyo77yae2ltYWdlfSIpCiAgICAgICAgaWYgdGFzay5zaGEyNTYgYW5kIGNoZWNrc3VtLmhhc2hfZmlsZShpbWFnZSwgInNoYTI1NiIpICE9IHRhc2suc2hhMjU2OgogICAgICAgICAgICByYWlzZSBGbGFzaEVycm9yKGYi6ZWc5YOP5Zyo5omn6KGM5YmN5Y+R55Sf5Y+Y5YyW77yae2ltYWdlLm5hbWV9IikKCiAgICAgICAgaWYgdGFzay5yaXNrID09ICJoaWdoIjoKICAgICAgICAgICAgaWYgbm90IHNlbGYuZ3VhcmQuY29uZmlybV9kYW5nZXJvdXMoCiAgICAgICAgICAgICAgICBmIuWIt+WGmemrmOmjjumZqeWIhuWMuiB7dGFzay5wYXJ0aXRpb259IiwKICAgICAgICAgICAgICAgIGYi6K+l5YiG5Yy65YyF5ZCr6K6+5aSH6Lqr5Lu944CB5qCh5YeG5oiW5byV5a+85pWw5o2u77yM5Yi36ZSZ5bCG5a+86Ie06K6+5aSH5peg5rOV5oGi5aSN44CC6ZWc5YOP77yae2ltYWdlLm5hbWV9IiwKICAgICAgICAgICAgKToKICAgICAgICAgICAgICAgIHJhaXNlIEZsYXNoRXJyb3IoIueUqOaIt+aLkue7nemrmOmjjumZqeWIhuWMuuehruiupCIpCiAgICAgICAgaWYgbm90IHNlbGYuZ3VhcmQuY29uZmlybV9mbGFzaCh0YXNrLnBhcnRpdGlvbiwgaW1hZ2UubmFtZSk6CiAgICAgICAgICAgIHJhaXNlIEZsYXNoRXJyb3IoIueUqOaIt+aLkue7neWIt+WGmeehruiupCIpCgogICAgICAgIHJlc3VsdCA9IHNlbGYuZmFzdGJvb3QuZmxhc2godGFzay5wYXJ0aXRpb24sIGltYWdlLCBkZXZpY2Uuc2VyaWFsKQogICAgICAgIGlmIG5vdCByZXN1bHQub2s6CiAgICAgICAgICAgIHJhaXNlIEZsYXNoRXJyb3IocmVzdWx0LmVycm9yIG9yIHJlc3VsdC5maXJzdF9saW5lKCkgb3IgImZhc3Rib290IOi/lOWbnuWksei0pSIpCiAgICAgICAgbG9nLmluZm8oIuWIhuWMuuWIt+WGmeaIkOWKn++8miVzIiwgdGFzay5wYXJ0aXRpb24pCgogICAgZGVmIHJlc3VtZShzZWxmLCBkZXZpY2U6IERldmljZUluZm8sCiAgICAgICAgICAgICAgIHByb2dyZXNzX2NiOiBPcHRpb25hbFtDYWxsYWJsZVtbRmxhc2hUYXNrLCBpbnQsIGludF0sIE5vbmVdXSA9IE5vbmUsCiAgICAgICAgICAgICAgIHBhdXNlX2NiOiBPcHRpb25hbFtDYWxsYWJsZVtbc3RyXSwgTm9uZV1dID0gTm9uZSkgLT4gYm9vbDoKICAgICAgICAiIiLku47mnIDov5HkuIDkuKrmnKrlrozmiJDmo4Dmn6Xngrnnu63liLfjgIIiIiIKICAgICAgICBwbGFucyA9IFtwIGZvciBwIGluIHNlbGYubGlzdF9jaGVja3BvaW50cygpIGlmIHAuc3RhdHVzICE9ICJjb21wbGV0ZWQiXQogICAgICAgIGlmIG5vdCBwbGFuczoKICAgICAgICAgICAgcmFpc2UgRmxhc2hFcnJvcigi5rKh5pyJ5Y+v57ut5Yi355qE5Lu75YqhIikKICAgICAgICBwbGFuID0gcGxhbnNbLTFdCiAgICAgICAgZm9yIHRhc2sgaW4gcGxhbi50YXNrczoKICAgICAgICAgICAgaWYgdGFzay5zdGF0dXMgPT0gU1RBVFVTX0ZBSUxFRDoKICAgICAgICAgICAgICAgIHRhc2suc3RhdHVzID0gU1RBVFVTX1BFTkRJTkcKICAgICAgICBsb2cuaW5mbygi5oGi5aSN5qOA5p+l54K577yaJXMiLCBwbGFuLnBsYW5faWQpCiAgICAgICAgcmV0dXJuIHNlbGYuZXhlY3V0ZShwbGFuLCBkZXZpY2UsIHByb2dyZXNzX2NiLCBwYXVzZV9jYikKCiAgICBkZWYgcm9sbGJhY2soc2VsZiwgZGV2aWNlOiBEZXZpY2VJbmZvLCBiYWNrdXBfZGlyOiBQYXRoKSAtPiBib29sOgogICAgICAgICIiIueUqOW3sumqjOivgeWkh+S7veWbnua7muWFqOmDqOWIhuWMuuOAgiIiIgogICAgICAgIG9rLCBlcnJvcnMgPSBzZWxmLmJhY2t1cHMudmVyaWZ5X2JhY2t1cChiYWNrdXBfZGlyKQogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgbG9nLmVycm9yKCLlpIfku73moKHpqozlpLHotKXvvIzmi5Lnu53lm57mu5rvvJolcyIsIGVycm9ycykKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgaWYgZGV2aWNlLm1vZGUgIT0gImZhc3Rib290IjoKICAgICAgICAgICAgbG9nLmVycm9yKCLlm57mu5ropoHmsYLorr7lpIflpITkuo4gRmFzdGJvb3Qg5qih5byPIikKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCgogICAgICAgIG1hbmlmZXN0ID0ganNvbi5sb2FkcygoUGF0aChiYWNrdXBfZGlyKSAvICJtYW5pZmVzdC5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgICAgIGZvciBwYXJ0aXRpb24sIGVudHJ5IGluIG1hbmlmZXN0LmdldCgicGFydGl0aW9ucyIsIHt9KS5pdGVtcygpOgogICAgICAgICAgICBpbWFnZSA9IFBhdGgoYmFja3VwX2RpcikgLyBlbnRyeVsiZmlsZSJdCiAgICAgICAgICAgIGlmIG5vdCBzZWxmLmJhY2t1cHMucmVzdG9yZV9wYXJ0aXRpb24oZGV2aWNlLCBwYXJ0aXRpb24sIGltYWdlLCBzZWxmLmd1YXJkKToKICAgICAgICAgICAgICAgIGxvZy5lcnJvcigi5Zue5rua5Zyo5YiG5Yy6ICVzIOWksei0pSIsIHBhcnRpdGlvbikKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCg==
+"""双模式刷机引擎：原子化刷写 + 断点续刷 + 失败回滚。
+
+设计要点：
+- 每个分区是一个原子任务，成功才写检查点；失败立即暂停而不是继续硬刷。
+- 检查点保存完整任务表与镜像路径，重连设备后可原样续刷。
+- 所有刷写都经过 SafetyGuard 逐项确认，引擎本身不具备静默刷写能力。
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+from typing import Callable, Dict, List, Optional
+
+from ..utils import checksum, paths
+from ..utils.config import Config
+from ..utils.logger import get_logger
+from .backup import BackupManager
+from .device import DeviceInfo
+from .fastboot import FastbootWrapper
+from .firmware import FirmwareInfo
+from .safety import SafetyGuard
+from ..utils.i18n import tr
+
+log = get_logger("flash")
+
+SAFE_PARTITIONS = {
+    "boot", "init_boot", "recovery", "vendor_boot", "vbmeta", "vbmeta_system",
+    "vbmeta_vendor", "dtbo", "system", "system_ext", "product", "vendor", "odm",
+}
+DANGEROUS_PARTITIONS = {
+    "efs", "modem", "persist", "nvdata", "frp", "nvram", "fsg", "mfg",
+    "partition", "gpt", "misc", "metadata",
+}
+_PARTITION_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9_.-]{0,63}$")
+STATUS_DONE = "done"
+STATUS_FAILED = "failed"
+STATUS_PENDING = "pending"
+
+
+class FlashError(RuntimeError):
+    """刷机流程异常。"""
+
+
+@dataclass
+class FlashTask:
+    """单个原子刷写任务。"""
+
+    partition: str
+    image: str
+    action: str = "flash"
+    risk: str = "normal"
+    status: str = STATUS_PENDING
+    sha256: str = ""
+
+    def to_dict(self) -> Dict[str, str]:
+        return {
+            "partition": self.partition,
+            "image": self.image,
+            "action": self.action,
+            "risk": self.risk,
+            "status": self.status,
+            "sha256": self.sha256,
+        }
+
+    @classmethod
+    def from_dict(cls, data: Dict[str, str]) -> "FlashTask":
+        return cls(**{key: data.get(key, "") for key in
+                      ("partition", "image", "action", "risk", "status", "sha256")})
+
+
+@dataclass
+class FlashPlan:
+    """一次刷机任务表。"""
+
+    plan_id: str
+    source: str
+    tasks: List[FlashTask] = field(default_factory=list)
+    created_at: str = field(default_factory=lambda: datetime.now().isoformat(timespec="seconds"))
+    status: str = STATUS_PENDING
+
+    def to_dict(self) -> Dict[str, object]:
+        return {
+            "plan_id": self.plan_id,
+            "source": self.source,
+            "created_at": self.created_at,
+            "status": self.status,
+            "tasks": [task.to_dict() for task in self.tasks],
+        }
+
+    @classmethod
+    def from_dict(cls, data: Dict[str, object]) -> "FlashPlan":
+        return cls(
+            plan_id=str(data.get("plan_id", "")),
+            source=str(data.get("source", "")),
+            created_at=str(data.get("created_at", "")),
+            status=str(data.get("status", STATUS_PENDING)),
+            tasks=[FlashTask.from_dict(item) for item in data.get("tasks", [])],  # type: ignore[arg-type]
+        )
+
+
+class FlashEngine:
+    """刷机执行器。"""
+
+    def __init__(self, fastboot: Optional[FastbootWrapper] = None,
+                 guard: Optional[SafetyGuard] = None,
+                 config: Optional[Config] = None,
+                 backup_manager: Optional[BackupManager] = None) -> None:
+        self.fastboot = fastboot or FastbootWrapper()
+        self.guard = guard or SafetyGuard()
+        self.config = config or Config()
+        self.backups = backup_manager or BackupManager()
+        self.current_plan: Optional[FlashPlan] = None
+        self.aborted = False
+
+    # ---------- 计划构建 ----------
+
+    def build_plan(self, info: FirmwareInfo, device: DeviceInfo,
+                   selected: Optional[List[str]] = None,
+                   mode: Optional[str] = None) -> FlashPlan:
+        """根据固件与设备生成任务表。"""
+        current_mode = mode or self.config.get("mode", "beginner")
+        if not info.files:
+            raise FlashError(tr("固件尚未解压，无法生成刷机计划"))
+        if device.mode != "fastboot":
+            raise FlashError(tr("刷机前请先将设备重启到 Fastboot 模式"))
+
+        selected_set = {name.lower() for name in selected} if selected else None
+        tasks: List[FlashTask] = []
+        for file_path in info.files:
+            file_path = Path(file_path)
+            partition = file_path.stem.lower()
+            if not _PARTITION_RE.match(partition):
+                log.warning(tr("跳过无法识别的镜像：%s"), file_path.name)
+                continue
+            if selected_set and partition not in selected_set:
+                continue
+            if partition in DANGEROUS_PARTITIONS:
+                if current_mode == "beginner":
+                    raise FlashError(f"新手模式禁止刷写高风险分区：{partition}")
+                risk = "high"
+            elif partition in SAFE_PARTITIONS:
+                risk = "normal"
+            elif current_mode == "beginner":
+                raise FlashError(f"新手模式不支持未知分区：{partition}")
+            else:
+                risk = "high"
+
+            digest = checksum.hash_file(file_path, "sha256") if file_path.is_file() else ""
+            tasks.append(FlashTask(partition=partition, image=str(file_path), risk=risk, sha256=digest))
+
+        if not tasks:
+            raise FlashError(tr("刷机计划为空，请检查固件或分区选择"))
+
+        plan = FlashPlan(
+            plan_id=f"{datetime.now():%Y%m%d_%H%M%S}_{re.sub(r'[^A-Za-z0-9_-]', '_', device.codename or 'device')}",
+            source=str(info.path),
+            tasks=tasks,
+        )
+        log.info(tr("刷机计划已生成：%d 个任务，模式=%s"), len(tasks), current_mode)
+        return plan
+
+    # ---------- 检查点 ----------
+
+    def _checkpoint_path(self, plan_id: str) -> Path:
+        return paths.checkpoints_dir() / f"{plan_id}.json"
+
+    def save_checkpoint(self, plan: FlashPlan) -> None:
+        path = self._checkpoint_path(plan.plan_id)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(plan.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
+        log.debug(tr("检查点已保存：%s"), path)
+
+    def load_checkpoint(self, plan_id: str) -> FlashPlan:
+        path = self._checkpoint_path(plan_id)
+        if not path.is_file():
+            raise FlashError(f"检查点不存在：{path}")
+        try:
+            return FlashPlan.from_dict(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, json.JSONDecodeError, TypeError) as exc:
+            raise FlashError(f"检查点损坏：{exc}") from exc
+
+    def list_checkpoints(self) -> List[FlashPlan]:
+        directory = paths.checkpoints_dir()
+        if not directory.is_dir():
+            return []
+        plans: List[FlashPlan] = []
+        for path in sorted(directory.glob("*.json")):
+            try:
+                plans.append(self.load_checkpoint(path.stem))
+            except FlashError:
+                continue
+        return plans
+
+    # ---------- 执行 ----------
+
+    def execute(self, plan: FlashPlan, device: DeviceInfo,
+                progress_cb: Optional[Callable[[FlashTask, int, int], None]] = None,
+                pause_cb: Optional[Callable[[str], None]] = None) -> bool:
+        """按计划逐项刷写；任一失败立即暂停并保留检查点。"""
+        if device.mode != "fastboot":
+            raise FlashError(tr("设备必须处于 Fastboot 模式才能刷机"))
+        self.current_plan = plan
+        self.aborted = False
+        total = len(plan.tasks)
+
+        for index, task in enumerate(plan.tasks):
+            if self.aborted:
+                log.warning(tr("用户中止刷机，已保留检查点"))
+                return False
+            if task.status == STATUS_DONE:
+                continue
+            if progress_cb:
+                progress_cb(task, index + 1, total)
+
+            try:
+                self._execute_task(task, device)
+            except FlashError as exc:
+                task.status = STATUS_FAILED
+                plan.status = "paused"
+                self.save_checkpoint(plan)
+                message = (
+                    f"第 {index + 1}/{total} 步失败：{task.partition}\n{exc}\n\n"
+                    + tr("刷机已暂停，未刷写的分区保持原状。\n")
+                    + tr("请检查 USB 连接后选择「续刷」，或使用备份执行回滚。")
+                )
+                log.error(message)
+                if pause_cb:
+                    pause_cb(message)
+                return False
+
+            task.status = STATUS_DONE
+            self.save_checkpoint(plan)
+
+        plan.status = "completed"
+        self.save_checkpoint(plan)
+        log.info(tr("刷机计划完成：%s"), plan.plan_id)
+        return True
+
+    def _execute_task(self, task: FlashTask, device: DeviceInfo) -> None:
+        image = Path(task.image)
+        if not image.is_file():
+            raise FlashError(f"镜像文件不存在：{image}")
+        if task.sha256 and checksum.hash_file(image, "sha256") != task.sha256:
+            raise FlashError(f"镜像在执行前发生变化：{image.name}")
+
+        if task.risk == "high":
+            if not self.guard.confirm_dangerous(
+                f"刷写高风险分区 {task.partition}",
+                f"该分区包含设备身份、校准或引导数据，刷错将导致设备无法恢复。镜像：{image.name}",
+            ):
+                raise FlashError(tr("用户拒绝高风险分区确认"))
+        if not self.guard.confirm_flash(task.partition, image.name):
+            raise FlashError(tr("用户拒绝刷写确认"))
+
+        result = self.fastboot.flash(task.partition, image, device.serial)
+        if not result.ok:
+            raise FlashError(result.error or result.first_line() or "fastboot 返回失败")
+        log.info(tr("分区刷写成功：%s"), task.partition)
+
+    def resume(self, device: DeviceInfo,
+               progress_cb: Optional[Callable[[FlashTask, int, int], None]] = None,
+               pause_cb: Optional[Callable[[str], None]] = None) -> bool:
+        """从最近一个未完成检查点续刷。"""
+        plans = [p for p in self.list_checkpoints() if p.status != "completed"]
+        if not plans:
+            raise FlashError(tr("没有可续刷的任务"))
+        plan = plans[-1]
+        for task in plan.tasks:
+            if task.status == STATUS_FAILED:
+                task.status = STATUS_PENDING
+        log.info(tr("恢复检查点：%s"), plan.plan_id)
+        return self.execute(plan, device, progress_cb, pause_cb)
+
+    def rollback(self, device: DeviceInfo, backup_dir: Path) -> bool:
+        """用已验证备份回滚全部分区。"""
+        ok, errors = self.backups.verify_backup(backup_dir)
+        if not ok:
+            log.error(tr("备份校验失败，拒绝回滚：%s"), errors)
+            return False
+        if device.mode != "fastboot":
+            log.error(tr("回滚要求设备处于 Fastboot 模式"))
+            return False
+
+        manifest = json.loads((Path(backup_dir) / "manifest.json").read_text(encoding="utf-8"))
+        for partition, entry in manifest.get("partitions", {}).items():
+            image = Path(backup_dir) / entry["file"]
+            if not self.backups.restore_partition(device, partition, image, self.guard):
+                log.error(tr("回滚在分区 %s 失败"), partition)
+                return False
+        return True

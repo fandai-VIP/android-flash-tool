@@ -1,1 +1,162 @@
-IiIi5peg5o2f5aSH5Lu95LiO6L+Y5Y6f44CCCgrlhbPplK7liIbljLrkuIDlvovlhYjlpIfku73lho3liLfmnLrvvJvlpIfku73lrozmiJDlkI7nlJ/miJDluKblk4jluIznmoQgbWFuaWZlc3TvvIwK6L+Y5Y6f5YmN6Ieq5Yqo5aSN6aqM77yM6Ziy5q2i44CM5aSH5Lu95LqG5L2G5oGi5aSN5LiN5LqG44CN55qE5YGH5a6J5YWo5oSf44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgRGljdCwgTGlzdCwgT3B0aW9uYWwKCmZyb20gLi51dGlscyBpbXBvcnQgY2hlY2tzdW0sIHBhdGhzCmZyb20gLi51dGlscy5jb25maWcgaW1wb3J0IENvbmZpZwpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCmZyb20gLmFkYiBpbXBvcnQgQWRiV3JhcHBlcgpmcm9tIC5kZXZpY2UgaW1wb3J0IERldmljZUluZm8sIE1PREVfQURCLCBNT0RFX0ZBU1RCT09ULCBNT0RFX1JFQ09WRVJZCmZyb20gLmZhc3Rib290IGltcG9ydCBGYXN0Ym9vdFdyYXBwZXIKZnJvbSAuc2FmZXR5IGltcG9ydCBTYWZldHlHdWFyZAoKbG9nID0gZ2V0X2xvZ2dlcigiYmFja3VwIikKCl9QQVJUSVRJT05fUkUgPSByZS5jb21waWxlKHIiXlthLXpBLVpdW2EtekEtWjAtOV8uLV17MCw2M30kIikKUHJvZ3Jlc3NDYWxsYmFjayA9IE9wdGlvbmFsW0NhbGxhYmxlW1tzdHIsIGludCwgaW50XSwgTm9uZV1dCgoKQGRhdGFjbGFzcwpjbGFzcyBCYWNrdXBSZXN1bHQ6CiAgICAiIiLkuIDmrKHlpIfku73ku7vliqHnmoTkuqflh7rjgIIiIiIKCiAgICBkaXJlY3Rvcnk6IE9wdGlvbmFsW1BhdGhdID0gTm9uZQogICAgZW50cmllczogRGljdFtzdHIsIFBhdGhdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWRpY3QpCiAgICBtYW5pZmVzdDogT3B0aW9uYWxbUGF0aF0gPSBOb25lCiAgICBlcnJvcnM6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIG9rKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIGJvb2woc2VsZi5kaXJlY3RvcnkpIGFuZCBub3Qgc2VsZi5lcnJvcnMKCgpjbGFzcyBCYWNrdXBNYW5hZ2VyOgogICAgIiIi5YiG5Yy65aSH5Lu944CB5qCh6aqM5LiO6L+Y5Y6f44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGFkYjogT3B0aW9uYWxbQWRiV3JhcHBlcl0gPSBOb25lLAogICAgICAgICAgICAgICAgIGZhc3Rib290OiBPcHRpb25hbFtGYXN0Ym9vdFdyYXBwZXJdID0gTm9uZSwKICAgICAgICAgICAgICAgICBjb25maWc6IE9wdGlvbmFsW0NvbmZpZ10gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHNlbGYuYWRiID0gYWRiIG9yIEFkYldyYXBwZXIoKQogICAgICAgIHNlbGYuZmFzdGJvb3QgPSBmYXN0Ym9vdCBvciBGYXN0Ym9vdFdyYXBwZXIoKQogICAgICAgIHNlbGYuY29uZmlnID0gY29uZmlnIG9yIENvbmZpZygpCgogICAgZGVmIF9yb290X2RpcihzZWxmKSAtPiBQYXRoOgogICAgICAgIGN1c3RvbSA9IHNlbGYuY29uZmlnLmdldCgiYmFja3VwX2RpciIsICIiKQogICAgICAgIHJldHVybiBQYXRoKGN1c3RvbSkgaWYgY3VzdG9tIGVsc2UgcGF0aHMuYmFja3Vwc19kaXIoKQoKICAgIGRlZiBjcmVhdGVfYmFja3VwKHNlbGYsIGRldmljZTogRGV2aWNlSW5mbywgcGFydGl0aW9uczogT3B0aW9uYWxbTGlzdFtzdHJdXSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICBwcm9ncmVzc19jYjogUHJvZ3Jlc3NDYWxsYmFjayA9IE5vbmUpIC0+IEJhY2t1cFJlc3VsdDoKICAgICAgICAiIiLmjInjgIzmnLrlnotf5pe26Ze05oiz44CN5b2S5qGj5aSH5Lu96YCJ5a6a5YiG5Yy644CCIiIiCiAgICAgICAgcmVzdWx0ID0gQmFja3VwUmVzdWx0KCkKICAgICAgICBpZiBub3QgZGV2aWNlLmNvbm5lY3RlZDoKICAgICAgICAgICAgcmVzdWx0LmVycm9ycy5hcHBlbmQoIuiuvuWkh+acqui/nuaOpSIpCiAgICAgICAgICAgIHJldHVybiByZXN1bHQKICAgICAgICBpZiBkZXZpY2UubW9kZSBub3QgaW4ge01PREVfQURCLCBNT0RFX1JFQ09WRVJZfToKICAgICAgICAgICAgcmVzdWx0LmVycm9ycy5hcHBlbmQoIuWIhuWMuuWkh+S7vemcgOimgeWcqOW8gOacui9SZWNvdmVyeSDmqKHlvI/kuIvov5vooYzvvJtGYXN0Ym9vdC9FREwg5LiN5pSv5oyB5Zue6K+7IikKICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIGlmIG5vdCBzZWxmLmFkYi5pc19yb290KGRldmljZS5zZXJpYWwpOgogICAgICAgICAgICByZXN1bHQuZXJyb3JzLmFwcGVuZCgi5aSH5Lu95YiG5Yy66ZyA6KaBIHJvb3Qg5p2D6ZmQ5oiW6Ieq5a6a5LmJIFJlY292ZXJ577yM6K+35YWI6I635Y+W5p2D6ZmQIikKICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAoKICAgICAgICB0YXJnZXRzID0gcGFydGl0aW9ucyBvciBkZXZpY2UuY3JpdGljYWxfcGFydGl0aW9ucwogICAgICAgIGlmIG5vdCB0YXJnZXRzOgogICAgICAgICAgICByZXN1bHQuZXJyb3JzLmFwcGVuZCgi5rKh5pyJ5Y+v5aSH5Lu955qE5YiG5Yy6IikKICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAoKICAgICAgICBjb2RlbmFtZSA9IHJlLnN1YihyIlteQS1aYS16MC05Xy1dIiwgIl8iLCBkZXZpY2UuY29kZW5hbWUgb3IgInVua25vd24iKQogICAgICAgIGZvbGRlciA9IHNlbGYuX3Jvb3RfZGlyKCkgLyBmIntjb2RlbmFtZX1fe2RhdGV0aW1lLm5vdygpOiVZJW0lZF8lSCVNJVN9IgogICAgICAgIGZvbGRlci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgcmVzdWx0LmRpcmVjdG9yeSA9IGZvbGRlcgoKICAgICAgICBtYW5pZmVzdDogRGljdFtzdHIsIG9iamVjdF0gPSB7CiAgICAgICAgICAgICJkZXZpY2UiOiBkZXZpY2UudG9fZGljdCgpLAogICAgICAgICAgICAiY3JlYXRlZF9hdCI6IGRhdGV0aW1lLm5vdygpLmlzb2Zvcm1hdCh0aW1lc3BlYz0ic2Vjb25kcyIpLAogICAgICAgICAgICAicGFydGl0aW9ucyI6IHt9LAogICAgICAgIH0KICAgICAgICBmb3IgcGFydGl0aW9uIGluIHRhcmdldHM6CiAgICAgICAgICAgIGlmIG5vdCBfUEFSVElUSU9OX1JFLm1hdGNoKHBhcnRpdGlvbik6CiAgICAgICAgICAgICAgICByZXN1bHQuZXJyb3JzLmFwcGVuZChmIui3s+i/h+mdnuazleWIhuWMuuWQje+8mntwYXJ0aXRpb259IikKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGltYWdlX3BhdGggPSBmb2xkZXIgLyBmIntwYXJ0aXRpb259LmltZyIKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgaWYgcHJvZ3Jlc3NfY2I6CiAgICAgICAgICAgICAgICAgICAgcHJvZ3Jlc3NfY2IocGFydGl0aW9uLCAwLCAxKQogICAgICAgICAgICAgICAgcmVzdWx0X3N0cmVhbSA9IHNlbGYuYWRiLmV4ZWNfb3V0X3RvX2ZpbGUoCiAgICAgICAgICAgICAgICAgICAgWyJkZCIsIGYiaWY9L2Rldi9ibG9jay9ieS1uYW1lL3twYXJ0aXRpb259IiwgImJzPTEwNDg1NzYiXSwKICAgICAgICAgICAgICAgICAgICBpbWFnZV9wYXRoLCBkZXZpY2Uuc2VyaWFsLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgaWYgbm90IHJlc3VsdF9zdHJlYW0ub2sgb3IgaW1hZ2VfcGF0aC5zdGF0KCkuc3Rfc2l6ZSA9PSAwOgogICAgICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihyZXN1bHRfc3RyZWFtLmVycm9yIG9yIHJlc3VsdF9zdHJlYW0uZmlyc3RfbGluZSgpIG9yICLlm57or7vnu5PmnpzkuLrnqboiKQogICAgICAgICAgICAgICAgZGlnZXN0ID0gY2hlY2tzdW0uaGFzaF9maWxlKGltYWdlX3BhdGgsICJzaGEyNTYiKQogICAgICAgICAgICAgICAgbWFuaWZlc3RbInBhcnRpdGlvbnMiXVtwYXJ0aXRpb25dID0gewogICAgICAgICAgICAgICAgICAgICJmaWxlIjogaW1hZ2VfcGF0aC5uYW1lLAogICAgICAgICAgICAgICAgICAgICJzaXplIjogaW1hZ2VfcGF0aC5zdGF0KCkuc3Rfc2l6ZSwKICAgICAgICAgICAgICAgICAgICAic2hhMjU2IjogZGlnZXN0LAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVzdWx0LmVudHJpZXNbcGFydGl0aW9uXSA9IGltYWdlX3BhdGgKICAgICAgICAgICAgICAgIGxvZy5pbmZvKCLliIbljLrlpIfku73lrozmiJDvvJolcyAoJXMgYnl0ZXMpIiwgcGFydGl0aW9uLCBpbWFnZV9wYXRoLnN0YXQoKS5zdF9zaXplKQogICAgICAgICAgICAgICAgaWYgcHJvZ3Jlc3NfY2I6CiAgICAgICAgICAgICAgICAgICAgcHJvZ3Jlc3NfY2IocGFydGl0aW9uLCAxLCAxKQogICAgICAgICAgICBleGNlcHQgKE9TRXJyb3IsIFJ1bnRpbWVFcnJvcikgYXMgZXhjOgogICAgICAgICAgICAgICAgcmVzdWx0LmVycm9ycy5hcHBlbmQoZiLliIbljLoge3BhcnRpdGlvbn0g5aSH5Lu95aSx6LSl77yae2V4Y30iKQogICAgICAgICAgICAgICAgbG9nLmVycm9yKCLliIbljLrlpIfku73lpLHotKUgJXM6ICVzIiwgcGFydGl0aW9uLCBleGMpCgogICAgICAgIG1hbmlmZXN0X3BhdGggPSBmb2xkZXIgLyAibWFuaWZlc3QuanNvbiIKICAgICAgICBtYW5pZmVzdF9wYXRoLndyaXRlX3RleHQoanNvbi5kdW1wcyhtYW5pZmVzdCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MiksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgcmVzdWx0Lm1hbmlmZXN0ID0gbWFuaWZlc3RfcGF0aAoKICAgICAgICBpZiBub3QgcmVzdWx0LmVudHJpZXM6CiAgICAgICAgICAgIHJlc3VsdC5lcnJvcnMuYXBwZW5kKCLmsqHmnInku7vkvZXliIbljLrlpIfku73miJDlip8iKQogICAgICAgIHJldHVybiByZXN1bHQKCiAgICBkZWYgdmVyaWZ5X2JhY2t1cChzZWxmLCBkaXJlY3Rvcnk6IFBhdGgpIC0+IHR1cGxlW2Jvb2wsIExpc3Rbc3RyXV06CiAgICAgICAgIiIi5aSN6aqM5aSH5Lu95a6M5pW05oCn44CCIiIiCiAgICAgICAgZGlyZWN0b3J5ID0gUGF0aChkaXJlY3RvcnkpCiAgICAgICAgbWFuaWZlc3RfcGF0aCA9IGRpcmVjdG9yeSAvICJtYW5pZmVzdC5qc29uIgogICAgICAgIGVycm9yczogTGlzdFtzdHJdID0gW10KICAgICAgICBpZiBub3QgbWFuaWZlc3RfcGF0aC5pc19maWxlKCk6CiAgICAgICAgICAgIHJldHVybiBGYWxzZSwgWyLlpIfku73nm67lvZXnvLrlsJEgbWFuaWZlc3QuanNvbiJdCiAgICAgICAgdHJ5OgogICAgICAgICAgICBtYW5pZmVzdCA9IGpzb24ubG9hZHMobWFuaWZlc3RfcGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBqc29uLkpTT05EZWNvZGVFcnJvcikgYXMgZXhjOgogICAgICAgICAgICByZXR1cm4gRmFsc2UsIFtmIm1hbmlmZXN0IOivu+WPluWksei0pe+8mntleGN9Il0KCiAgICAgICAgZm9yIHBhcnRpdGlvbiwgZW50cnkgaW4gbWFuaWZlc3QuZ2V0KCJwYXJ0aXRpb25zIiwge30pLml0ZW1zKCk6CiAgICAgICAgICAgIGltYWdlID0gZGlyZWN0b3J5IC8gZW50cnkuZ2V0KCJmaWxlIiwgIiIpCiAgICAgICAgICAgIGlmIG5vdCBpbWFnZS5pc19maWxlKCk6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3BhcnRpdGlvbn06IOmVnOWDj+e8uuWksSIpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBpbWFnZS5zdGF0KCkuc3Rfc2l6ZSAhPSBlbnRyeS5nZXQoInNpemUiKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cGFydGl0aW9ufTog5paH5Lu25aSn5bCP5LiN56ymIikKICAgICAgICAgICAgaWYgY2hlY2tzdW0uaGFzaF9maWxlKGltYWdlLCAic2hhMjU2IikgIT0gZW50cnkuZ2V0KCJzaGEyNTYiKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cGFydGl0aW9ufTogU0hBMjU2IOagoemqjOWksei0pSIpCiAgICAgICAgcmV0dXJuIG5vdCBlcnJvcnMsIGVycm9ycwoKICAgIGRlZiBsaXN0X2JhY2t1cHMoc2VsZikgLT4gTGlzdFtQYXRoXToKICAgICAgICByb290ID0gc2VsZi5fcm9vdF9kaXIoKQogICAgICAgIGlmIG5vdCByb290LmlzX2RpcigpOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICByZXR1cm4gc29ydGVkKChwIGZvciBwIGluIHJvb3QuaXRlcmRpcigpIGlmIHAuaXNfZGlyKCkpLCByZXZlcnNlPVRydWUpCgogICAgZGVmIHJlc3RvcmVfcGFydGl0aW9uKHNlbGYsIGRldmljZTogRGV2aWNlSW5mbywgcGFydGl0aW9uOiBzdHIsIGltYWdlOiBQYXRoLAogICAgICAgICAgICAgICAgICAgICAgICAgIGd1YXJkOiBTYWZldHlHdWFyZCkgLT4gYm9vbDoKICAgICAgICAiIiLov5jljp/ljZXkuKrliIbljLrjgILmr4/mrKHov5jljp/pg73otbDliLflhpnnoa7orqTkuI4gZmFzdGJvb3QgZmxhc2jjgIIiIiIKICAgICAgICBpZiBkZXZpY2UubW9kZSAhPSBNT0RFX0ZBU1RCT09UOgogICAgICAgICAgICBsb2cuZXJyb3IoIui/mOWOn+Wksei0pe+8muiuvuWkh+S4jeWcqCBGYXN0Ym9vdCDmqKHlvI8iKQogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICBpZiBub3QgZ3VhcmQuY29uZmlybV9mbGFzaChwYXJ0aXRpb24sIHN0cihpbWFnZSkpOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICByZXN1bHQgPSBzZWxmLmZhc3Rib290LmZsYXNoKHBhcnRpdGlvbiwgaW1hZ2UsIGRldmljZS5zZXJpYWwsIHRpbWVvdXQ9NjAwKQogICAgICAgIHJldHVybiByZXN1bHQub2sK
+"""无损备份与还原。
+
+关键分区一律先备份再刷机；备份完成后生成带哈希的 manifest，
+还原前自动复验，防止「备份了但恢复不了」的假安全感。
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+from typing import Callable, Dict, List, Optional
+
+from ..utils import checksum, paths
+from ..utils.config import Config
+from ..utils.logger import get_logger
+from .adb import AdbWrapper
+from .device import DeviceInfo, MODE_ADB, MODE_FASTBOOT, MODE_RECOVERY
+from .fastboot import FastbootWrapper
+from .safety import SafetyGuard
+from ..utils.i18n import tr
+
+log = get_logger("backup")
+
+_PARTITION_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9_.-]{0,63}$")
+ProgressCallback = Optional[Callable[[str, int, int], None]]
+
+
+@dataclass
+class BackupResult:
+    """一次备份任务的产出。"""
+
+    directory: Optional[Path] = None
+    entries: Dict[str, Path] = field(default_factory=dict)
+    manifest: Optional[Path] = None
+    errors: List[str] = field(default_factory=list)
+
+    @property
+    def ok(self) -> bool:
+        return bool(self.directory) and not self.errors
+
+
+class BackupManager:
+    """分区备份、校验与还原。"""
+
+    def __init__(self, adb: Optional[AdbWrapper] = None,
+                 fastboot: Optional[FastbootWrapper] = None,
+                 config: Optional[Config] = None) -> None:
+        self.adb = adb or AdbWrapper()
+        self.fastboot = fastboot or FastbootWrapper()
+        self.config = config or Config()
+
+    def _root_dir(self) -> Path:
+        custom = self.config.get("backup_dir", "")
+        return Path(custom) if custom else paths.backups_dir()
+
+    def create_backup(self, device: DeviceInfo, partitions: Optional[List[str]] = None,
+                      progress_cb: ProgressCallback = None) -> BackupResult:
+        """按「机型_时间戳」归档备份选定分区。"""
+        result = BackupResult()
+        if not device.connected:
+            result.errors.append(tr("设备未连接"))
+            return result
+        if device.mode not in {MODE_ADB, MODE_RECOVERY}:
+            result.errors.append(tr("分区备份需要在开机/Recovery 模式下进行；Fastboot/EDL 不支持回读"))
+            return result
+        if not self.adb.is_root(device.serial):
+            result.errors.append(tr("备份分区需要 root 权限或自定义 Recovery，请先获取权限"))
+            return result
+
+        targets = partitions or device.critical_partitions
+        if not targets:
+            result.errors.append(tr("没有可备份的分区"))
+            return result
+
+        codename = re.sub(r"[^A-Za-z0-9_-]", "_", device.codename or "unknown")
+        folder = self._root_dir() / f"{codename}_{datetime.now():%Y%m%d_%H%M%S}"
+        folder.mkdir(parents=True, exist_ok=True)
+        result.directory = folder
+
+        manifest: Dict[str, object] = {
+            "device": device.to_dict(),
+            "created_at": datetime.now().isoformat(timespec="seconds"),
+            "partitions": {},
+        }
+        for partition in targets:
+            if not _PARTITION_RE.match(partition):
+                result.errors.append(f"跳过非法分区名：{partition}")
+                continue
+            image_path = folder / f"{partition}.img"
+            try:
+                if progress_cb:
+                    progress_cb(partition, 0, 1)
+                result_stream = self.adb.exec_out_to_file(
+                    ["dd", f"if=/dev/block/by-name/{partition}", "bs=1048576"],
+                    image_path, device.serial,
+                )
+                if not result_stream.ok or image_path.stat().st_size == 0:
+                    raise RuntimeError(result_stream.error or result_stream.first_line() or tr("回读结果为空"))
+                digest = checksum.hash_file(image_path, "sha256")
+                manifest["partitions"][partition] = {
+                    "file": image_path.name,
+                    "size": image_path.stat().st_size,
+                    "sha256": digest,
+                }
+                result.entries[partition] = image_path
+                log.info(tr("分区备份完成：%s (%s bytes)"), partition, image_path.stat().st_size)
+                if progress_cb:
+                    progress_cb(partition, 1, 1)
+            except (OSError, RuntimeError) as exc:
+                result.errors.append(f"分区 {partition} 备份失败：{exc}")
+                log.error(tr("分区备份失败 %s: %s"), partition, exc)
+
+        manifest_path = folder / "manifest.json"
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+        result.manifest = manifest_path
+
+        if not result.entries:
+            result.errors.append(tr("没有任何分区备份成功"))
+        return result
+
+    def verify_backup(self, directory: Path) -> tuple[bool, List[str]]:
+        """复验备份完整性。"""
+        directory = Path(directory)
+        manifest_path = directory / "manifest.json"
+        errors: List[str] = []
+        if not manifest_path.is_file():
+            return False, [tr("备份目录缺少 manifest.json")]
+        try:
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            return False, [f"manifest 读取失败：{exc}"]
+
+        for partition, entry in manifest.get("partitions", {}).items():
+            image = directory / entry.get("file", "")
+            if not image.is_file():
+                errors.append(f"{partition}: 镜像缺失")
+                continue
+            if image.stat().st_size != entry.get("size"):
+                errors.append(f"{partition}: 文件大小不符")
+            if checksum.hash_file(image, "sha256") != entry.get("sha256"):
+                errors.append(f"{partition}: SHA256 校验失败")
+        return not errors, errors
+
+    def list_backups(self) -> List[Path]:
+        root = self._root_dir()
+        if not root.is_dir():
+            return []
+        return sorted((p for p in root.iterdir() if p.is_dir()), reverse=True)
+
+    def restore_partition(self, device: DeviceInfo, partition: str, image: Path,
+                          guard: SafetyGuard) -> bool:
+        """还原单个分区。每次还原都走刷写确认与 fastboot flash。"""
+        if device.mode != MODE_FASTBOOT:
+            log.error(tr("还原失败：设备不在 Fastboot 模式"))
+            return False
+        if not guard.confirm_flash(partition, str(image)):
+            return False
+        result = self.fastboot.flash(partition, image, device.serial, timeout=600)
+        return result.ok

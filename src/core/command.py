@@ -1,1 +1,116 @@
-IiIi5a2Q6L+b56iL5ZG95Luk57uf5LiA5bCB6KOF44CCCgrmiYDmnInlkb3ku6TlnYfkuI3kvb/nlKggc2hlbGw9VHJ1Ze+8jOmBv+WFjeWbuuS7tuaWh+S7tuWQjeiiq+W9k+S9nOWRveS7pOaJp+ihjOOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBvcwppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGltZQpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgTGlzdAoKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgoKbG9nID0gZ2V0X2xvZ2dlcigiY29tbWFuZCIpCgoKQGRhdGFjbGFzcwpjbGFzcyBDb21tYW5kUmVzdWx0OgogICAgIiIi5LiA5qyh5ZG95Luk5omn6KGM55qE57uT5p6c44CCIiIiCgogICAgYXJnczogTGlzdFtzdHJdCiAgICByZXR1cm5jb2RlOiBpbnQKICAgIHN0ZG91dDogc3RyCiAgICBzdGRlcnI6IHN0cgogICAgZHVyYXRpb246IGZsb2F0ID0gMC4wCiAgICBlcnJvcjogc3RyID0gIiIKCiAgICBAcHJvcGVydHkKICAgIGRlZiBvayhzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBzZWxmLnJldHVybmNvZGUgPT0gMCBhbmQgbm90IHNlbGYuZXJyb3IKCiAgICBAcHJvcGVydHkKICAgIGRlZiBvdXRwdXQoc2VsZikgLT4gc3RyOgogICAgICAgIHJldHVybiAoc2VsZi5zdGRvdXQgb3IgIiIpICsgKCJcbiIgKyBzZWxmLnN0ZGVyciBpZiBzZWxmLnN0ZGVyciBlbHNlICIiKQoKICAgIGRlZiBmaXJzdF9saW5lKHNlbGYpIC0+IHN0cjoKICAgICAgICBmb3IgbGluZSBpbiBzZWxmLm91dHB1dC5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgIGlmIGxpbmUuc3RyaXAoKToKICAgICAgICAgICAgICAgIHJldHVybiBsaW5lLnN0cmlwKCkKICAgICAgICByZXR1cm4gIiIKCgpAZGF0YWNsYXNzCmNsYXNzIENvbW1hbmRSdW5uZXI6CiAgICAiIiLluKbotoXml7bnmoTlkb3ku6TmiafooYzlmajjgIIiIiIKCiAgICB0aW1lb3V0OiBpbnQgPSA2MAogICAgbGFzdF9yZXN1bHQ6IENvbW1hbmRSZXN1bHQgPSBmaWVsZChkZWZhdWx0PU5vbmUsIHJlcHI9RmFsc2UpICAjIHR5cGU6IGlnbm9yZVthc3NpZ25tZW50XQoKICAgIGRlZiBydW4oc2VsZiwgYXJnczogTGlzdFtzdHJdLCB0aW1lb3V0OiBpbnQgfCBOb25lID0gTm9uZSkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICBhcmdzID0gW3N0cihhcmcpIGZvciBhcmcgaW4gYXJnc10KICAgICAgICBzdGFydGVkID0gdGltZS5tb25vdG9uaWMoKQogICAgICAgIGt3YXJncyA9IHt9CiAgICAgICAgaWYgb3MubmFtZSA9PSAibnQiOgogICAgICAgICAgICBrd2FyZ3NbImNyZWF0aW9uZmxhZ3MiXSA9IGdldGF0dHIoc3VicHJvY2VzcywgIkNSRUFURV9OT19XSU5ET1ciLCAwKQogICAgICAgIHRyeToKICAgICAgICAgICAgcHJvYyA9IHN1YnByb2Nlc3MucnVuKAogICAgICAgICAgICAgICAgYXJncywKICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsCiAgICAgICAgICAgICAgICB0ZXh0PVRydWUsCiAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiLAogICAgICAgICAgICAgICAgZXJyb3JzPSJyZXBsYWNlIiwKICAgICAgICAgICAgICAgIHRpbWVvdXQ9dGltZW91dCBvciBzZWxmLnRpbWVvdXQsCiAgICAgICAgICAgICAgICAqKmt3YXJncywKICAgICAgICAgICAgKQogICAgICAgICAgICByZXN1bHQgPSBDb21tYW5kUmVzdWx0KAogICAgICAgICAgICAgICAgYXJncz1hcmdzLAogICAgICAgICAgICAgICAgcmV0dXJuY29kZT1wcm9jLnJldHVybmNvZGUsCiAgICAgICAgICAgICAgICBzdGRvdXQ9cHJvYy5zdGRvdXQsCiAgICAgICAgICAgICAgICBzdGRlcnI9cHJvYy5zdGRlcnIsCiAgICAgICAgICAgICAgICBkdXJhdGlvbj10aW1lLm1vbm90b25pYygpIC0gc3RhcnRlZCwKICAgICAgICAgICAgKQogICAgICAgIGV4Y2VwdCBGaWxlTm90Rm91bmRFcnJvcjoKICAgICAgICAgICAgcmVzdWx0ID0gQ29tbWFuZFJlc3VsdChhcmdzLCAtMSwgIiIsICIiLCB0aW1lLm1vbm90b25pYygpIC0gc3RhcnRlZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmIuWPr+aJp+ihjOaWh+S7tuS4jeWtmOWcqO+8mnthcmdzWzBdfSIpCiAgICAgICAgZXhjZXB0IHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQ6CiAgICAgICAgICAgIHJlc3VsdCA9IENvbW1hbmRSZXN1bHQoYXJncywgLTIsICIiLCAiIiwgdGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZiLlkb3ku6TotoXml7bvvJp7JyAnLmpvaW4oYXJncyl9IikKICAgICAgICBleGNlcHQgT1NFcnJvciBhcyBleGM6CiAgICAgICAgICAgIHJlc3VsdCA9IENvbW1hbmRSZXN1bHQoYXJncywgLTMsICIiLCAiIiwgdGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQsIHN0cihleGMpKQoKICAgICAgICBzZWxmLmxhc3RfcmVzdWx0ID0gcmVzdWx0CiAgICAgICAgbG9nLmRlYnVnKCLlkb3ku6QgJXMgLT4gcmM9JXMgKCUuMmZzKSIsICIgIi5qb2luKGFyZ3MpLCByZXN1bHQucmV0dXJuY29kZSwgcmVzdWx0LmR1cmF0aW9uKQogICAgICAgIGlmIG5vdCByZXN1bHQub2s6CiAgICAgICAgICAgIGxvZy53YXJuaW5nKCLlkb3ku6TlpLHotKXvvJolcyB8ICVzIiwgIiAiLmpvaW4oYXJncyksIHJlc3VsdC5lcnJvciBvciByZXN1bHQuZmlyc3RfbGluZSgpKQogICAgICAgIHJldHVybiByZXN1bHQKCgpkZWYgc3RyZWFtX3RvX2ZpbGUoYXJnczogTGlzdFtzdHJdLCBvdXRwdXQ6IFBhdGgsIHRpbWVvdXQ6IGludCA9IDkwMCkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICIiIuaKiuWRveS7pCBzdGRvdXQg5rWB5byP5YaZ5YWl5paH5Lu277yI55So5LqOIGRkIOWbnuivu+WIhuWMuu+8jOmBv+WFjeWGheWtmOeIhueCuO+8ieOAgiIiIgogICAgb3V0cHV0ID0gUGF0aChvdXRwdXQpCiAgICBvdXRwdXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCiAgICBrd2FyZ3MgPSB7fQogICAgaWYgb3MubmFtZSA9PSAibnQiOgogICAgICAgIGt3YXJnc1siY3JlYXRpb25mbGFncyJdID0gZ2V0YXR0cihzdWJwcm9jZXNzLCAiQ1JFQVRFX05PX1dJTkRPVyIsIDApCiAgICB0cnk6CiAgICAgICAgd2l0aCBvdXRwdXQub3Blbigid2IiKSBhcyBzaW5rOgogICAgICAgICAgICBwcm9jID0gc3VicHJvY2Vzcy5ydW4oCiAgICAgICAgICAgICAgICBbc3RyKGEpIGZvciBhIGluIGFyZ3NdLCBzdGRvdXQ9c2luaywgc3RkZXJyPXN1YnByb2Nlc3MuUElQRSwKICAgICAgICAgICAgICAgIHRpbWVvdXQ9dGltZW91dCwgKiprd2FyZ3MKICAgICAgICAgICAgKQogICAgICAgIHJlc3VsdCA9IENvbW1hbmRSZXN1bHQoCiAgICAgICAgICAgIFtzdHIoYSkgZm9yIGEgaW4gYXJnc10sIHByb2MucmV0dXJuY29kZSwgIiIsCiAgICAgICAgICAgIHByb2Muc3RkZXJyLmRlY29kZSgidXRmLTgiLCBlcnJvcnM9InJlcGxhY2UiKSBpZiBwcm9jLnN0ZGVyciBlbHNlICIiLAogICAgICAgICAgICB0aW1lLm1vbm90b25pYygpIC0gc3RhcnRlZCwKICAgICAgICApCiAgICBleGNlcHQgKE9TRXJyb3IsIHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQpIGFzIGV4YzoKICAgICAgICByZXN1bHQgPSBDb21tYW5kUmVzdWx0KFtzdHIoYSkgZm9yIGEgaW4gYXJnc10sIC0xLCAiIiwgIiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW1lLm1vbm90b25pYygpIC0gc3RhcnRlZCwgc3RyKGV4YykpCiAgICBsb2cuZGVidWcoIua1geW8j+WRveS7pCAtPiByYz0lcyAoJS4yZnMpIiwgcmVzdWx0LnJldHVybmNvZGUsIHJlc3VsdC5kdXJhdGlvbikKICAgIHJldHVybiByZXN1bHQK
+"""子进程命令统一封装。
+
+所有命令均不使用 shell=True，避免固件文件名被当作命令执行。
+"""
+
+from __future__ import annotations
+
+import os
+import subprocess
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import List
+
+from ..utils.logger import get_logger
+from ..utils.i18n import tr
+
+log = get_logger("command")
+
+
+@dataclass
+class CommandResult:
+    """一次命令执行的结果。"""
+
+    args: List[str]
+    returncode: int
+    stdout: str
+    stderr: str
+    duration: float = 0.0
+    error: str = ""
+
+    @property
+    def ok(self) -> bool:
+        return self.returncode == 0 and not self.error
+
+    @property
+    def output(self) -> str:
+        return (self.stdout or "") + ("\n" + self.stderr if self.stderr else "")
+
+    def first_line(self) -> str:
+        for line in self.output.splitlines():
+            if line.strip():
+                return line.strip()
+        return ""
+
+
+@dataclass
+class CommandRunner:
+    """带超时的命令执行器。"""
+
+    timeout: int = 60
+    last_result: CommandResult = field(default=None, repr=False)  # type: ignore[assignment]
+
+    def run(self, args: List[str], timeout: int | None = None) -> CommandResult:
+        args = [str(arg) for arg in args]
+        started = time.monotonic()
+        kwargs = {}
+        if os.name == "nt":
+            kwargs["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        try:
+            proc = subprocess.run(
+                args,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=timeout or self.timeout,
+                **kwargs,
+            )
+            result = CommandResult(
+                args=args,
+                returncode=proc.returncode,
+                stdout=proc.stdout,
+                stderr=proc.stderr,
+                duration=time.monotonic() - started,
+            )
+        except FileNotFoundError:
+            result = CommandResult(args, -1, "", "", time.monotonic() - started,
+                                   f"可执行文件不存在：{args[0]}")
+        except subprocess.TimeoutExpired:
+            result = CommandResult(args, -2, "", "", time.monotonic() - started,
+                                   f"命令超时：{' '.join(args)}")
+        except OSError as exc:
+            result = CommandResult(args, -3, "", "", time.monotonic() - started, str(exc))
+
+        self.last_result = result
+        log.debug(tr("命令 %s -> rc=%s (%.2fs)"), " ".join(args), result.returncode, result.duration)
+        if not result.ok:
+            log.warning(tr("命令失败：%s | %s"), " ".join(args), result.error or result.first_line())
+        return result
+
+
+def stream_to_file(args: List[str], output: Path, timeout: int = 900) -> CommandResult:
+    """把命令 stdout 流式写入文件（用于 dd 回读分区，避免内存爆炸）。"""
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    started = time.monotonic()
+    kwargs = {}
+    if os.name == "nt":
+        kwargs["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    try:
+        with output.open("wb") as sink:
+            proc = subprocess.run(
+                [str(a) for a in args], stdout=sink, stderr=subprocess.PIPE,
+                timeout=timeout, **kwargs
+            )
+        result = CommandResult(
+            [str(a) for a in args], proc.returncode, "",
+            proc.stderr.decode("utf-8", errors="replace") if proc.stderr else "",
+            time.monotonic() - started,
+        )
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        result = CommandResult([str(a) for a in args], -1, "", "",
+                               time.monotonic() - started, str(exc))
+    log.debug(tr("流式命令 -> rc=%s (%.2fs)"), result.returncode, result.duration)
+    return result

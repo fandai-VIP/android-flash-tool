@@ -1,1 +1,149 @@
-IiIi6amx5Yqo5qOA5rWL5LiO5byV5a+844CCCgrku4XlgZrjgIzlj6ror7vmo4DmtYsgKyDmiZPlvIDlrpjmlrnor7TmmI7pobXjgI3vvIzkuI3kvJrpnZnpu5jlronoo4Xku7vkvZXpqbHliqjjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgb3MKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHdlYmJyb3dzZXIKZnJvbSB0eXBpbmcgaW1wb3J0IERpY3QsIExpc3QKCmZyb20gLiBpbXBvcnQgcGF0aHMKZnJvbSAubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCgpsb2cgPSBnZXRfbG9nZ2VyKCJkcml2ZXJzIikKCkRSSVZFUl9HVUlERVM6IERpY3Rbc3RyLCBzdHJdID0gewogICAgImFkYiI6ICJodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9zdHVkaW8vcnVuL3dpbi11c2IiLAogICAgInF1YWxjb21tIjogImh0dHBzOi8vd3d3LnF1YWxjb21tLmNvbS9kZXZlbG9wZXIvc29mdHdhcmUvdXNiLWRyaXZlcnMiLAogICAgIm1lZGlhdGVrIjogImh0dHBzOi8vd3d3Lm1lZGlhdGVrLmNvbS9kZXZlbG9wZXJzIiwKICAgICJwbGF0Zm9ybV90b29scyI6ICJodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS90b29scy9yZWxlYXNlcy9wbGF0Zm9ybS10b29scyIsCn0KCl9FRExfS0VZV09SRFMgPSAoInF1YWxjb21tIiwgIjkwMDgiLCAicWRsIiwgImhzLXVzYiIsICJkaWFnIikKCgpkZWYgX3J1bihjbWQ6IExpc3Rbc3RyXSwgdGltZW91dDogaW50ID0gMjApIC0+IHN1YnByb2Nlc3MuQ29tcGxldGVkUHJvY2VzczoKICAgIGt3YXJncyA9IHt9CiAgICBpZiBvcy5uYW1lID09ICJudCI6CiAgICAgICAga3dhcmdzWyJjcmVhdGlvbmZsYWdzIl0gPSBnZXRhdHRyKHN1YnByb2Nlc3MsICJDUkVBVEVfTk9fV0lORE9XIiwgMCkKICAgIHJldHVybiBzdWJwcm9jZXNzLnJ1bigKICAgICAgICBjbWQsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgZW5jb2Rpbmc9InV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIiwKICAgICAgICB0aW1lb3V0PXRpbWVvdXQsICoqa3dhcmdzCiAgICApCgoKZGVmIF9iaW5hcnlfcmVhZHkobmFtZTogc3RyKSAtPiBib29sOgogICAgcmV0dXJuIHBhdGhzLmV4ZWN1dGFibGUobmFtZSkuaXNfZmlsZSgpCgoKZGVmIGRldGVjdF9hZGIoKSAtPiBEaWN0W3N0ciwgb2JqZWN0XToKICAgICIiIuajgOa1iyBBREIg5Y+v5omn6KGM5paH5Lu25LiO5Zyo57q/6K6+5aSH44CCIiIiCiAgICByZXN1bHQ6IERpY3Rbc3RyLCBvYmplY3RdID0geyJyZWFkeSI6IEZhbHNlLCAiZGV2aWNlcyI6IFtdLCAibWVzc2FnZSI6ICIifQogICAgaWYgbm90IF9iaW5hcnlfcmVhZHkoImFkYiIpOgogICAgICAgIHJlc3VsdFsibWVzc2FnZSJdID0gIuacquaJvuWIsCBiaW4vYWRiLmV4Ze+8jOivt+WFiOaKiuWumOaWuSBQbGF0Zm9ybSBUb29scyDmlL7lhaUgYmluIOebruW9leOAgiIKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB0cnk6CiAgICAgICAgcHJvYyA9IF9ydW4oW3N0cihwYXRocy5leGVjdXRhYmxlKCJhZGIiKSksICJkZXZpY2VzIl0pCiAgICBleGNlcHQgKE9TRXJyb3IsIHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQpIGFzIGV4YzoKICAgICAgICByZXN1bHRbIm1lc3NhZ2UiXSA9IGYiYWRiIOaJp+ihjOWksei0pe+8mntleGN9IgogICAgICAgIHJldHVybiByZXN1bHQKCiAgICBkZXZpY2VzID0gW10KICAgIGZvciBsaW5lIGluIHByb2Muc3Rkb3V0LnNwbGl0bGluZXMoKVsxOl06CiAgICAgICAgcGFydHMgPSBsaW5lLnNwbGl0KCkKICAgICAgICBpZiBsZW4ocGFydHMpID49IDIgYW5kIHBhcnRzWzFdID09ICJkZXZpY2UiOgogICAgICAgICAgICBkZXZpY2VzLmFwcGVuZChwYXJ0c1swXSkKICAgIHJlc3VsdFsicmVhZHkiXSA9IGJvb2woZGV2aWNlcykKICAgIHJlc3VsdFsiZGV2aWNlcyJdID0gZGV2aWNlcwogICAgcmVzdWx0WyJtZXNzYWdlIl0gPSAiQURCIOato+W4uCIgaWYgZGV2aWNlcyBlbHNlICLmnKrmo4DmtYvliLDlpITkuo7lvIDmnLovUmVjb3Zlcnkg55qE6K6+5aSHIgogICAgbG9nLmluZm8oIkFEQiDmo4DmtYvvvJolcyIsIHJlc3VsdFsibWVzc2FnZSJdKQogICAgcmV0dXJuIHJlc3VsdAoKCmRlZiBkZXRlY3RfZmFzdGJvb3QoKSAtPiBEaWN0W3N0ciwgb2JqZWN0XToKICAgICIiIuajgOa1iyBGYXN0Ym9vdCDlj6/miafooYzmlofku7bkuI7lnKjnur/orr7lpIfjgIIiIiIKICAgIHJlc3VsdDogRGljdFtzdHIsIG9iamVjdF0gPSB7InJlYWR5IjogRmFsc2UsICJkZXZpY2VzIjogW10sICJtZXNzYWdlIjogIiJ9CiAgICBpZiBub3QgX2JpbmFyeV9yZWFkeSgiZmFzdGJvb3QiKToKICAgICAgICByZXN1bHRbIm1lc3NhZ2UiXSA9ICLmnKrmib7liLAgYmluL2Zhc3Rib290LmV4ZeOAgiIKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB0cnk6CiAgICAgICAgcHJvYyA9IF9ydW4oW3N0cihwYXRocy5leGVjdXRhYmxlKCJmYXN0Ym9vdCIpKSwgImRldmljZXMiXSkKICAgIGV4Y2VwdCAoT1NFcnJvciwgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZCkgYXMgZXhjOgogICAgICAgIHJlc3VsdFsibWVzc2FnZSJdID0gZiJmYXN0Ym9vdCDmiafooYzlpLHotKXvvJp7ZXhjfSIKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgZGV2aWNlcyA9IFtsaW5lLnNwbGl0KClbMF0gZm9yIGxpbmUgaW4gcHJvYy5zdGRvdXQuc3BsaXRsaW5lcygpIGlmIGxpbmUuc3RyaXAoKV0KICAgIHJlc3VsdFsicmVhZHkiXSA9IGJvb2woZGV2aWNlcykKICAgIHJlc3VsdFsiZGV2aWNlcyJdID0gZGV2aWNlcwogICAgcmVzdWx0WyJtZXNzYWdlIl0gPSAiRmFzdGJvb3Qg5q2j5bi4IiBpZiBkZXZpY2VzIGVsc2UgIuacquajgOa1i+WIsCBGYXN0Ym9vdCDorr7lpIciCiAgICBsb2cuaW5mbygiRmFzdGJvb3Qg5qOA5rWL77yaJXMiLCByZXN1bHRbIm1lc3NhZ2UiXSkKICAgIHJldHVybiByZXN1bHQKCgpkZWYgZGV0ZWN0X3NlcmlhbF9wb3J0cygpIC0+IExpc3Rbc3RyXToKICAgICIiIuaemuS4viBXaW5kb3dzIOS4suWPo+iuvuWkh+aPj+i/sO+8jOeUqOS6juivhuWIqyBFREwoOTAwOCkgLyBNVEsg56uv5Y+j44CCIiIiCiAgICBpZiBvcy5uYW1lICE9ICJudCI6CiAgICAgICAgcmV0dXJuIFtdCiAgICB0cnk6CiAgICAgICAgcHJvYyA9IF9ydW4oWyJwbnB1dGlsIiwgIi9lbnVtLWRldmljZXMiLCAiL2Nvbm5lY3RlZCIsICIvY2xhc3MiLCAiUG9ydHMiXSkKICAgIGV4Y2VwdCAoT1NFcnJvciwgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZCkgYXMgZXhjOgogICAgICAgIGxvZy53YXJuaW5nKCLkuLLlj6PmnprkuL7lpLHotKXvvJolcyIsIGV4YykKICAgICAgICByZXR1cm4gW10KCiAgICBwb3J0czogTGlzdFtzdHJdID0gW10KICAgIGZvciBsaW5lIGluIHByb2Muc3Rkb3V0LnNwbGl0bGluZXMoKToKICAgICAgICBpZiAiSW5zdGFuY2UgSUQiIGluIGxpbmUgb3IgIkRldmljZSBEZXNjcmlwdGlvbiIgaW4gbGluZSBvciAi56uv5Y+jIiBpbiBsaW5lOgogICAgICAgICAgICB2YWx1ZSA9IGxpbmUuc3BsaXQoIjoiLCAxKVstMV0uc3RyaXAoKQogICAgICAgICAgICBpZiB2YWx1ZToKICAgICAgICAgICAgICAgIHBvcnRzLmFwcGVuZCh2YWx1ZSkKICAgIHJldHVybiBwb3J0cwoKCmRlZiBkZXRlY3RfZWRsKCkgLT4gRGljdFtzdHIsIG9iamVjdF06CiAgICAiIiLmo4DmtYvpq5jpgJogOTAwOCDnq6/lj6PvvIhFREzvvInjgIIiIiIKICAgIHBvcnRzID0gZGV0ZWN0X3NlcmlhbF9wb3J0cygpCiAgICBtYXRjaGVzID0gWwogICAgICAgIHBvcnQgZm9yIHBvcnQgaW4gcG9ydHMKICAgICAgICBpZiBhbnkoa2V5d29yZCBpbiBwb3J0Lmxvd2VyKCkgZm9yIGtleXdvcmQgaW4gX0VETF9LRVlXT1JEUykKICAgIF0KICAgIHJldHVybiB7CiAgICAgICAgInJlYWR5IjogYm9vbChtYXRjaGVzKSwKICAgICAgICAicG9ydHMiOiBtYXRjaGVzLAogICAgICAgICJtZXNzYWdlIjogIuajgOa1i+WIsCA5MDA4IOerr+WPoyIgaWYgbWF0Y2hlcyBlbHNlICLmnKrmo4DmtYvliLAgOTAwOCDnq6/lj6MiLAogICAgfQoKCmRlZiBkcml2ZXJfcmVwb3J0KCkgLT4gRGljdFtzdHIsIG9iamVjdF06CiAgICAiIiLmsYfmgLvnjq/looPmiqXlkYrvvIznu5nlh7rlj6/miafooYznmoTkv67lpI3lu7rorq7jgIIiIiIKICAgIGFkYiA9IGRldGVjdF9hZGIoKQogICAgZmFzdGJvb3QgPSBkZXRlY3RfZmFzdGJvb3QoKQogICAgZWRsID0gZGV0ZWN0X2VkbCgpCiAgICBhZHZpc29yaWVzOiBMaXN0W3N0cl0gPSBbXQoKICAgIGlmIG5vdCBfYmluYXJ5X3JlYWR5KCJhZGIiKSBvciBub3QgX2JpbmFyeV9yZWFkeSgiZmFzdGJvb3QiKToKICAgICAgICBhZHZpc29yaWVzLmFwcGVuZCgiYmluIOebruW9lee8uuWwkeWumOaWuSBQbGF0Zm9ybSBUb29sc++8jOivt+S7jiBHb29nbGUg5a6Y572R5LiL6L295ZCO6Kej5Y6L5YiwIGJpbuOAgiIpCiAgICBpZiBub3QgYWRiWyJyZWFkeSJdIGFuZCBub3QgZmFzdGJvb3RbInJlYWR5Il0gYW5kIG5vdCBlZGxbInJlYWR5Il06CiAgICAgICAgYWR2aXNvcmllcy5hcHBlbmQoIuacquWPkeeOsOS7u+S9leiuvuWkh++8muivt+ehruiupCBVU0Ig57q/5pSv5oyB5pWw5o2u5Lyg6L6T44CB5bey5byA5ZCvIFVTQiDosIPor5XvvIzlubblronoo4Xlr7nlupTpqbHliqjjgIIiKQogICAgaWYgZWRsWyJyZWFkeSJdOgogICAgICAgIGFkdmlzb3JpZXMuYXBwZW5kKCLorr7lpIflpITkuo4gOTAwOCDmqKHlvI/vvIzpnIDlronoo4Xpq5jpgJogSFMtVVNCIFFETG9hZGVyIOmpseWKqOWQjuaJjeiDveS9v+eUqOe6v+WIt+W3peWFt+OAgiIpCgogICAgcmV0dXJuIHsKICAgICAgICAiYWRiIjogYWRiLAogICAgICAgICJmYXN0Ym9vdCI6IGZhc3Rib290LAogICAgICAgICJlZGwiOiBlZGwsCiAgICAgICAgImFkdmlzb3JpZXMiOiBhZHZpc29yaWVzLAogICAgICAgICJndWlkZXMiOiBEUklWRVJfR1VJREVTLAogICAgfQoKCmRlZiBvcGVuX2d1aWRlKGtleTogc3RyKSAtPiBib29sOgogICAgIiIi5Zyo6buY6K6k5rWP6KeI5Zmo5omT5byA5a6Y5pa56amx5YqoL+W3peWFt+ivtOaYjumhteOAgiIiIgogICAgdXJsID0gRFJJVkVSX0dVSURFUy5nZXQoa2V5KQogICAgaWYgbm90IHVybDoKICAgICAgICBsb2cud2FybmluZygi5pyq55+l5byV5a+86aG577yaJXMiLCBrZXkpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICB3ZWJicm93c2VyLm9wZW4odXJsKQogICAgcmV0dXJuIFRydWUK
+"""驱动检测与引导。
+
+仅做「只读检测 + 打开官方说明页」，不会静默安装任何驱动。
+"""
+
+from __future__ import annotations
+
+import os
+import subprocess
+import webbrowser
+from typing import Dict, List
+
+from . import paths
+from .logger import get_logger
+
+log = get_logger("drivers")
+
+DRIVER_GUIDES: Dict[str, str] = {
+    "adb": "https://developer.android.com/studio/run/win-usb",
+    "qualcomm": "https://www.qualcomm.com/developer/software/usb-drivers",
+    "mediatek": "https://www.mediatek.com/developers",
+    "platform_tools": "https://developer.android.com/tools/releases/platform-tools",
+}
+
+_EDL_KEYWORDS = ("qualcomm", "9008", "qdl", "hs-usb", "diag")
+
+
+def _run(cmd: List[str], timeout: int = 20) -> subprocess.CompletedProcess:
+    kwargs = {}
+    if os.name == "nt":
+        kwargs["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    return subprocess.run(
+        cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+        timeout=timeout, **kwargs
+    )
+
+
+def _binary_ready(name: str) -> bool:
+    return paths.executable(name).is_file()
+
+
+def detect_adb() -> Dict[str, object]:
+    """检测 ADB 可执行文件与在线设备。"""
+    result: Dict[str, object] = {"ready": False, "devices": [], "message": ""}
+    if not _binary_ready("adb"):
+        result["message"] = tr("未找到 bin/adb.exe，请先把官方 Platform Tools 放入 bin 目录。")
+        return result
+    try:
+        proc = _run([str(paths.executable("adb")), "devices"])
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        result["message"] = f"adb 执行失败：{exc}"
+        return result
+
+    devices = []
+    for line in proc.stdout.splitlines()[1:]:
+        parts = line.split()
+        if len(parts) >= 2 and parts[1] == "device":
+            devices.append(parts[0])
+    result["ready"] = bool(devices)
+    result["devices"] = devices
+    result["message"] = tr("ADB 正常") if devices else tr("未检测到处于开机/Recovery 的设备")
+    log.info(tr("ADB 检测：%s"), result["message"])
+    return result
+
+
+def detect_fastboot() -> Dict[str, object]:
+    """检测 Fastboot 可执行文件与在线设备。"""
+    result: Dict[str, object] = {"ready": False, "devices": [], "message": ""}
+    if not _binary_ready("fastboot"):
+        result["message"] = tr("未找到 bin/fastboot.exe。")
+        return result
+    try:
+        proc = _run([str(paths.executable("fastboot")), "devices"])
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        result["message"] = f"fastboot 执行失败：{exc}"
+        return result
+
+    devices = [line.split()[0] for line in proc.stdout.splitlines() if line.strip()]
+    result["ready"] = bool(devices)
+    result["devices"] = devices
+    result["message"] = "Fastboot 正常" if devices else tr("未检测到 Fastboot 设备")
+    log.info("Fastboot 检测：%s", result["message"])
+    return result
+
+
+def detect_serial_ports() -> List[str]:
+    """枚举 Windows 串口设备描述，用于识别 EDL(9008) / MTK 端口。"""
+    if os.name != "nt":
+        return []
+    try:
+        proc = _run(["pnputil", "/enum-devices", "/connected", "/class", "Ports"])
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        log.warning(tr("串口枚举失败：%s"), exc)
+        return []
+
+    ports: List[str] = []
+    for line in proc.stdout.splitlines():
+        if "Instance ID" in line or "Device Description" in line or tr("端口") in line:
+            value = line.split(":", 1)[-1].strip()
+            if value:
+                ports.append(value)
+    return ports
+
+
+def detect_edl() -> Dict[str, object]:
+    """检测高通 9008 端口（EDL）。"""
+    ports = detect_serial_ports()
+    matches = [
+        port for port in ports
+        if any(keyword in port.lower() for keyword in _EDL_KEYWORDS)
+    ]
+    return {
+        "ready": bool(matches),
+        "ports": matches,
+        "message": tr("检测到 9008 端口") if matches else tr("未检测到 9008 端口"),
+    }
+
+
+def driver_report() -> Dict[str, object]:
+    """汇总环境报告，给出可执行的修复建议。"""
+    adb = detect_adb()
+    fastboot = detect_fastboot()
+    edl = detect_edl()
+    advisories: List[str] = []
+
+    if not _binary_ready("adb") or not _binary_ready("fastboot"):
+        advisories.append(tr("bin 目录缺少官方 Platform Tools，请从 Google 官网下载后解压到 bin。"))
+    if not adb["ready"] and not fastboot["ready"] and not edl["ready"]:
+        advisories.append(tr("未发现任何设备：请确认 USB 线支持数据传输、已开启 USB 调试，并安装对应驱动。"))
+    if edl["ready"]:
+        advisories.append(tr("设备处于 9008 模式，需安装高通 HS-USB QDLoader 驱动后才能使用线刷工具。"))
+
+    return {
+        "adb": adb,
+        "fastboot": fastboot,
+        "edl": edl,
+        "advisories": advisories,
+        "guides": DRIVER_GUIDES,
+    }
+
+
+def open_guide(key: str) -> bool:
+    """在默认浏览器打开官方驱动/工具说明页。"""
+    url = DRIVER_GUIDES.get(key)
+    if not url:
+        log.warning(tr("未知引导项：%s"), key)
+        return False
+    webbrowser.open(url)
+    return True

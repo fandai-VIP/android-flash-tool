@@ -1,1 +1,137 @@
-IiIi5a6J5YWo6Zeo5o6n77ya5LiN5Y+v56qB56C055qE57qi57q/6YO96ZuG5Lit5Zyo6L+Z6YeM44CCCgrljp/liJnvvJoKMS4g5Lu75L2V5pOm6ZmkL+WIt+WGmeW/hemhu+acieaYvuW8j+ehruiupO+8jOS4lOmrmOmjjumZqeaTjeS9nOmcgOaJi+WKqOi+k+WFpeOAjOehruiupOaJp+ihjOOAjeOAggoyLiDmnLrlnovkuI3ljLnphY3jgIHlm7rku7bmoKHpqozlpLHotKXjgIHnlLXph4/kuI3otrMg4oCU4oCUIOS4gOW+i+emgeatouWIt+acuuOAggozLiDmsqHmnInnoa7orqTlmajvvIjkvovlpoLooqvohJrmnKznm7TmjqXosIPnlKjvvInml7bpu5jorqTmi5Lnu53vvIznu53kuI3pnZnpu5jmlL7ooYzjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgTGlzdCwgT3B0aW9uYWwKCmZyb20gLi51dGlscy5jb25maWcgaW1wb3J0IENvbmZpZwpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCmZyb20gLmRldmljZSBpbXBvcnQgRGV2aWNlSW5mbywgTU9ERV9FREwsIE1PREVfVU5LTk9XTgpmcm9tIC5maXJtd2FyZSBpbXBvcnQgVmFsaWRhdGlvblJlc3VsdAoKbG9nID0gZ2V0X2xvZ2dlcigic2FmZXR5IikKCkNPTkZJUk1fVEVYVCA9ICLnoa7orqTmiafooYwiCkNvbmZpcm1DYWxsYmFjayA9IENhbGxhYmxlW1tzdHIsIHN0ciwgc3RyXSwgYm9vbF0KCgpjbGFzcyBTYWZldHlFcnJvcihSdW50aW1lRXJyb3IpOgogICAgIiIi5a6J5YWo6Zeo5o6n5ouS57ud5pON5L2c5pe25oqb5Ye644CCIiIiCgoKQGRhdGFjbGFzcwpjbGFzcyBTYWZldHlEZWNpc2lvbjoKICAgICIiIumihOajgOe7k+iuuuOAgiIiIgoKICAgIGFsbG93ZWQ6IGJvb2wKICAgIHJlYXNvbnM6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQogICAgd2FybmluZ3M6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQoKICAgIGRlZiByYWlzZV9pZl9ibG9ja2VkKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgaWYgbm90IHNlbGYuYWxsb3dlZDoKICAgICAgICAgICAgcmFpc2UgU2FmZXR5RXJyb3IoIu+8myIuam9pbihzZWxmLnJlYXNvbnMpKQoKCmNsYXNzIFNhZmV0eUd1YXJkOgogICAgIiIi5omA5pyJ5Y2x6Zmp5pON5L2c55qE57uf5LiA5a6I6Zeo5Lq644CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvbmZpZzogT3B0aW9uYWxbQ29uZmlnXSA9IE5vbmUsCiAgICAgICAgICAgICAgICAgY29uZmlybWVyOiBPcHRpb25hbFtDb25maXJtQ2FsbGJhY2tdID0gTm9uZSkgLT4gTm9uZToKICAgICAgICBzZWxmLmNvbmZpZyA9IGNvbmZpZyBvciBDb25maWcoKQogICAgICAgIHNlbGYuX2NvbmZpcm1lciA9IGNvbmZpcm1lcgoKICAgIGRlZiBzZXRfY29uZmlybWVyKHNlbGYsIGNhbGxiYWNrOiBDb25maXJtQ2FsbGJhY2spIC0+IE5vbmU6CiAgICAgICAgIiIi55Sx55WM6Z2i5bGC5rOo5YWl5by556qX56Gu6K6k5Zmo44CCIiIiCiAgICAgICAgc2VsZi5fY29uZmlybWVyID0gY2FsbGJhY2sKCiAgICBkZWYgcHJlZmxpZ2h0KHNlbGYsIGRldmljZTogRGV2aWNlSW5mbywKICAgICAgICAgICAgICAgICAgdmFsaWRhdGlvbjogT3B0aW9uYWxbVmFsaWRhdGlvblJlc3VsdF0gPSBOb25lLAogICAgICAgICAgICAgICAgICBiYWNrdXBfZG9uZTogYm9vbCA9IEZhbHNlLAogICAgICAgICAgICAgICAgICBtb2RlOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gU2FmZXR5RGVjaXNpb246CiAgICAgICAgIiIi5Yi35py65YmN6aKE5qOA44CC6L+U5Zue6KKr5ouS57ud55qE5Y6f5Zug5YiX6KGo77yM55WM6Z2i5o2u5q2k56aB55So5oyJ6ZKu44CCIiIiCiAgICAgICAgcmVhc29uczogTGlzdFtzdHJdID0gW10KICAgICAgICB3YXJuaW5nczogTGlzdFtzdHJdID0gW10KICAgICAgICBjdXJyZW50X21vZGUgPSBtb2RlIG9yIHNlbGYuY29uZmlnLmdldCgibW9kZSIsICJiZWdpbm5lciIpCgogICAgICAgIGlmIG5vdCBkZXZpY2UuY29ubmVjdGVkIG9yIGRldmljZS5tb2RlID09IE1PREVfVU5LTk9XTjoKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQoIuacquajgOa1i+WIsOiuvuWkhyIpCiAgICAgICAgaWYgdmFsaWRhdGlvbiBpcyBOb25lOgogICAgICAgICAgICByZWFzb25zLmFwcGVuZCgi5bCa5pyq6YCJ5oup5bm25qCh6aqM5Zu65Lu2IikKICAgICAgICBlbHNlOgogICAgICAgICAgICBpZiBub3QgdmFsaWRhdGlvbi5vazoKICAgICAgICAgICAgICAgIHJlYXNvbnMuZXh0ZW5kKHZhbGlkYXRpb24uZXJyb3JzKQogICAgICAgICAgICBpZiBub3QgdmFsaWRhdGlvbi52ZXJpZmllZCBhbmQgY3VycmVudF9tb2RlID09ICJiZWdpbm5lciI6CiAgICAgICAgICAgICAgICByZWFzb25zLmFwcGVuZCgi5Zu65Lu25pyq6YCa6L+H5a6M5pW05oCn5qCh6aqM77yM5paw5omL5qih5byP56aB5q2i5Yi35py6IikKICAgICAgICAgICAgZWxpZiBub3QgdmFsaWRhdGlvbi52ZXJpZmllZDoKICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZCgi5Zu65Lu25pyq6YCa6L+H5a6M5pW05oCn5qCh6aqM77yM6K+356Gu6K6k5p2l5rqQ5Y+v6Z2gIikKCiAgICAgICAgbWluaW11bSA9IGludChzZWxmLmNvbmZpZy5nZXQoIm1pbl9iYXR0ZXJ5IiwgMjApKQogICAgICAgIGlmIGRldmljZS5iYXR0ZXJ5IGlzIG5vdCBOb25lOgogICAgICAgICAgICBpZiBkZXZpY2UuYmF0dGVyeSA8IG1pbmltdW06CiAgICAgICAgICAgICAgICByZWFzb25zLmFwcGVuZChmIueUtemHj+S4jei2s++8muW9k+WJjSB7ZGV2aWNlLmJhdHRlcnl9Je+8jOS9juS6juWuieWFqOmYiOWAvCB7bWluaW11bX0lIikKICAgICAgICAgICAgZWxpZiBkZXZpY2UuYmF0dGVyeSA8IG1pbmltdW0gKyAxMDoKICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZChmIueUtemHj+WBj+S9ju+8iHtkZXZpY2UuYmF0dGVyeX0l77yJ77yM5bu66K6u5YWF55S15ZCO5YaN5Yi35py6IikKICAgICAgICBlbGlmIGRldmljZS5tb2RlICE9IE1PREVfRURMOgogICAgICAgICAgICB3YXJuaW5ncy5hcHBlbmQoIuaXoOazleivu+WPlueUtemHj++8jOivt+ehruiupOiuvuWkh+eUtemHj+WFhei2syIpCgogICAgICAgIGlmIHZhbGlkYXRpb24gYW5kIHZhbGlkYXRpb24uaW5mbyBhbmQgdmFsaWRhdGlvbi5pbmZvLmtpbmQgPT0gIm1ibiI6CiAgICAgICAgICAgIGlmIGRldmljZS5tb2RlICE9IE1PREVfRURMOgogICAgICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQoIk1CTiDlm7rku7bku4XlhYHorrjlnKggOTAwOChFREwpIOaooeW8j+S4i+WIt+WGmSIpCiAgICAgICAgZWxpZiBkZXZpY2UubW9kZSA9PSBNT0RFX0VETDoKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQoIuiuvuWkh+WkhOS6jiA5MDA4IOaooeW8j++8jOaZrumAmiBBREIvRmFzdGJvb3Qg5Zu65Lu25peg5rOV5Yi35YaZIikKCiAgICAgICAgaWYgKGN1cnJlbnRfbW9kZSA9PSAiYmVnaW5uZXIiIGFuZCBzZWxmLmNvbmZpZy5nZXQoImF1dG9fYmFja3VwX2NyaXRpY2FsIiwgVHJ1ZSkKICAgICAgICAgICAgICAgIGFuZCBkZXZpY2UuY3JpdGljYWxfcGFydGl0aW9ucyBhbmQgbm90IGJhY2t1cF9kb25lKToKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQoIuaWsOaJi+aooeW8j+W/hemhu+WFiOWkh+S7veWFs+mUruWIhuWMuu+8miIgKyAiLCAiLmpvaW4oZGV2aWNlLmNyaXRpY2FsX3BhcnRpdGlvbnMpKQoKICAgICAgICBpZiBkZXZpY2UuYm9vdGxvYWRlcl9sb2NrZWQgaXMgVHJ1ZSBhbmQgdmFsaWRhdGlvbiBhbmQgdmFsaWRhdGlvbi5pbmZvOgogICAgICAgICAgICBpZiB2YWxpZGF0aW9uLmluZm8ua2luZCA9PSAiemlwIjoKICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZCgiQm9vdGxvYWRlciDlpITkuo7plIHlrprnirbmgIHvvIzljaHliLfljIXlj6/og73ml6Dms5XliLflhaUiKQoKICAgICAgICBkZWNpc2lvbiA9IFNhZmV0eURlY2lzaW9uKGFsbG93ZWQ9bm90IHJlYXNvbnMsIHJlYXNvbnM9cmVhc29ucywgd2FybmluZ3M9d2FybmluZ3MpCiAgICAgICAgbG9nLmluZm8oIuWIt+acuumihOajgO+8miVzIHwg5ouS57udPSVzIiwgIumAmui/hyIgaWYgZGVjaXNpb24uYWxsb3dlZCBlbHNlICLmi6bmiKoiLAogICAgICAgICAgICAgICAgICLvvJsiLmpvaW4ocmVhc29ucykgb3IgIuaXoCIpCiAgICAgICAgcmV0dXJuIGRlY2lzaW9uCgogICAgZGVmIGNvbmZpcm0oc2VsZiwgdGl0bGU6IHN0ciwgbWVzc2FnZTogc3RyLCBjb25maXJtX3RleHQ6IHN0ciA9ICIiKSAtPiBib29sOgogICAgICAgICIiIumAmueUqOS6jOasoeehruiupOOAguaXoOehruiupOWZqOaXtum7mOiupOaLkue7ne+8iGZhaWwtY2xvc2Vk77yJ44CCIiIiCiAgICAgICAgaWYgc2VsZi5fY29uZmlybWVyIGlzIE5vbmU6CiAgICAgICAgICAgIGxvZy5lcnJvcigi5pyq5rOo5YaM56Gu6K6k5Zmo77yM5pON5L2c6KKr5ouS57ud77yaJXMiLCB0aXRsZSkKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgdHJ5OgogICAgICAgICAgICBhcHByb3ZlZCA9IGJvb2woc2VsZi5fY29uZmlybWVyKHRpdGxlLCBtZXNzYWdlLCBjb25maXJtX3RleHQpKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOiAgIyDnlYzpnaLlm57osIPlvILluLjlkIzmoLfop4bkuLrmi5Lnu50KICAgICAgICAgICAgbG9nLmV4Y2VwdGlvbigi56Gu6K6k5Zue6LCD5byC5bi477yaJXMiLCBleGMpCiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIGxvZy5pbmZvKCLnoa7orqTnu5PmnpzvvJolcyAtPiAlcyIsIHRpdGxlLCAi5ZCM5oSPIiBpZiBhcHByb3ZlZCBlbHNlICLmi5Lnu50iKQogICAgICAgIHJldHVybiBhcHByb3ZlZAoKICAgIGRlZiBjb25maXJtX2Rhbmdlcm91cyhzZWxmLCBvcGVyYXRpb246IHN0ciwgZGV0YWlsczogc3RyKSAtPiBib29sOgogICAgICAgICIiIumrmOmjjumZqeaTjeS9nO+8muW/hemhu+aJi+WKqOi+k+WFpeOAjOehruiupOaJp+ihjOOAjeOAgiIiIgogICAgICAgIG1lc3NhZ2UgPSAoCiAgICAgICAgICAgIGYi6auY6aOO6Zmp5pON5L2c77yae29wZXJhdGlvbn1cblxue2RldGFpbHN9XG5cbiIKICAgICAgICAgICAgZiLmraTmk43kvZzkuI3lj6/mkqTplIDvvIzlj6/og73lr7zoh7Torr7lpIflj5jnoJbmiJbmlbDmja7msLjkuYXkuKLlpLHjgIJcbiIKICAgICAgICAgICAgZiLlpoLnoa7orqTnu6fnu63vvIzor7flnKjkuIvmlrnovpPlhaXvvJp7Q09ORklSTV9URVhUfSIKICAgICAgICApCiAgICAgICAgcmV0dXJuIHNlbGYuY29uZmlybShmIuWNsemZqeaTjeS9nOehruiupCAtIHtvcGVyYXRpb259IiwgbWVzc2FnZSwgQ09ORklSTV9URVhUKQoKICAgIGRlZiBjb25maXJtX2ZsYXNoKHNlbGYsIHBhcnRpdGlvbjogc3RyLCBpbWFnZTogc3RyKSAtPiBib29sOgogICAgICAgICIiIuavj+S4gOasoeWIt+WGmemDveimgeWNleeLrOehruiupO+8jOemgeatouaJuemHj+mdmem7mOWIt+WGmeOAgiIiIgogICAgICAgIG1lc3NhZ2UgPSAoCiAgICAgICAgICAgIGYi5Y2z5bCG5Yi35YaZ5YiG5Yy677yae3BhcnRpdGlvbn1cbumVnOWDj+aWh+S7tu+8mntpbWFnZX1cblxuIgogICAgICAgICAgICAi5Yi35YaZ6L+H56iL5Lit6K+35Yu/5pat5byAIFVTQiDmiJblhbPpl63nqIvluo/jgILnoa7orqTnu6fnu63lkJfvvJ8iCiAgICAgICAgKQogICAgICAgIHJldHVybiBzZWxmLmNvbmZpcm0oIuWIt+WGmeehruiupCIsIG1lc3NhZ2UsICIiKQo=
+"""安全门控：不可突破的红线都集中在这里。
+
+原则：
+1. 任何擦除/刷写必须有显式确认，且高风险操作需手动输入「确认执行」。
+2. 机型不匹配、固件校验失败、电量不足 —— 一律禁止刷机。
+3. 没有确认器（例如被脚本直接调用）时默认拒绝，绝不静默放行。
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from typing import Callable, List, Optional
+
+from ..utils.config import Config
+from ..utils.logger import get_logger
+from .device import DeviceInfo, MODE_EDL, MODE_UNKNOWN
+from .firmware import ValidationResult
+from ..utils.i18n import tr
+
+log = get_logger("safety")
+
+def confirm_text() -> str:
+    """当前语言下的手动确认文字（安全红线：必须原样输入）。"""
+    return tr("确认执行")
+
+
+ConfirmCallback = Callable[[str, str, str], bool]
+
+
+class SafetyError(RuntimeError):
+    """安全门控拒绝操作时抛出。"""
+
+
+@dataclass
+class SafetyDecision:
+    """预检结论。"""
+
+    allowed: bool
+    reasons: List[str] = field(default_factory=list)
+    warnings: List[str] = field(default_factory=list)
+
+    def raise_if_blocked(self) -> None:
+        if not self.allowed:
+            raise SafetyError("；".join(self.reasons))
+
+
+class SafetyGuard:
+    """所有危险操作的统一守门人。"""
+
+    def __init__(self, config: Optional[Config] = None,
+                 confirmer: Optional[ConfirmCallback] = None) -> None:
+        self.config = config or Config()
+        self._confirmer = confirmer
+
+    def set_confirmer(self, callback: ConfirmCallback) -> None:
+        """由界面层注入弹窗确认器。"""
+        self._confirmer = callback
+
+    def preflight(self, device: DeviceInfo,
+                  validation: Optional[ValidationResult] = None,
+                  backup_done: bool = False,
+                  mode: Optional[str] = None) -> SafetyDecision:
+        """刷机前预检。返回被拒绝的原因列表，界面据此禁用按钮。"""
+        reasons: List[str] = []
+        warnings: List[str] = []
+        current_mode = mode or self.config.get("mode", "beginner")
+
+        if not device.connected or device.mode == MODE_UNKNOWN:
+            reasons.append(tr("未检测到设备"))
+        if validation is None:
+            reasons.append(tr("尚未选择并校验固件"))
+        else:
+            if not validation.ok:
+                reasons.extend(validation.errors)
+            if not validation.verified and current_mode == "beginner":
+                reasons.append(tr("固件未通过完整性校验，新手模式禁止刷机"))
+            elif not validation.verified:
+                warnings.append(tr("固件未通过完整性校验，请确认来源可靠"))
+
+        minimum = int(self.config.get("min_battery", 20))
+        if device.battery is not None:
+            if device.battery < minimum:
+                reasons.append(f"电量不足：当前 {device.battery}%，低于安全阈值 {minimum}%")
+            elif device.battery < minimum + 10:
+                warnings.append(f"电量偏低（{device.battery}%），建议充电后再刷机")
+        elif device.mode != MODE_EDL:
+            warnings.append(tr("无法读取电量，请确认设备电量充足"))
+
+        if validation and validation.info and validation.info.kind == "mbn":
+            if device.mode != MODE_EDL:
+                reasons.append(tr("MBN 固件仅允许在 9008(EDL) 模式下刷写"))
+        elif device.mode == MODE_EDL:
+            reasons.append(tr("设备处于 9008 模式，普通 ADB/Fastboot 固件无法刷写"))
+
+        if (current_mode == "beginner" and self.config.get("auto_backup_critical", True)
+                and device.critical_partitions and not backup_done):
+            reasons.append(tr("新手模式必须先备份关键分区：") + ", ".join(device.critical_partitions))
+
+        if device.bootloader_locked is True and validation and validation.info:
+            if validation.info.kind == "zip":
+                warnings.append(tr("Bootloader 处于锁定状态，卡刷包可能无法刷入"))
+
+        decision = SafetyDecision(allowed=not reasons, reasons=reasons, warnings=warnings)
+        log.info(tr("刷机预检：%s | 拒绝=%s"), tr("通过") if decision.allowed else tr("拦截"),
+                 "；".join(reasons) or tr("无"))
+        return decision
+
+    def confirm(self, title: str, message: str, confirm_text: str = "") -> bool:
+        """通用二次确认。无确认器时默认拒绝（fail-closed）。"""
+        if self._confirmer is None:
+            log.error(tr("未注册确认器，操作被拒绝：%s"), title)
+            return False
+        try:
+            approved = bool(self._confirmer(title, message, confirm_text))
+        except Exception as exc:  # 界面回调异常同样视为拒绝
+            log.exception(tr("确认回调异常：%s"), exc)
+            return False
+        log.info(tr("确认结果：%s -> %s"), title, tr("同意") if approved else tr("拒绝"))
+        return approved
+
+    def confirm_dangerous(self, operation: str, details: str) -> bool:
+        """高风险操作：必须手动输入「确认执行」。"""
+        token = confirm_text()
+        message = (
+            tr("高风险操作：") + operation + "\n\n" + details + "\n\n"
+            + tr("此操作不可撤销，可能导致设备变砖或数据永久丢失。\n如确认继续，请在下方输入：")
+            + token
+        )
+        return self.confirm(tr("危险操作确认 - ") + operation, message, token)
+
+    def confirm_flash(self, partition: str, image: str) -> bool:
+        """每一次刷写都要单独确认，禁止批量静默刷写。"""
+        message = (
+            tr("即将刷写分区：") + partition + "\n" + tr("镜像文件：") + image + "\n\n"
+            + tr("刷写过程中请勿断开 USB 或关闭程序。确认继续吗？")
+        )
+        return self.confirm(tr("刷写确认"), message, "")

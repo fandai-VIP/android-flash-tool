@@ -1,1 +1,230 @@
-IiIi5Zu65Lu26K+G5Yir5LiO5aSa6YeN5qCh6aqM44CCCgrmlK/mjIHljaHliLcgWklQ44CB5YiG5Yy6IElNR+OAgemrmOmAmiBNQk7vvJvmoKHpqoznoIHjgIHmnLrlnovjgIHmoLzlvI/kuInph43miorlhbPjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgcmUKaW1wb3J0IHppcGZpbGUKZnJvbSBkYXRhY2xhc3NlcyBpbXBvcnQgZGF0YWNsYXNzLCBmaWVsZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IERpY3QsIExpc3QsIE9wdGlvbmFsCgpmcm9tIC4udXRpbHMgaW1wb3J0IGNoZWNrc3VtCmZyb20gLi51dGlscy5sb2dnZXIgaW1wb3J0IGdldF9sb2dnZXIKZnJvbSAuZGV2aWNlIGltcG9ydCBEZXZpY2VJbmZvCgpsb2cgPSBnZXRfbG9nZ2VyKCJmaXJtd2FyZSIpCgpfU1VQUE9SVEVEX1NVRkZJWEVTID0geyIuemlwIiwgIi5pbWciLCAiLm1ibiJ9Cl9TUEFSU0VfTUFHSUMgPSBieXRlcy5mcm9taGV4KCIzYWZmMjZlZCIpCl9CT0FSRF9SRSA9IHJlLmNvbXBpbGUociJyZXF1aXJlXHMrYm9hcmQ9KFtcdywuLV0rKSIsIHJlLkkpCl9QUkVfREVWSUNFX1JFID0gcmUuY29tcGlsZShyIl5wcmUtZGV2aWNlPSguKykkIiwgcmUuSSB8IHJlLk0pCgoKQGRhdGFjbGFzcwpjbGFzcyBGaXJtd2FyZUluZm86CiAgICAiIiLlm7rku7blhYPkv6Hmga/jgIIiIiIKCiAgICBwYXRoOiBQYXRoCiAgICBraW5kOiBzdHIgPSAidW5rbm93biIgICAgICAgICAgICAgICAgICMgemlwIC8gaW1nIC8gbWJuIC8gdW5rbm93bgogICAgY29kZW5hbWVzOiBMaXN0W3N0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGZpbGVzOiBMaXN0W1BhdGhdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWxpc3QpCiAgICBzaXplOiBpbnQgPSAwCiAgICBoYXNoZXM6IERpY3Rbc3RyLCBzdHJdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWRpY3QpCiAgICBleHBlY3RlZF9oYXNoOiBzdHIgPSAiIgogICAgaGFzaF9zb3VyY2U6IHN0ciA9ICJub25lIiAgICAgICAgICAgICAjIHNpZGVjYXIgLyB1c2VyIC8gbm9uZQogICAgbWV0YWRhdGE6IERpY3Rbc3RyLCBzdHJdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWRpY3QpCgogICAgQHByb3BlcnR5CiAgICBkZWYgaW50ZWdyaXR5X3ZlcmlmaWVkKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuaGFzaF9zb3VyY2UgaW4geyJzaWRlY2FyIiwgInVzZXIifQoKCkBkYXRhY2xhc3MKY2xhc3MgVmFsaWRhdGlvblJlc3VsdDoKICAgICIiIuagoemqjOe7k+iuuuOAgmVycm9ycyDpnZ7nqbrmiJYgdmVyaWZpZWQ9RmFsc2Ug5pe256aB5q2i5Yi35py644CCIiIiCgogICAgb2s6IGJvb2wKICAgIHZlcmlmaWVkOiBib29sCiAgICBlcnJvcnM6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQogICAgd2FybmluZ3M6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQogICAgaW5mbzogT3B0aW9uYWxbRmlybXdhcmVJbmZvXSA9IE5vbmUKCgpjbGFzcyBGaXJtd2FyZVBhcnNlcjoKICAgICIiIuino+aekOWbuuS7tuagvOW8j+OAgeacuuWei+S/oeaBr+WSjOagoemqjOaWh+S7tuOAgiIiIgoKICAgIGRlZiBwYXJzZShzZWxmLCBwYXRoOiBQYXRoKSAtPiBGaXJtd2FyZUluZm86CiAgICAgICAgcGF0aCA9IFBhdGgocGF0aCkKICAgICAgICBpZiBub3QgcGF0aC5pc19maWxlKCk6CiAgICAgICAgICAgIHJhaXNlIEZpbGVOb3RGb3VuZEVycm9yKGYi5Zu65Lu25LiN5a2Y5Zyo77yae3BhdGh9IikKICAgICAgICBzdWZmaXggPSBwYXRoLnN1ZmZpeC5sb3dlcigpCiAgICAgICAgaWYgc3VmZml4IG5vdCBpbiBfU1VQUE9SVEVEX1NVRkZJWEVTOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi5LiN5pSv5oyB55qE5Zu65Lu25qC85byP77yae3N1ZmZpeCBvciAnKOaXoOWQjue8gCknfSIpCgogICAgICAgIGluZm8gPSBGaXJtd2FyZUluZm8ocGF0aD1wYXRoLCBzaXplPXBhdGguc3RhdCgpLnN0X3NpemUpCiAgICAgICAgaW5mby5raW5kID0gc3VmZml4LmxzdHJpcCgiLiIpCiAgICAgICAgaWYgaW5mby5raW5kID09ICJ6aXAiOgogICAgICAgICAgICBzZWxmLl9wYXJzZV96aXAoaW5mbykKICAgICAgICBlbGlmIGluZm8ua2luZCA9PSAiaW1nIjoKICAgICAgICAgICAgc2VsZi5fcGFyc2VfaW1nKGluZm8pCiAgICAgICAgZWxzZToKICAgICAgICAgICAgc2VsZi5fcGFyc2VfbWJuKGluZm8pCgogICAgICAgIHNlbGYuX2xvYWRfc2lkZWNhcihpbmZvKQogICAgICAgIHJldHVybiBpbmZvCgogICAgZGVmIF9wYXJzZV96aXAoc2VsZiwgaW5mbzogRmlybXdhcmVJbmZvKSAtPiBOb25lOgogICAgICAgIHdpdGggemlwZmlsZS5aaXBGaWxlKGluZm8ucGF0aCkgYXMgYXJjaGl2ZToKICAgICAgICAgICAgbmFtZXMgPSBhcmNoaXZlLm5hbWVsaXN0KCkKICAgICAgICAgICAgaW5mby5tZXRhZGF0YVsiZW50cmllcyJdID0gc3RyKGxlbihuYW1lcykpCiAgICAgICAgICAgIGZvciBuYW1lIGluIG5hbWVzOgogICAgICAgICAgICAgICAgbG93ZXIgPSBuYW1lLmxvd2VyKCkKICAgICAgICAgICAgICAgIGlmIGxvd2VyLmVuZHN3aXRoKCgiLmltZyIsICIubWJuIikpOgogICAgICAgICAgICAgICAgICAgIGluZm8uZmlsZXMuYXBwZW5kKFBhdGgobmFtZSkpCgogICAgICAgICAgICAgICAgaWYgbG93ZXIuZW5kc3dpdGgoImFuZHJvaWQtaW5mby50eHQiKToKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gYXJjaGl2ZS5yZWFkKG5hbWUpLmRlY29kZSgidXRmLTgiLCBlcnJvcnM9Imlnbm9yZSIpCiAgICAgICAgICAgICAgICAgICAgZm9yIG1hdGNoIGluIF9CT0FSRF9SRS5maW5kaXRlcih0ZXh0KToKICAgICAgICAgICAgICAgICAgICAgICAgaW5mby5jb2RlbmFtZXMuZXh0ZW5kKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFydC5zdHJpcCgpIGZvciBwYXJ0IGluIG1hdGNoLmdyb3VwKDEpLnNwbGl0KCIsIikgaWYgcGFydC5zdHJpcCgpCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlmIGxvd2VyLmVuZHN3aXRoKCJtZXRhZGF0YSIpOgogICAgICAgICAgICAgICAgICAgIHRleHQgPSBhcmNoaXZlLnJlYWQobmFtZSkuZGVjb2RlKCJ1dGYtOCIsIGVycm9ycz0iaWdub3JlIikKICAgICAgICAgICAgICAgICAgICBmb3IgbGluZSBpbiB0ZXh0LnNwbGl0bGluZXMoKToKICAgICAgICAgICAgICAgICAgICAgICAgaWYgIj0iIGluIGxpbmU6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXksIHZhbHVlID0gbGluZS5zcGxpdCgiPSIsIDEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbmZvLm1ldGFkYXRhW2tleS5zdHJpcCgpXSA9IHZhbHVlLnN0cmlwKCkKICAgICAgICAgICAgICAgICAgICBwcmVfZGV2aWNlID0gX1BSRV9ERVZJQ0VfUkUuc2VhcmNoKHRleHQpCiAgICAgICAgICAgICAgICAgICAgaWYgcHJlX2RldmljZToKICAgICAgICAgICAgICAgICAgICAgICAgaW5mby5jb2RlbmFtZXMuZXh0ZW5kKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFydC5zdHJpcCgpIGZvciBwYXJ0IGluIHByZV9kZXZpY2UuZ3JvdXAoMSkuc3BsaXQoIiwiKSBpZiBwYXJ0LnN0cmlwKCkKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgIGluZm8uY29kZW5hbWVzID0gc29ydGVkKHNldChpbmZvLmNvZGVuYW1lcykpCgogICAgZGVmIF9wYXJzZV9pbWcoc2VsZiwgaW5mbzogRmlybXdhcmVJbmZvKSAtPiBOb25lOgogICAgICAgIHdpdGggaW5mby5wYXRoLm9wZW4oInJiIikgYXMgc3RyZWFtOgogICAgICAgICAgICBtYWdpYyA9IHN0cmVhbS5yZWFkKDQpCiAgICAgICAgaW5mby5tZXRhZGF0YVsibGF5b3V0Il0gPSAic3BhcnNlIiBpZiBtYWdpYyA9PSBfU1BBUlNFX01BR0lDIGVsc2UgInJhdyIKICAgICAgICBpbmZvLm1ldGFkYXRhWyJwYXJ0aXRpb25faGludCJdID0gaW5mby5wYXRoLnN0ZW0ubG93ZXIoKQogICAgICAgIGluZm8uZmlsZXMgPSBbaW5mby5wYXRoXQoKICAgIGRlZiBfcGFyc2VfbWJuKHNlbGYsIGluZm86IEZpcm13YXJlSW5mbykgLT4gTm9uZToKICAgICAgICBpbmZvLm1ldGFkYXRhWyJsYXlvdXQiXSA9ICJxdWFsY29tbS1tYm4iCiAgICAgICAgaW5mby5maWxlcyA9IFtpbmZvLnBhdGhdCgogICAgZGVmIF9sb2FkX3NpZGVjYXIoc2VsZiwgaW5mbzogRmlybXdhcmVJbmZvKSAtPiBOb25lOgogICAgICAgICIiIuS8mOWFiOafpeaJviA85Zu65Lu25ZCNPi5zaGEyNTYgLyAubWQ177yM5Lul5Y+K5ZCM5ZCNIF9zaGEyNTYudHh044CCIiIiCiAgICAgICAgY2FuZGlkYXRlcyA9IFsKICAgICAgICAgICAgaW5mby5wYXRoLndpdGhfc3VmZml4KGluZm8ucGF0aC5zdWZmaXggKyAiLnNoYTI1NiIpLAogICAgICAgICAgICBpbmZvLnBhdGgud2l0aF9zdWZmaXgoaW5mby5wYXRoLnN1ZmZpeCArICIubWQ1IiksCiAgICAgICAgICAgIGluZm8ucGF0aC53aXRoX25hbWUoZiJ7aW5mby5wYXRoLnN0ZW19X3NoYTI1Ni50eHQiKSwKICAgICAgICAgICAgaW5mby5wYXRoLndpdGhfbmFtZShmIntpbmZvLnBhdGguc3RlbX0ubWQ1IiksCiAgICAgICAgXQogICAgICAgIGZvciBjYW5kaWRhdGUgaW4gY2FuZGlkYXRlczoKICAgICAgICAgICAgaWYgY2FuZGlkYXRlLmlzX2ZpbGUoKToKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBhbGdvcml0aG0sIGV4cGVjdGVkLCBfID0gY2hlY2tzdW0ucGFyc2VfY2hlY2tzdW1fZmlsZShjYW5kaWRhdGUpCiAgICAgICAgICAgICAgICAgICAgaW5mby5leHBlY3RlZF9oYXNoID0gZXhwZWN0ZWQKICAgICAgICAgICAgICAgICAgICBpbmZvLmhhc2hfc291cmNlID0gInNpZGVjYXIiCiAgICAgICAgICAgICAgICAgICAgaW5mby5tZXRhZGF0YVsiY2hlY2tzdW1fZmlsZSJdID0gY2FuZGlkYXRlLm5hbWUKICAgICAgICAgICAgICAgICAgICBpbmZvLmhhc2hlc1thbGdvcml0aG1dID0gZXhwZWN0ZWQKICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yIGFzIGV4YzoKICAgICAgICAgICAgICAgICAgICBsb2cud2FybmluZygi5qCh6aqM5paH5Lu2ICVzIOino+aekOWksei0pe+8miVzIiwgY2FuZGlkYXRlLm5hbWUsIGV4YykKCiAgICBkZWYgZXh0cmFjdChzZWxmLCBpbmZvOiBGaXJtd2FyZUluZm8sIG91dHB1dF9kaXI6IFBhdGgpIC0+IExpc3RbUGF0aF06CiAgICAgICAgIiIi5a6J5YWo6Kej5Y6LIFpJUCDlhoXnmoQgaW1nL21ibu+8iOaLkue7nei3r+W+hOepv+i2iu+8ie+8jOi/lOWbnuWunumZheaWh+S7tuWIl+ihqOOAgiIiIgogICAgICAgIG91dHB1dF9kaXIgPSBQYXRoKG91dHB1dF9kaXIpCiAgICAgICAgb3V0cHV0X2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgaWYgaW5mby5raW5kICE9ICJ6aXAiOgogICAgICAgICAgICByZXR1cm4gW2luZm8ucGF0aF0KCiAgICAgICAgZXh0cmFjdGVkOiBMaXN0W1BhdGhdID0gW10KICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShpbmZvLnBhdGgpIGFzIGFyY2hpdmU6CiAgICAgICAgICAgIGZvciBtZW1iZXIgaW4gYXJjaGl2ZS5uYW1lbGlzdCgpOgogICAgICAgICAgICAgICAgaWYgbm90IG1lbWJlci5sb3dlcigpLmVuZHN3aXRoKCgiLmltZyIsICIubWJuIikpOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICBuYW1lID0gUGF0aChtZW1iZXIpLm5hbWUKICAgICAgICAgICAgICAgIGlmIG5vdCBuYW1lIG9yIG5hbWUgaW4geyIuIiwgIi4uIn06CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIHRhcmdldCA9IG91dHB1dF9kaXIgLyBuYW1lCiAgICAgICAgICAgICAgICB3aXRoIGFyY2hpdmUub3BlbihtZW1iZXIpIGFzIHNvdXJjZSwgdGFyZ2V0Lm9wZW4oIndiIikgYXMgc2luazoKICAgICAgICAgICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgICAgICAgICBjaHVuayA9IHNvdXJjZS5yZWFkKDEwMjQgKiAxMDI0KQogICAgICAgICAgICAgICAgICAgICAgICBpZiBub3QgY2h1bms6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgICAgICAgICBzaW5rLndyaXRlKGNodW5rKQogICAgICAgICAgICAgICAgZXh0cmFjdGVkLmFwcGVuZCh0YXJnZXQpCiAgICAgICAgaW5mby5maWxlcyA9IGV4dHJhY3RlZAogICAgICAgIGxvZy5pbmZvKCLlm7rku7blt7Lop6PljovliLAgJXPvvIzlhbEgJWQg5Liq6ZWc5YOPIiwgb3V0cHV0X2RpciwgbGVuKGV4dHJhY3RlZCkpCiAgICAgICAgcmV0dXJuIGV4dHJhY3RlZAoKCmNsYXNzIEZpcm13YXJlVmFsaWRhdG9yOgogICAgIiIi5oyJ44CM5a6M5pW05oCnIC0+IOacuuWeiyAtPiDmoLzlvI/jgI3pobrluo/moKHpqozlm7rku7bjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcGFyc2VyOiBPcHRpb25hbFtGaXJtd2FyZVBhcnNlcl0gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHNlbGYucGFyc2VyID0gcGFyc2VyIG9yIEZpcm13YXJlUGFyc2VyKCkKCiAgICBkZWYgdmFsaWRhdGUoc2VsZiwgcGF0aDogUGF0aCwgZGV2aWNlOiBEZXZpY2VJbmZvLAogICAgICAgICAgICAgICAgIGV4cGVjdGVkX2hhc2g6IHN0ciA9ICIiLCBleHRyYWN0X2RpcjogT3B0aW9uYWxbUGF0aF0gPSBOb25lLAogICAgICAgICAgICAgICAgIHByb2dyZXNzX2NiPU5vbmUpIC0+IFZhbGlkYXRpb25SZXN1bHQ6CiAgICAgICAgZXJyb3JzOiBMaXN0W3N0cl0gPSBbXQogICAgICAgIHdhcm5pbmdzOiBMaXN0W3N0cl0gPSBbXQoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGluZm8gPSBzZWxmLnBhcnNlci5wYXJzZShQYXRoKHBhdGgpKQogICAgICAgIGV4Y2VwdCAoT1NFcnJvciwgVmFsdWVFcnJvciwgemlwZmlsZS5CYWRaaXBGaWxlKSBhcyBleGM6CiAgICAgICAgICAgIHJldHVybiBWYWxpZGF0aW9uUmVzdWx0KG9rPUZhbHNlLCB2ZXJpZmllZD1GYWxzZSwgZXJyb3JzPVtmIuWbuuS7tuino+aekOWksei0pe+8mntleGN9Il0pCgogICAgICAgIGlmIGV4cGVjdGVkX2hhc2g6CiAgICAgICAgICAgIGluZm8uZXhwZWN0ZWRfaGFzaCA9IGV4cGVjdGVkX2hhc2guc3RyaXAoKS5sb3dlcigpCiAgICAgICAgICAgIGluZm8uaGFzaF9zb3VyY2UgPSAidXNlciIKCiAgICAgICAgaWYgaW5mby5oYXNoX3NvdXJjZSAhPSAibm9uZSI6CiAgICAgICAgICAgIG9rLCBkZXRhaWwgPSBjaGVja3N1bS52ZXJpZnlfaGFzaCgKICAgICAgICAgICAgICAgIGluZm8ucGF0aCwgaW5mby5leHBlY3RlZF9oYXNoLCAic2hhMjU2IiwgcHJvZ3Jlc3NfY2IKICAgICAgICAgICAgKQogICAgICAgICAgICBpbmZvLmhhc2hlc1sic2hhMjU2X2FjdHVhbCJdID0gZGV0YWlsLnNwbGl0KCLlrp7pmYUgIilbLTFdIGlmICLlrp7pmYUgIiBpbiBkZXRhaWwgZWxzZSAiIgogICAgICAgICAgICBpZiBub3Qgb2s6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYi5Zu65Lu25qCh6aqM56CB5LiN5Yy56YWN77yIe2RldGFpbH3vvIkiKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgbG9nLmluZm8oIuWbuuS7tuWujOaVtOaAp+agoemqjOmAmui/h++8miVzIiwgaW5mby5wYXRoLm5hbWUpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgd2FybmluZ3MuYXBwZW5kKCLmnKrmib7liLDmoKHpqozmlofku7bvvIzml6Dms5Xpqozor4Hlm7rku7blrozmlbTmgKfvvJvlu7rorq7mlL7lhaXlkIznm67lvZUgLnNoYTI1NiDmlofku7bjgIIiKQoKICAgICAgICBpZiBleHRyYWN0X2RpciBhbmQgaW5mby5raW5kID09ICJ6aXAiOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBzZWxmLnBhcnNlci5leHRyYWN0KGluZm8sIGV4dHJhY3RfZGlyKQogICAgICAgICAgICBleGNlcHQgKE9TRXJyb3IsIHppcGZpbGUuQmFkWmlwRmlsZSkgYXMgZXhjOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIuWbuuS7tuino+WOi+Wksei0pe+8mntleGN9IikKICAgICAgICBpZiBub3QgaW5mby5maWxlczoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgi5Zu65Lu25Lit5rKh5pyJ5Y+v5Yi35YaZ55qE6ZWc5YOP5paH5Lu244CCIikKCiAgICAgICAgZGV2aWNlX2NvZGVuYW1lID0gKGRldmljZS5jb2RlbmFtZSBvciAiIikuc3RyaXAoKS5sb3dlcigpCiAgICAgICAgaWYgaW5mby5jb2RlbmFtZXM6CiAgICAgICAgICAgIGNhbmRpZGF0ZXMgPSB7bmFtZS5zdHJpcCgpLmxvd2VyKCkgZm9yIG5hbWUgaW4gaW5mby5jb2RlbmFtZXN9CiAgICAgICAgICAgIGlmIGRldmljZV9jb2RlbmFtZSBhbmQgZGV2aWNlX2NvZGVuYW1lIG5vdCBpbiBjYW5kaWRhdGVzOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgKICAgICAgICAgICAgICAgICAgICBmIuacuuWei+S4jeWMuemFje+8muiuvuWkh+S4uiB7ZGV2aWNlLmNvZGVuYW1lfe+8jOWbuuS7tuS4uiB7JywgJy5qb2luKGluZm8uY29kZW5hbWVzKX0iCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIGVsaWYgbm90IGRldmljZV9jb2RlbmFtZToKICAgICAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZCgi5peg5rOV6K+75Y+W6K6+5aSH5Luj5Y+377yM6K+35omL5Yqo56Gu6K6k5Zu65Lu25piv5ZCm5a+55bqU5pys5py644CCIikKICAgICAgICBlbHNlOgogICAgICAgICAgICB3YXJuaW5ncy5hcHBlbmQoIuWbuuS7tuacquWjsOaYjumAgumFjeacuuWei++8jOivt+ehruiupOadpea6kOWPr+mdoOOAgiIpCgogICAgICAgIGlmIGluZm8ua2luZCA9PSAibWJuIjoKICAgICAgICAgICAgd2FybmluZ3MuYXBwZW5kKCJNQk4g5bGe5LqO6auY6YCa5bqV5bGC5Zu65Lu277yM5LuF5bu66K6u5ZyoIEVETCDmqKHlvI/kuIvnlLHnur/liLflt6Xlhbfkvb/nlKjjgIIiKQoKICAgICAgICB2ZXJpZmllZCA9IGluZm8uaW50ZWdyaXR5X3ZlcmlmaWVkIGFuZCBub3QgYW55KCLmoKHpqoznoIHkuI3ljLnphY0iIGluIGUgZm9yIGUgaW4gZXJyb3JzKQogICAgICAgIHJldHVybiBWYWxpZGF0aW9uUmVzdWx0KAogICAgICAgICAgICBvaz1ub3QgZXJyb3JzLAogICAgICAgICAgICB2ZXJpZmllZD12ZXJpZmllZCwKICAgICAgICAgICAgZXJyb3JzPWVycm9ycywKICAgICAgICAgICAgd2FybmluZ3M9d2FybmluZ3MsCiAgICAgICAgICAgIGluZm89aW5mbywKICAgICAgICApCg==
+"""固件识别与多重校验。
+
+支持卡刷 ZIP、分区 IMG、高通 MBN；校验码、机型、格式三重把关。
+"""
+
+from __future__ import annotations
+
+import re
+import zipfile
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from ..utils import checksum
+from ..utils.logger import get_logger
+from .device import DeviceInfo
+from ..utils.i18n import tr
+
+log = get_logger("firmware")
+
+_SUPPORTED_SUFFIXES = {".zip", ".img", ".mbn"}
+_SPARSE_MAGIC = bytes.fromhex("3aff26ed")
+_BOARD_RE = re.compile(r"require\s+board=([\w,.-]+)", re.I)
+_PRE_DEVICE_RE = re.compile(r"^pre-device=(.+)$", re.I | re.M)
+
+
+@dataclass
+class FirmwareInfo:
+    """固件元信息。"""
+
+    path: Path
+    kind: str = "unknown"                 # zip / img / mbn / unknown
+    codenames: List[str] = field(default_factory=list)
+    files: List[Path] = field(default_factory=list)
+    size: int = 0
+    hashes: Dict[str, str] = field(default_factory=dict)
+    expected_hash: str = ""
+    hash_source: str = "none"             # sidecar / user / none
+    metadata: Dict[str, str] = field(default_factory=dict)
+
+    @property
+    def integrity_verified(self) -> bool:
+        return self.hash_source in {"sidecar", "user"}
+
+
+@dataclass
+class ValidationResult:
+    """校验结论。errors 非空或 verified=False 时禁止刷机。"""
+
+    ok: bool
+    verified: bool
+    errors: List[str] = field(default_factory=list)
+    warnings: List[str] = field(default_factory=list)
+    info: Optional[FirmwareInfo] = None
+
+
+class FirmwareParser:
+    """解析固件格式、机型信息和校验文件。"""
+
+    def parse(self, path: Path) -> FirmwareInfo:
+        path = Path(path)
+        if not path.is_file():
+            raise FileNotFoundError(f"固件不存在：{path}")
+        suffix = path.suffix.lower()
+        if suffix not in _SUPPORTED_SUFFIXES:
+            raise ValueError(f"不支持的固件格式：{suffix or tr('(无后缀)')}")
+
+        info = FirmwareInfo(path=path, size=path.stat().st_size)
+        info.kind = suffix.lstrip(".")
+        if info.kind == "zip":
+            self._parse_zip(info)
+        elif info.kind == "img":
+            self._parse_img(info)
+        else:
+            self._parse_mbn(info)
+
+        self._load_sidecar(info)
+        return info
+
+    def _parse_zip(self, info: FirmwareInfo) -> None:
+        with zipfile.ZipFile(info.path) as archive:
+            names = archive.namelist()
+            info.metadata["entries"] = str(len(names))
+            for name in names:
+                lower = name.lower()
+                if lower.endswith((".img", ".mbn")):
+                    info.files.append(Path(name))
+
+                if lower.endswith("android-info.txt"):
+                    text = archive.read(name).decode("utf-8", errors="ignore")
+                    for match in _BOARD_RE.finditer(text):
+                        info.codenames.extend(
+                            part.strip() for part in match.group(1).split(",") if part.strip()
+                        )
+                if lower.endswith("metadata"):
+                    text = archive.read(name).decode("utf-8", errors="ignore")
+                    for line in text.splitlines():
+                        if "=" in line:
+                            key, value = line.split("=", 1)
+                            info.metadata[key.strip()] = value.strip()
+                    pre_device = _PRE_DEVICE_RE.search(text)
+                    if pre_device:
+                        info.codenames.extend(
+                            part.strip() for part in pre_device.group(1).split(",") if part.strip()
+                        )
+        info.codenames = sorted(set(info.codenames))
+
+    def _parse_img(self, info: FirmwareInfo) -> None:
+        with info.path.open("rb") as stream:
+            magic = stream.read(4)
+        info.metadata["layout"] = "sparse" if magic == _SPARSE_MAGIC else "raw"
+        info.metadata["partition_hint"] = info.path.stem.lower()
+        info.files = [info.path]
+
+    def _parse_mbn(self, info: FirmwareInfo) -> None:
+        info.metadata["layout"] = "qualcomm-mbn"
+        info.files = [info.path]
+
+    def _load_sidecar(self, info: FirmwareInfo) -> None:
+        """优先查找 <固件名>.sha256 / .md5，以及同名 _sha256.txt。"""
+        candidates = [
+            info.path.with_suffix(info.path.suffix + ".sha256"),
+            info.path.with_suffix(info.path.suffix + ".md5"),
+            info.path.with_name(f"{info.path.stem}_sha256.txt"),
+            info.path.with_name(f"{info.path.stem}.md5"),
+        ]
+        for candidate in candidates:
+            if candidate.is_file():
+                try:
+                    algorithm, expected, _ = checksum.parse_checksum_file(candidate)
+                    info.expected_hash = expected
+                    info.hash_source = "sidecar"
+                    info.metadata["checksum_file"] = candidate.name
+                    info.hashes[algorithm] = expected
+                    return
+                except ValueError as exc:
+                    log.warning(tr("校验文件 %s 解析失败：%s"), candidate.name, exc)
+
+    def extract(self, info: FirmwareInfo, output_dir: Path) -> List[Path]:
+        """安全解压 ZIP 内的 img/mbn（拒绝路径穿越），返回实际文件列表。"""
+        output_dir = Path(output_dir)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        if info.kind != "zip":
+            return [info.path]
+
+        extracted: List[Path] = []
+        with zipfile.ZipFile(info.path) as archive:
+            for member in archive.namelist():
+                if not member.lower().endswith((".img", ".mbn")):
+                    continue
+                name = Path(member).name
+                if not name or name in {".", ".."}:
+                    continue
+                target = output_dir / name
+                with archive.open(member) as source, target.open("wb") as sink:
+                    while True:
+                        chunk = source.read(1024 * 1024)
+                        if not chunk:
+                            break
+                        sink.write(chunk)
+                extracted.append(target)
+        info.files = extracted
+        log.info(tr("固件已解压到 %s，共 %d 个镜像"), output_dir, len(extracted))
+        return extracted
+
+
+class FirmwareValidator:
+    """按「完整性 -> 机型 -> 格式」顺序校验固件。"""
+
+    def __init__(self, parser: Optional[FirmwareParser] = None) -> None:
+        self.parser = parser or FirmwareParser()
+
+    def validate(self, path: Path, device: DeviceInfo,
+                 expected_hash: str = "", extract_dir: Optional[Path] = None,
+                 progress_cb=None) -> ValidationResult:
+        errors: List[str] = []
+        warnings: List[str] = []
+
+        try:
+            info = self.parser.parse(Path(path))
+        except (OSError, ValueError, zipfile.BadZipFile) as exc:
+            return ValidationResult(ok=False, verified=False, errors=[f"固件解析失败：{exc}"])
+
+        if expected_hash:
+            info.expected_hash = expected_hash.strip().lower()
+            info.hash_source = "user"
+
+        if info.hash_source != "none":
+            ok, detail = checksum.verify_hash(
+                info.path, info.expected_hash, "sha256", progress_cb
+            )
+            info.hashes["sha256_actual"] = detail.split(tr("实际 "))[-1] if tr("实际 ") in detail else ""
+            if not ok:
+                errors.append(f"固件校验码不匹配（{detail}）")
+            else:
+                log.info(tr("固件完整性校验通过：%s"), info.path.name)
+        else:
+            warnings.append(tr("未找到校验文件，无法验证固件完整性；建议放入同目录 .sha256 文件。"))
+
+        if extract_dir and info.kind == "zip":
+            try:
+                self.parser.extract(info, extract_dir)
+            except (OSError, zipfile.BadZipFile) as exc:
+                errors.append(f"固件解压失败：{exc}")
+        if not info.files:
+            errors.append(tr("固件中没有可刷写的镜像文件。"))
+
+        device_codename = (device.codename or "").strip().lower()
+        if info.codenames:
+            candidates = {name.strip().lower() for name in info.codenames}
+            if device_codename and device_codename not in candidates:
+                errors.append(
+                    f"机型不匹配：设备为 {device.codename}，固件为 {', '.join(info.codenames)}"
+                )
+            elif not device_codename:
+                warnings.append(tr("无法读取设备代号，请手动确认固件是否对应本机。"))
+        else:
+            warnings.append(tr("固件未声明适配机型，请确认来源可靠。"))
+
+        if info.kind == "mbn":
+            warnings.append(tr("MBN 属于高通底层固件，仅建议在 EDL 模式下由线刷工具使用。"))
+
+        verified = info.integrity_verified and not any(tr("校验码不匹配") in e for e in errors)
+        return ValidationResult(
+            ok=not errors,
+            verified=verified,
+            errors=errors,
+            warnings=warnings,
+            info=info,
+        )

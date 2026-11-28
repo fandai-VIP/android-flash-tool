@@ -1,1 +1,147 @@
-IiIi6K6+5aSH54q25oCB5qOA5rWL77ya5byA5py6IC8gUmVjb3ZlcnkgLyBGYXN0Ym9vdCAvIOmrmOmAmiA5MDA4KEVETCnjgIIKCuajgOa1i+i/h+eoi+WPquivu++8jOS4jeS8muWQkeiuvuWkh+WGmeWFpeS7u+S9leaVsOaNruOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKZnJvbSB0eXBpbmcgaW1wb3J0IEFueSwgRGljdCwgTGlzdCwgT3B0aW9uYWwKCmZyb20gLi51dGlscyBpbXBvcnQgZHJpdmVycwpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCmZyb20gLmFkYiBpbXBvcnQgQWRiV3JhcHBlcgpmcm9tIC5mYXN0Ym9vdCBpbXBvcnQgRmFzdGJvb3RXcmFwcGVyCgpsb2cgPSBnZXRfbG9nZ2VyKCJkZXZpY2UiKQoKTU9ERV9BREIgPSAiYWRiIgpNT0RFX1JFQ09WRVJZID0gInJlY292ZXJ5IgpNT0RFX0ZBU1RCT09UID0gImZhc3Rib290IgpNT0RFX0VETCA9ICJlZGwiCk1PREVfVU5LTk9XTiA9ICJ1bmtub3duIgoKX0NSSVRJQ0FMX1BBUlRJVElPTlMgPSAoImVmcyIsICJtb2RlbSIsICJwZXJzaXN0IiwgIm52ZGF0YSIsICJmcnAiLCAibnZyYW0iLCAiZnNnIiwgIm1mZyIpCgoKQGRhdGFjbGFzcwpjbGFzcyBEZXZpY2VJbmZvOgogICAgIiIi6K6+5aSH5b+r54Wn44CC5omA5pyJ5a2X5q615Z2H5Li65Y+q6K+75qOA5rWL57uT5p6c44CCIiIiCgogICAgc2VyaWFsOiBzdHIgPSAiIgogICAgbW9kZTogc3RyID0gTU9ERV9VTktOT1dOCiAgICBjb2RlbmFtZTogc3RyID0gIiIKICAgIG1vZGVsOiBzdHIgPSAiIgogICAgYW5kcm9pZF92ZXJzaW9uOiBzdHIgPSAiIgogICAgYm9vdGxvYWRlcl9sb2NrZWQ6IE9wdGlvbmFsW2Jvb2xdID0gTm9uZQogICAgYmF0dGVyeTogT3B0aW9uYWxbaW50XSA9IE5vbmUKICAgIGNoYXJnaW5nOiBPcHRpb25hbFtib29sXSA9IE5vbmUKICAgIHJvb3Q6IGJvb2wgPSBGYWxzZQogICAgcGFydGl0aW9uczogTGlzdFtzdHJdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWxpc3QpCiAgICBmYXN0Ym9vdF92YXJzOiBEaWN0W3N0ciwgc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1kaWN0KQogICAgZWRsX3BvcnRzOiBMaXN0W3N0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKCiAgICBAcHJvcGVydHkKICAgIGRlZiBjb25uZWN0ZWQoc2VsZikgLT4gYm9vbDoKICAgICAgICByZXR1cm4gc2VsZi5tb2RlICE9IE1PREVfVU5LTk9XTgoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGNyaXRpY2FsX3BhcnRpdGlvbnMoc2VsZikgLT4gTGlzdFtzdHJdOgogICAgICAgICIiIuiuvuWkh+S4reWunumZheWtmOWcqOeahOWFs+mUruWIhuWMuu+8jOeUqOS6juW8uuWItuWkh+S7veOAgiIiIgogICAgICAgIHByZXNlbnQgPSB7cC5sb3dlcigpIGZvciBwIGluIHNlbGYucGFydGl0aW9uc30KICAgICAgICByZXR1cm4gW3AgZm9yIHAgaW4gX0NSSVRJQ0FMX1BBUlRJVElPTlMgaWYgcCBpbiBwcmVzZW50XQoKICAgIGRlZiB0b19kaWN0KHNlbGYpIC0+IERpY3Rbc3RyLCBBbnldOgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJzZXJpYWwiOiBzZWxmLnNlcmlhbCwKICAgICAgICAgICAgIm1vZGUiOiBzZWxmLm1vZGUsCiAgICAgICAgICAgICJjb2RlbmFtZSI6IHNlbGYuY29kZW5hbWUsCiAgICAgICAgICAgICJtb2RlbCI6IHNlbGYubW9kZWwsCiAgICAgICAgICAgICJhbmRyb2lkX3ZlcnNpb24iOiBzZWxmLmFuZHJvaWRfdmVyc2lvbiwKICAgICAgICAgICAgImJvb3Rsb2FkZXJfbG9ja2VkIjogc2VsZi5ib290bG9hZGVyX2xvY2tlZCwKICAgICAgICAgICAgImJhdHRlcnkiOiBzZWxmLmJhdHRlcnksCiAgICAgICAgICAgICJjaGFyZ2luZyI6IHNlbGYuY2hhcmdpbmcsCiAgICAgICAgICAgICJyb290Ijogc2VsZi5yb290LAogICAgICAgICAgICAicGFydGl0aW9ucyI6IHNlbGYucGFydGl0aW9ucywKICAgICAgICAgICAgImVkbF9wb3J0cyI6IHNlbGYuZWRsX3BvcnRzLAogICAgICAgIH0KCgpjbGFzcyBEZXZpY2VEZXRlY3RvcjoKICAgICIiIue7hOWQiCBBREIgLyBGYXN0Ym9vdCAvIOS4suWPo+ajgOa1i+e7k+aenO+8jOeUn+aIkOe7n+S4gOiuvuWkh+W/q+eFp+OAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBhZGI6IE9wdGlvbmFsW0FkYldyYXBwZXJdID0gTm9uZSwKICAgICAgICAgICAgICAgICBmYXN0Ym9vdDogT3B0aW9uYWxbRmFzdGJvb3RXcmFwcGVyXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5hZGIgPSBhZGIgb3IgQWRiV3JhcHBlcigpCiAgICAgICAgc2VsZi5mYXN0Ym9vdCA9IGZhc3Rib290IG9yIEZhc3Rib290V3JhcHBlcigpCgogICAgZGVmIGRldGVjdChzZWxmKSAtPiBEZXZpY2VJbmZvOgogICAgICAgIGFkYl9kZXZpY2VzID0gW2l0ZW0gZm9yIGl0ZW0gaW4gc2VsZi5hZGIuZGV2aWNlcygpIGlmIGl0ZW1bMV0gPT0gImRldmljZSJdCiAgICAgICAgZmFzdGJvb3RfZGV2aWNlcyA9IHNlbGYuZmFzdGJvb3QuZGV2aWNlcygpCiAgICAgICAgZWRsID0gZHJpdmVycy5kZXRlY3RfZWRsKCkgaWYgbm90IGFkYl9kZXZpY2VzIGFuZCBub3QgZmFzdGJvb3RfZGV2aWNlcyBlbHNlIHsicmVhZHkiOiBGYWxzZSwgInBvcnRzIjogW119CgogICAgICAgIGluZm8gPSBEZXZpY2VJbmZvKCkKICAgICAgICBpZiBhZGJfZGV2aWNlczoKICAgICAgICAgICAgc2VsZi5fZmlsbF9mcm9tX2FkYihpbmZvLCBhZGJfZGV2aWNlc1swXVswXSkKICAgICAgICBlbGlmIGZhc3Rib290X2RldmljZXM6CiAgICAgICAgICAgIHNlbGYuX2ZpbGxfZnJvbV9mYXN0Ym9vdChpbmZvLCBmYXN0Ym9vdF9kZXZpY2VzWzBdKQogICAgICAgIGVsaWYgZWRsLmdldCgicmVhZHkiKToKICAgICAgICAgICAgaW5mby5tb2RlID0gTU9ERV9FREwKICAgICAgICAgICAgaW5mby5lZGxfcG9ydHMgPSBsaXN0KGVkbC5nZXQoInBvcnRzIiwgW10pKQogICAgICAgICAgICBpbmZvLnNlcmlhbCA9IGluZm8uZWRsX3BvcnRzWzBdIGlmIGluZm8uZWRsX3BvcnRzIGVsc2UgIiIKICAgICAgICBlbHNlOgogICAgICAgICAgICBsb2cuaW5mbygi5pyq5qOA5rWL5Yiw6K6+5aSHIikKICAgICAgICAgICAgcmV0dXJuIGluZm8KCiAgICAgICAgbG9nLmluZm8oIuiuvuWkh+ajgOa1i+WujOaIkO+8muaooeW8jz0lcyDku6Plj7c9JXMg55S16YePPSVzIiwgaW5mby5tb2RlLCBpbmZvLmNvZGVuYW1lIG9yICLmnKrnn6UiLCBpbmZvLmJhdHRlcnkpCiAgICAgICAgcmV0dXJuIGluZm8KCiAgICBkZWYgX2ZpbGxfZnJvbV9hZGIoc2VsZiwgaW5mbzogRGV2aWNlSW5mbywgc2VyaWFsOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgaW5mby5zZXJpYWwgPSBzZXJpYWwKICAgICAgICBib290bW9kZSA9IHNlbGYuYWRiLmdldF9wcm9wKCJyby5ib290bW9kZSIsIHNlcmlhbCkubG93ZXIoKQogICAgICAgIGluZm8ubW9kZSA9IE1PREVfUkVDT1ZFUlkgaWYgInJlY292ZXJ5IiBpbiBib290bW9kZSBlbHNlIE1PREVfQURCCgogICAgICAgIGtleXMgPSB7CiAgICAgICAgICAgICJjb2RlbmFtZSI6ICJyby5wcm9kdWN0LmRldmljZSIsCiAgICAgICAgICAgICJjb2RlbmFtZV9hbHQiOiAicm8uYnVpbGQucHJvZHVjdCIsCiAgICAgICAgICAgICJib2FyZCI6ICJyby5wcm9kdWN0LmJvYXJkIiwKICAgICAgICAgICAgIm1vZGVsIjogInJvLnByb2R1Y3QubW9kZWwiLAogICAgICAgICAgICAiYW5kcm9pZF92ZXJzaW9uIjogInJvLmJ1aWxkLnZlcnNpb24ucmVsZWFzZSIsCiAgICAgICAgICAgICJmbGFzaF9sb2NrZWQiOiAicm8uYm9vdC5mbGFzaC5sb2NrZWQiLAogICAgICAgICAgICAidmVyaWZpZWRfYm9vdCI6ICJyby5ib290LnZlcmlmaWVkYm9vdHN0YXRlIiwKICAgICAgICB9CiAgICAgICAgcHJvcHMgPSBzZWxmLmFkYi5nZXRfcHJvcHMoa2V5cy52YWx1ZXMoKSwgc2VyaWFsKQogICAgICAgIGluZm8uY29kZW5hbWUgPSBwcm9wcy5nZXQoInJvLnByb2R1Y3QuZGV2aWNlIikgb3IgcHJvcHMuZ2V0KCJyby5idWlsZC5wcm9kdWN0Iikgb3IgcHJvcHMuZ2V0KCJyby5wcm9kdWN0LmJvYXJkIikgb3IgIiIKICAgICAgICBpbmZvLm1vZGVsID0gcHJvcHMuZ2V0KCJyby5wcm9kdWN0Lm1vZGVsIiwgIiIpCiAgICAgICAgaW5mby5hbmRyb2lkX3ZlcnNpb24gPSBwcm9wcy5nZXQoInJvLmJ1aWxkLnZlcnNpb24ucmVsZWFzZSIsICIiKQoKICAgICAgICBsb2NrZWQgPSBwcm9wcy5nZXQoInJvLmJvb3QuZmxhc2gubG9ja2VkIiwgIiIpCiAgICAgICAgdmVyaWZpZWQgPSBwcm9wcy5nZXQoInJvLmJvb3QudmVyaWZpZWRib290c3RhdGUiLCAiIikubG93ZXIoKQogICAgICAgIGlmIGxvY2tlZCA9PSAiMSIgb3IgdmVyaWZpZWQgPT0gImdyZWVuIjoKICAgICAgICAgICAgaW5mby5ib290bG9hZGVyX2xvY2tlZCA9IFRydWUKICAgICAgICBlbGlmIGxvY2tlZCA9PSAiMCIgb3IgdmVyaWZpZWQgaW4geyJvcmFuZ2UiLCAieWVsbG93In06CiAgICAgICAgICAgIGluZm8uYm9vdGxvYWRlcl9sb2NrZWQgPSBGYWxzZQoKICAgICAgICBiYXR0ZXJ5ID0gc2VsZi5hZGIuYmF0dGVyeShzZXJpYWwpCiAgICAgICAgaWYgImxldmVsIiBpbiBiYXR0ZXJ5OgogICAgICAgICAgICBpbmZvLmJhdHRlcnkgPSBpbnQoYmF0dGVyeVsibGV2ZWwiXSkKICAgICAgICBpbmZvLmNoYXJnaW5nID0gYm9vbChiYXR0ZXJ5LmdldCgidXNiX3Bvd2VyZWQiKSBvciBiYXR0ZXJ5LmdldCgiYWNfcG93ZXJlZCIpKQogICAgICAgIGluZm8ucm9vdCA9IHNlbGYuYWRiLmlzX3Jvb3Qoc2VyaWFsKQogICAgICAgIGluZm8ucGFydGl0aW9ucyA9IHNlbGYuYWRiLmxpc3RfcGFydGl0aW9ucyhzZXJpYWwpCgogICAgZGVmIF9maWxsX2Zyb21fZmFzdGJvb3Qoc2VsZiwgaW5mbzogRGV2aWNlSW5mbywgc2VyaWFsOiBzdHIpIC0+IE5vbmU6CiAgICAgICAgaW5mby5zZXJpYWwgPSBzZXJpYWwKICAgICAgICBpbmZvLm1vZGUgPSBNT0RFX0ZBU1RCT09UCiAgICAgICAgaW5mby5mYXN0Ym9vdF92YXJzID0gc2VsZi5mYXN0Ym9vdC5nZXR2YXJfYWxsKHNlcmlhbCkKICAgICAgICB2YXJpYWJsZXMgPSBpbmZvLmZhc3Rib290X3ZhcnMKICAgICAgICBpbmZvLmNvZGVuYW1lID0gdmFyaWFibGVzLmdldCgicHJvZHVjdCIsICIiKQogICAgICAgIGluZm8uYm9vdGxvYWRlcl9sb2NrZWQgPSAoCiAgICAgICAgICAgIHZhcmlhYmxlcy5nZXQoInVubG9ja2VkIiwgIiIpLmxvd2VyKCkgPT0gIm5vIgogICAgICAgICAgICBpZiAidW5sb2NrZWQiIGluIHZhcmlhYmxlcyBlbHNlIE5vbmUKICAgICAgICApCiAgICAgICAgaW5mby5wYXJ0aXRpb25zID0gc29ydGVkKAogICAgICAgICAgICBrZXkuc3BsaXQoIjoiLCAxKVsxXQogICAgICAgICAgICBmb3Iga2V5IGluIHZhcmlhYmxlcwogICAgICAgICAgICBpZiBrZXkuc3RhcnRzd2l0aCgicGFydGl0aW9uLXNpemU6IikgYW5kICI6IiBpbiBrZXkKICAgICAgICApCg==
+"""设备状态检测：开机 / Recovery / Fastboot / 高通 9008(EDL)。
+
+检测过程只读，不会向设备写入任何数据。
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from typing import Any, Dict, List, Optional
+
+from ..utils import drivers
+from ..utils.logger import get_logger
+from .adb import AdbWrapper
+from .fastboot import FastbootWrapper
+from ..utils.i18n import tr
+
+log = get_logger("device")
+
+MODE_ADB = "adb"
+MODE_RECOVERY = "recovery"
+MODE_FASTBOOT = "fastboot"
+MODE_EDL = "edl"
+MODE_UNKNOWN = "unknown"
+
+_CRITICAL_PARTITIONS = ("efs", "modem", "persist", "nvdata", "frp", "nvram", "fsg", "mfg")
+
+
+@dataclass
+class DeviceInfo:
+    """设备快照。所有字段均为只读检测结果。"""
+
+    serial: str = ""
+    mode: str = MODE_UNKNOWN
+    codename: str = ""
+    model: str = ""
+    android_version: str = ""
+    bootloader_locked: Optional[bool] = None
+    battery: Optional[int] = None
+    charging: Optional[bool] = None
+    root: bool = False
+    partitions: List[str] = field(default_factory=list)
+    fastboot_vars: Dict[str, str] = field(default_factory=dict)
+    edl_ports: List[str] = field(default_factory=list)
+
+    @property
+    def connected(self) -> bool:
+        return self.mode != MODE_UNKNOWN
+
+    @property
+    def critical_partitions(self) -> List[str]:
+        """设备中实际存在的关键分区，用于强制备份。"""
+        present = {p.lower() for p in self.partitions}
+        return [p for p in _CRITICAL_PARTITIONS if p in present]
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "serial": self.serial,
+            "mode": self.mode,
+            "codename": self.codename,
+            "model": self.model,
+            "android_version": self.android_version,
+            "bootloader_locked": self.bootloader_locked,
+            "battery": self.battery,
+            "charging": self.charging,
+            "root": self.root,
+            "partitions": self.partitions,
+            "edl_ports": self.edl_ports,
+        }
+
+
+class DeviceDetector:
+    """组合 ADB / Fastboot / 串口检测结果，生成统一设备快照。"""
+
+    def __init__(self, adb: Optional[AdbWrapper] = None,
+                 fastboot: Optional[FastbootWrapper] = None) -> None:
+        self.adb = adb or AdbWrapper()
+        self.fastboot = fastboot or FastbootWrapper()
+
+    def detect(self) -> DeviceInfo:
+        adb_devices = [item for item in self.adb.devices() if item[1] == "device"]
+        fastboot_devices = self.fastboot.devices()
+        edl = drivers.detect_edl() if not adb_devices and not fastboot_devices else {"ready": False, "ports": []}
+
+        info = DeviceInfo()
+        if adb_devices:
+            self._fill_from_adb(info, adb_devices[0][0])
+        elif fastboot_devices:
+            self._fill_from_fastboot(info, fastboot_devices[0])
+        elif edl.get("ready"):
+            info.mode = MODE_EDL
+            info.edl_ports = list(edl.get("ports", []))
+            info.serial = info.edl_ports[0] if info.edl_ports else ""
+        else:
+            log.info(tr("未检测到设备"))
+            return info
+
+        log.info(tr("设备检测完成：模式=%s 代号=%s 电量=%s"), info.mode, info.codename or tr("未知"), info.battery)
+        return info
+
+    def _fill_from_adb(self, info: DeviceInfo, serial: str) -> None:
+        info.serial = serial
+        bootmode = self.adb.get_prop("ro.bootmode", serial).lower()
+        info.mode = MODE_RECOVERY if "recovery" in bootmode else MODE_ADB
+
+        keys = {
+            "codename": "ro.product.device",
+            "codename_alt": "ro.build.product",
+            "board": "ro.product.board",
+            "model": "ro.product.model",
+            "android_version": "ro.build.version.release",
+            "flash_locked": "ro.boot.flash.locked",
+            "verified_boot": "ro.boot.verifiedbootstate",
+        }
+        props = self.adb.get_props(keys.values(), serial)
+        info.codename = props.get("ro.product.device") or props.get("ro.build.product") or props.get("ro.product.board") or ""
+        info.model = props.get("ro.product.model", "")
+        info.android_version = props.get("ro.build.version.release", "")
+
+        locked = props.get("ro.boot.flash.locked", "")
+        verified = props.get("ro.boot.verifiedbootstate", "").lower()
+        if locked == "1" or verified == "green":
+            info.bootloader_locked = True
+        elif locked == "0" or verified in {"orange", "yellow"}:
+            info.bootloader_locked = False
+
+        battery = self.adb.battery(serial)
+        if "level" in battery:
+            info.battery = int(battery["level"])
+        info.charging = bool(battery.get("usb_powered") or battery.get("ac_powered"))
+        info.root = self.adb.is_root(serial)
+        info.partitions = self.adb.list_partitions(serial)
+
+    def _fill_from_fastboot(self, info: DeviceInfo, serial: str) -> None:
+        info.serial = serial
+        info.mode = MODE_FASTBOOT
+        info.fastboot_vars = self.fastboot.getvar_all(serial)
+        variables = info.fastboot_vars
+        info.codename = variables.get("product", "")
+        info.bootloader_locked = (
+            variables.get("unlocked", "").lower() == "no"
+            if "unlocked" in variables else None
+        )
+        info.partitions = sorted(
+            key.split(":", 1)[1]
+            for key in variables
+            if key.startswith("partition-size:") and ":" in key
+        )

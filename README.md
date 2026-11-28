@@ -1,1 +1,117 @@
-IyBBbmRyb2lkIEZsYXNoIFRvb2zvvIjml6DmjZ/liLfmnLrlt6XlhbfvvIkKCj4g5Z+65LqO5a6Y5pa5IEFEQiAvIEZhc3Rib290IOWNj+iurueahCBXaW5kb3dzIOahjOmdouerryBBbmRyb2lkIOmAmueUqOWIt+acuuW3peWFt+OAguW8gOa6kOOAgeaXoOW5v+WRiuOAgeeos+WumuS8mOWFiOOAggoKPiAjIyDimqDvuI8g5YWN6LSj5aOw5piOCj4KPiAqKuWIt+acuuaciemjjumZqe+8jOi9r+S7tuS7heS9nOaKgOacr+S6pOa1ge+8gSoqIOaTjeS9nOS4jeW9k+WPr+iDveWvvOiHtOiuvuWkh+WPmOegluOAgeWfuuW4puS4ouWkseaIluaVsOaNruawuOS5heS4ouWkseOAggo+IOS9nOiAheS4jui0oeeMruiAheS4jeWvueS7u+S9leiuvuWkh+aNn+Wdj+OAgeaVsOaNruS4ouWkseaIlueUseatpOS6p+eUn+eahOmXtOaOpeaNn+WkseaJv+aLhei0o+S7u+OAggo+IOS9v+eUqOWJjeivt+WujOaVtOmYheivuyBb5YWN6LSj5aOw5piOXShkb2NzL+WFjei0o+WjsOaYji5tZCnvvIzlubboh6rooYzlpIfku73ph43opoHotYTmlpnjgIIKCi0tLQoKIyMg6aG555uu5LuL57uNCgrluILpnaLkuIrlvojlpJrliLfmnLrlt6XlhbfnlYzpnaLoirHlk6jvvIzljbTlnKjlronlhajkuIrlgbflt6Xlh4/mlpnjgILmnKzpobnnm67nmoTorr7orqHnm67moIflj6rmnInkuIDkuKrvvJoqKuWugeWPr+aLpuS9j+S9oO+8jOS5n+S4jeiuqeS9oOaKiuaJi+acuuWIt+aIkOegluWktCoq44CCCgrlt6XlhbfmiormiYDmnInljbHpmanmk43kvZzpm4bkuK3liLAgYFNhZmV0eUd1YXJkYCDkuIDlpITnrqHnkIbvvJrmnLrlnovkuI3lr7njgIHlm7rku7bmoKHpqozlpLHotKXjgIHnlLXph4/kuI3otrPvvIzliLfmnLrmjInpkq7kvJrnm7TmjqXnpoHnlKjvvJvmk6bpmaTjgIHliLflhpnjgIHmoLzlvI/ljJYgRGF0YSDlhajpg6jpnIDopoHkuozmrKHnoa7orqTvvIzpq5jpo47pmanliIbljLrlv4XpobvmiYvliqjovpPlhaXjgIznoa7orqTmiafooYzjgI3jgIIKCiMjIOWKn+iDveeJueaApwoKLSAqKuiuvuWkh+S4jueOr+Wig+WFqOiHquWKqOajgOa1iyoq77ya5byA5py6IC8gUmVjb3ZlcnkgLyBGYXN0Ym9vdCAvIOmrmOmAmiA5MDA4KEVETCnvvJvor7vlj5bku6Plj7fjgIHlronljZPniYjmnKzjgIFCTCDplIHnirbmgIHjgIHliIbljLrooajvvJvpqbHliqjmo4DmtYvkuI7lrpjmlrnor7TmmI7lhaXlj6PvvJvnlLXph4/kvY7kuo4gMjAlIOW8uuWItuaLpuaIquOAggotICoq5Zu65Lu25aSa6YeN5qCh6aqMKirvvJrmlK/mjIHljaHliLcgWklQ44CB5YiG5Yy6IElNR+OAgemrmOmAmiBNQk7vvJvop6PmnpDlm7rku7blo7DmmI7nmoTmnLrlnovvvJtNRDUgLyBTSEEyNTYg5a6M5pW05oCn5qCh6aqM77yM5pSv5oyB5q+U5a+55a6Y5pa55qCh6aqM56CB77yb5qCh6aqM5aSx6LSl56aB55So5Yi35py644CCCi0gKirml6DmjZ/lpIfku73kuI7ov5jljp8qKu+8muaMieOAjOacuuWeiyArIOaXtumXtOaIs+OAjeW9kuaho++8m+WFqOWIhuWMuuaIluiHquWumuS5ieWIhuWMuuWkh+S7ve+8m21hbmlmZXN0IOW4puWTiOW4jOWkjemqjO+8m+aWsOaJi+aooeW8j+W8uuWItuWkh+S7vSBFRlPjgIHln7rluKbnrYnlhbPplK7liIbljLrjgIIKLSAqKuWPjOaooeW8j+WIt+acuuW8leaTjioq77ya5paw5omL5ZCR5a+85qih5byP5Y+q5byA5pS+5a6J5YWo6YCJ6aG577yb6auY57qn5qih5byP5pSv5oyB5Y2V5Yi35YiG5Yy644CB56ys5LiJ5pa5IFJlY292ZXJ544CBTWFnaXNrIOetieOAggotICoq5Y6f5a2Q5YyW5Yi35YaZ5LiO5pat54K557ut5Yi3KirvvJrpgJDliIbljLrmoKHpqozvvIzlpLHotKXnq4vljbPmmoLlgZzlubbkv53nlZnmo4Dmn6XngrnvvIzlj6/nu63liLfmiJblm57mu5rjgIIKLSAqKuaVkeegluS4jui+heWKqeW3peWFtyoq77ya5LiA6ZSu5YiH5o2i5ZCv5Yqo5qih5byP44CB5riF6Zmk57yT5a2Y44CB5qC85byP5YyWIERhdGHvvIjovpPlhaXnoa7orqTmloflrZfvvInjgIHmlZHnoJbmlZnnqIvntKLlvJXjgIHor4rmlq3ml6Xlv5flr7zlh7rjgIIKCiMjIOeVjOmdoumihOiniAoKYGBgCuKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkArilIIg4pqgIOWFjei0o+WjsOaYju+8muWIt+acuuaciemjjumZqeKApiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg4pSCCuKUgiDlt6XkvZzmqKHlvI/vvJpb5paw5omL5byV5a+85qih5byPIOKWvF0gICAgICAgICAgICAgIFvph43mlrDmo4DmtYvorr7lpIddICAgICAgICAg4pSCCuKUgiDilIwg6K6+5aSH54q25oCBIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkCDilIIK4pSCIOKUgiDnirbmgIE6IEZhc3Rib290ICAg5py65Z6LOiBQaXhlbCA3ICAg5Luj5Y+3OiBwYW50aGVyICAg55S16YePOiA3NiUg4pSCIOKUggrilIIg4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYIOKUggrilIIgW+iuvuWkh+S4jueOr+Wig11b5Zu65Lu25qCh6aqMXVvlpIfku73kuI7ov5jljp9dW+WIt+acul1b5pWR56CW5LiO5bel5YW3XVvml6Xlv5ddICAgICAg4pSCCuKUgiDliLfmnLrpobXvvJrorqHliJLooajmoLwgKyDlronlhajmo4Dmn6Xmj5DnpLogKyDov5vluqbmnaEgKyDlvIDlp4sv57ut5Yi3L+Wbnua7miAgICAgICDilIIK4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCmBgYAoK5a6M5pW05oiq5Zu+5LiO5pON5L2c5rWB56iL6KeBIFvkvb/nlKjmlZnnqItdKGRvY3Mv5L2/55So5pWZ56iLLm1kKeOAggoKIyMg5LiL6L295Zyw5Z2ACgotIOa6kOegge+8mmBnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL1VTRVJOQU1FL2FuZHJvaWQtZmxhc2gtdG9vbC5naXRgCi0g56iz5a6a54mIIGV4Ze+8muS7k+W6k+WPs+S+pyAqKlJlbGVhc2VzKiog6aG16Z2i77yIVGFnIOiHquWKqOaehOW7uuWPkeW4g++8ieOAggotIOWumOaWuSBQbGF0Zm9ybSBUb29sc++8mjxodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS90b29scy9yZWxlYXNlcy9wbGF0Zm9ybS10b29scz4KCj4g5LuT5bqT5Zyw5Z2A5Lit55qEIGBVU0VSTkFNRWAg6K+35pu/5o2i5Li65a6e6ZmFIEdpdEh1YiDnlKjmiLflkI3jgILmnKzku5PlupPkuI3lhoXnva4gR29vZ2xlIOWumOaWueS6jOi/m+WItu+8jOivt+iHquihjOS4i+i9veW5tuaUvuWFpSBgYmluL2DjgIIKCiMjIOW/q+mAn+W8gOWniwoKYGBgYmF0CmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vVVNFUk5BTUUvYW5kcm9pZC1mbGFzaC10b29sLmdpdApjZCBhbmRyb2lkLWZsYXNoLXRvb2wKcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dApweXRob24gLW0gc3JjLm1haW4KYGBgCgrmiZPljIXljZXmlofku7YgZXhl77yaCgpgYGBiYXQKYnVpbGQuYmF0CmBgYAoK6K+m57uG5q2l6aqk6KeBIFvkvb/nlKjmlZnnqItdKGRvY3Mv5L2/55So5pWZ56iLLm1kKe+8m+WIt+acuuWksei0peWFiOeciyBb5bi46KeB6Zeu6aKYXShkb2NzL+W4uOingemXrumimC5tZCnjgIIKCiMjIOWuieWFqOe6oue6vwoKMS4g5omA5pyJ5pOm6Zmk44CB5Yi35YaZ5pON5L2c5b+F6aG76Iez5bCR5LiA5qyh5LqM5qyh56Gu6K6k44CCCjIuIOacuuWei+S4jeWMuemFjeOAgeWbuuS7tuagoemqjOWksei0peOAgeeUtemHj+S4jei2s+S4ieenjeWcuuaZr++8jOm7mOiupOemgeeUqOWIt+acuuaMiemSruOAggozLiDmoLzlvI/ljJYgRGF0YeOAgemHjeWGmeWIhuWMuuihqOetiemrmOmjjumZqeaTjeS9nO+8jOmcgOaJi+WKqOi+k+WFpeOAjOehruiupOaJp+ihjOOAjeOAggo0LiDnu53kuI3lnKjmnKrlkYrnn6Xpo47pmannmoTmg4XlhrXkuIvoh6rliqjkv67mlLnns7vnu5/liIbljLrjgIIKCui/meS6m+inhOWImeWunueOsOWcqCBgc3JjL2NvcmUvc2FmZXR5LnB5YO+8jOekvuWMuuS/ruaUueaXtuS4jeW+l+e7lei/h+OAggoKIyMg6aG555uu57uT5p6ECgpgYGAKYW5kcm9pZC1mbGFzaC10b29sLwrilJzilIDilIAgc3JjLyAgICAgICAgICAgICAgICAgICMg5Li756iL5bqP5rqQ56CBCuKUgiAgIOKUnOKUgOKUgCB1aS8gICAgICAgICAgICAgICAjIFB5UXQ1IOeVjOmdouWxggrilIIgICDilJzilIDilIAgY29yZS8gICAgICAgICAgICAgIyBBREIvRmFzdGJvb3Qg5bCB6KOF44CB5Yi35py65byV5pOO44CB5aSH5Lu944CB5a6J5YWo6Zeo5o6nCuKUgiAgIOKUlOKUgOKUgCB1dGlscy8gICAgICAgICAgICAjIOagoemqjOOAgeaXpeW/l+OAgemFjee9ruOAgempseWKqOajgOa1iwrilJzilIDilIAgYmluLyAgICAgICAgICAgICAgICAgICMg5pS+572u5a6Y5pa5IFBsYXRmb3JtIFRvb2xz77yI5LiN6ZqP5LuT5bqT5YiG5Y+R77yJCuKUnOKUgOKUgCBkb2NzLyAgICAgICAgICAgICAgICAgIyDkvb/nlKjmlZnnqIvjgIHluLjop4Hpl67popjjgIHmnLrlnovlhbzlrrnliJfooagK4pSc4pSA4pSAIC5naXRodWIvd29ya2Zsb3dzLyAgICAjIENJIOS4jiBSZWxlYXNlIOiHquWKqOaehOW7ugrilJzilIDilIAgLmdpdGh1Yi9JU1NVRV9URU1QTEFURS8K4pSc4pSA4pSAIFJFQURNRS5tZArilJzilIDilIAgTElDRU5TRQrilJzilIDilIAgcmVxdWlyZW1lbnRzLnR4dArilJzilIDilIAgYnVpbGQuYmF0CuKUlOKUgOKUgCBDT05UUklCVVRJTkcubWQKYGBgCgojIyDkvb/nlKjmlZnnqIsKCjEuIOS4i+i9veWumOaWuSBQbGF0Zm9ybSBUb29sc++8jOaKiiBgYWRiLmV4ZWDjgIFgZmFzdGJvb3QuZXhlYCDlj4ogRExMIOaUvui/myBgYmluL2DjgIIKMi4g5omL5py65byA5ZCvIFVTQiDosIPor5XvvIzov57mjqXnlLXohJHvvJvpppbmrKHov57mjqXpnIDlnKjorr7lpIfkuIrmjojmnYPjgIIKMy4g5Zyo44CM6K6+5aSH5LiO546v5aKD44CN6aG15qOA5rWL6K6+5aSH77yb55S16YeP5L2O5LqOIDIwJSDor7flhYjlhYXnlLXjgIIKNC4g5Zyo44CM5Zu65Lu25qCh6aqM44CN6aG16YCJ5oup5Zu65Lu277yb5aaC5pyJ5a6Y5pa55qCh6aqM56CB6K+35aGr5YWlIFNIQTI1NuOAggo1LiDmlrDmiYvor7fotbDjgIzlt6Xlhbcg4oaSIOaWsOaJi+W8leWvvOWQkeWvvOOAje+8m+mrmOe6p+eUqOaIt+WPr+WcqOWkh+S7vemhteiHquWumuS5ieWIhuWMuuOAggo2LiDlnKjjgIzliLfmnLrjgI3pobXnlJ/miJDorqHliJLvvIzpgJDpobnnoa7orqTlkI7lvIDlp4vvvJvlpLHotKXml7bnlKjjgIzmlq3ngrnnu63liLfjgI3miJblm57mu5rlpIfku73jgIIKCiMjIOWFjei0o+WjsOaYjgoK5pys6aG555uu5oyJ44CM5Y6f5qC344CN5o+Q5L6b77yM5LiN5o+Q5L6b5Lu75L2V5piO56S65oiW5pqX56S655qE5ouF5L+d44CC5Yi35py65bGe5LqO6auY6aOO6Zmp5pON5L2c77yMKiror7foh6rooYzmib/mi4Xlhajpg6jlkI7mnpwqKuOAguWujOaVtOaWh+acrOingSBbZG9jcy/lhY3otKPlo7DmmI4ubWRdKGRvY3Mv5YWN6LSj5aOw5piOLm1kKeOAggoKIyMg6LSh54yu5oyH5Y2XCgrmrKLov47mj5DkuqQgSXNzdWUg5LiOIFB1bGwgUmVxdWVzdOOAguivt+WFiOmYheivuyBbQ09OVFJJQlVUSU5HLm1kXShDT05UUklCVVRJTkcubWQp77yM6YG15a6IIFBFUDjvvIzlubbpmYTkuIrnnJ/lrp7orr7lpIfnmoTmtYvor5XorrDlvZXjgIJCdWcg5Y+N6aaI6K+35Yqh5b+F5aGr5YaZ6K6+5aSH5Z6L5Y+344CB57O757uf54mI5pys5LiO6ZSZ6K+v5pel5b+X44CCCgojIyDorrjlj6/or4EKCuacrOmhueebrumHh+eUqCBbTUlUIExpY2Vuc2VdKExJQ0VOU0Up44CCCg==
+# Android Flash Tool（无损刷机工具）
+
+> 基于官方 ADB / Fastboot 协议的 Windows 桌面端 Android 通用刷机工具。开源、无广告、稳定优先。
+
+> ## ⚠️ 免责声明
+>
+> **刷机有风险，软件仅作技术交流！** 操作不当可能导致设备变砖、基带丢失或数据永久丢失。
+> 作者与贡献者不对任何设备损坏、数据丢失或由此产生的间接损失承担责任。
+> 使用前请完整阅读 [免责声明](docs/免责声明.md)，并自行备份重要资料。
+
+---
+
+## 项目介绍
+
+市面上很多刷机工具界面花哨，却在安全上偷工减料。本项目的设计目标只有一个：**宁可拦住你，也不让你把手机刷成砖头**。
+
+工具把所有危险操作集中到 `SafetyGuard` 一处管理：机型不对、固件校验失败、电量不足，刷机按钮会直接禁用；擦除、刷写、格式化 Data 全部需要二次确认，高风险分区必须手动输入「确认执行」。
+
+## 功能特性
+
+- **设备与环境全自动检测**：开机 / Recovery / Fastboot / 高通 9008(EDL)；读取代号、安卓版本、BL 锁状态、分区表；驱动检测与官方说明入口；电量低于 20% 强制拦截。
+- **固件多重校验**：支持卡刷 ZIP、分区 IMG、高通 MBN；解析固件声明的机型；MD5 / SHA256 完整性校验，支持比对官方校验码；校验失败禁用刷机。
+- **无损备份与还原**：按「机型 + 时间戳」归档；全分区或自定义分区备份；manifest 带哈希复验；新手模式强制备份 EFS、基带等关键分区。
+- **双模式刷机引擎**：新手向导模式只开放安全选项；高级模式支持单刷分区、第三方 Recovery、Magisk 等。
+- **原子化刷写与断点续刷**：逐分区校验，失败立即暂停并保留检查点，可续刷或回滚。
+- **救砖与辅助工具**：一键切换启动模式、清除缓存、格式化 Data（输入确认文字）、救砖教程索引、诊断日志导出。
+- **中英双语界面**：默认中文，工具栏「语言」下拉框可即时切换英文；语言偏好写入配置，下次启动自动恢复。高风险操作的确认文字随语言同步（中文「确认执行」/ 英文 `CONFIRM`），安全红线不打折。
+
+## 界面预览
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│ ⚠ 免责声明：刷机有风险…                                      │
+│ 工作模式：[新手引导模式 ▼]   语言：[中文 ▼]   [重新检测设备]   │
+│ ┌ 设备状态 ────────────────────────────────────────────────┐ │
+│ │ 状态: Fastboot   机型: Pixel 7   代号: panther   电量: 76% │ │
+│ └──────────────────────────────────────────────────────────┘ │
+│ [设备与环境][固件校验][备份与还原][刷机][救砖与工具][日志]      │
+│ 刷机页：计划表格 + 安全检查提示 + 进度条 + 开始/续刷/回滚       │
+└──────────────────────────────────────────────────────────────┘
+```
+
+完整截图与操作流程见 [使用教程](docs/使用教程.md)。
+
+## 下载地址
+
+- 源码：`git clone https://github.com/USERNAME/android-flash-tool.git`
+- 稳定版 exe：仓库右侧 **Releases** 页面（Tag 自动构建发布）。
+- 官方 Platform Tools：<https://developer.android.com/tools/releases/platform-tools>
+
+> 仓库地址中的 `USERNAME` 请替换为实际 GitHub 用户名。本仓库不内置 Google 官方二进制，请自行下载并放入 `bin/`。
+
+## 快速开始
+
+```bat
+git clone https://github.com/USERNAME/android-flash-tool.git
+cd android-flash-tool
+pip install -r requirements.txt
+python -m src.main
+```
+
+打包单文件 exe：
+
+```bat
+build.bat
+```
+
+详细步骤见 [使用教程](docs/使用教程.md)；刷机失败先看 [常见问题](docs/常见问题.md)。
+
+## 安全红线
+
+1. 所有擦除、刷写操作必须至少一次二次确认。
+2. 机型不匹配、固件校验失败、电量不足三种场景，默认禁用刷机按钮。
+3. 格式化 Data、重写分区表等高风险操作，需手动输入「确认执行」。
+4. 绝不在未告知风险的情况下自动修改系统分区。
+
+这些规则实现在 `src/core/safety.py`，社区修改时不得绕过。
+
+## 项目结构
+
+```
+android-flash-tool/
+├── src/                  # 主程序源码
+│   ├── ui/               # PyQt5 界面层
+│   ├── core/             # ADB/Fastboot 封装、刷机引擎、备份、安全门控
+│   └── utils/            # 校验、日志、配置、驱动检测
+├── bin/                  # 放置官方 Platform Tools（不随仓库分发）
+├── docs/                 # 使用教程、常见问题、机型兼容列表
+├── .github/workflows/    # CI 与 Release 自动构建
+├── .github/ISSUE_TEMPLATE/
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── build.bat
+└── CONTRIBUTING.md
+```
+
+## 使用教程
+
+1. 下载官方 Platform Tools，把 `adb.exe`、`fastboot.exe` 及 DLL 放进 `bin/`。
+2. 手机开启 USB 调试，连接电脑；首次连接需在设备上授权。
+3. 在「设备与环境」页检测设备；电量低于 20% 请先充电。
+4. 在「固件校验」页选择固件；如有官方校验码请填入 SHA256。
+5. 新手请走「工具 → 新手引导向导」；高级用户可在备份页自定义分区。
+6. 在「刷机」页生成计划，逐项确认后开始；失败时用「断点续刷」或回滚备份。
+
+## 免责声明
+
+本项目按「原样」提供，不提供任何明示或暗示的担保。刷机属于高风险操作，**请自行承担全部后果**。完整文本见 [docs/免责声明.md](docs/免责声明.md)。
+
+## 贡献指南
+
+欢迎提交 Issue 与 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，遵守 PEP8，并附上真实设备的测试记录。Bug 反馈请务必填写设备型号、系统版本与错误日志。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。

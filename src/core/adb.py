@@ -1,1 +1,125 @@
-IiIiQURCIOWRveS7pOWwgeijheOAggoK6K6+5aSH5Y+344CB5bGe5oCn5ZCN562J5LiA5b6L5L2c5Li65Y+C5pWw5pWw57uE5Lyg6YCS77yM57ud5LiN5L2/55SoIHNoZWxsIOaLvOaOpeOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IERpY3QsIExpc3QsIE9wdGlvbmFsLCBTZXF1ZW5jZSwgVHVwbGUKCmZyb20gLi51dGlscyBpbXBvcnQgcGF0aHMKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgpmcm9tIC5jb21tYW5kIGltcG9ydCBDb21tYW5kUmVzdWx0LCBDb21tYW5kUnVubmVyLCBzdHJlYW1fdG9fZmlsZQoKbG9nID0gZ2V0X2xvZ2dlcigiYWRiIikKCl9TRVJJQUxfUkUgPSByZS5jb21waWxlKHIiXltBLVphLXowLTlfLjotXSskIikKX1BST1BfUkUgPSByZS5jb21waWxlKHIiXltBLVphLXowLTkuXy8tXSskIikKCgpjbGFzcyBBZGJXcmFwcGVyOgogICAgIiIiQURCIOWRveS7pOeahOacgOWwj+WPr+mdoOWwgeijheOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBiaW5hcnk6IE9wdGlvbmFsW1BhdGhdID0gTm9uZSwgcnVubmVyOiBPcHRpb25hbFtDb21tYW5kUnVubmVyXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5iaW5hcnkgPSBQYXRoKGJpbmFyeSkgaWYgYmluYXJ5IGVsc2UgcGF0aHMuZXhlY3V0YWJsZSgiYWRiIikKICAgICAgICBzZWxmLnJ1bm5lciA9IHJ1bm5lciBvciBDb21tYW5kUnVubmVyKHRpbWVvdXQ9NjApCgogICAgZGVmIGF2YWlsYWJsZShzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBzZWxmLmJpbmFyeS5pc19maWxlKCkKCiAgICBkZWYgX2Jhc2Uoc2VsZiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gTGlzdFtzdHJdOgogICAgICAgIGNtZCA9IFtzdHIoc2VsZi5iaW5hcnkpXQogICAgICAgIGlmIHNlcmlhbDoKICAgICAgICAgICAgaWYgbm90IF9TRVJJQUxfUkUubWF0Y2goc2VyaWFsKToKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLpnZ7ms5Xorr7lpIflj7fvvJp7c2VyaWFsfSIpCiAgICAgICAgICAgIGNtZCArPSBbIi1zIiwgc2VyaWFsXQogICAgICAgIHJldHVybiBjbWQKCiAgICBkZWYgZGV2aWNlcyhzZWxmKSAtPiBMaXN0W1R1cGxlW3N0ciwgc3RyXV06CiAgICAgICAgIiIi6L+U5ZueIFso5bqP5YiX5Y+3LCDnirbmgIEpXe+8jOeKtuaAgemAmuW4uOS4uiBkZXZpY2UgLyB1bmF1dGhvcml6ZWQgLyBvZmZsaW5l44CCIiIiCiAgICAgICAgaWYgbm90IHNlbGYuYXZhaWxhYmxlKCk6CiAgICAgICAgICAgIHJldHVybiBbXQogICAgICAgIHJlc3VsdCA9IHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKCkgKyBbImRldmljZXMiXSkKICAgICAgICBkZXZpY2VzOiBMaXN0W1R1cGxlW3N0ciwgc3RyXV0gPSBbXQogICAgICAgIGZvciBsaW5lIGluIHJlc3VsdC5zdGRvdXQuc3BsaXRsaW5lcygpWzE6XToKICAgICAgICAgICAgcGFydHMgPSBsaW5lLnNwbGl0KCkKICAgICAgICAgICAgaWYgbGVuKHBhcnRzKSA+PSAyOgogICAgICAgICAgICAgICAgZGV2aWNlcy5hcHBlbmQoKHBhcnRzWzBdLCBwYXJ0c1sxXSkpCiAgICAgICAgcmV0dXJuIGRldmljZXMKCiAgICBkZWYgc2hlbGwoc2VsZiwgYXJnczogU2VxdWVuY2Vbc3RyXSwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSwKICAgICAgICAgICAgICB0aW1lb3V0OiBpbnQgPSA2MCkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICAiIiLmiafooYwgYWRiIHNoZWxsIDxhcmdzLi4uPuOAgiIiIgogICAgICAgIGlmIG5vdCBzZWxmLmF2YWlsYWJsZSgpOgogICAgICAgICAgICByZXR1cm4gQ29tbWFuZFJlc3VsdChbXSwgLTEsICIiLCAiIiwgMC4wLCAiYWRiIOS4jeWtmOWcqCIpCiAgICAgICAgcmV0dXJuIHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKHNlcmlhbCkgKyBbInNoZWxsIiwgKltzdHIoYSkgZm9yIGEgaW4gYXJnc11dLCB0aW1lb3V0KQoKICAgIGRlZiBnZXRfcHJvcChzZWxmLCBrZXk6IHN0ciwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gc3RyOgogICAgICAgICIiIuivu+WPluWNleS4qiBzeXN0ZW0gcHJvcGVydHnjgIIiIiIKICAgICAgICBpZiBub3QgX1BST1BfUkUubWF0Y2goa2V5KToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIumdnuazleWxnuaAp+WQje+8mntrZXl9IikKICAgICAgICByZXN1bHQgPSBzZWxmLnNoZWxsKFsiZ2V0cHJvcCIsIGtleV0sIHNlcmlhbCwgdGltZW91dD0yMCkKICAgICAgICByZXR1cm4gcmVzdWx0LnN0ZG91dC5zdHJpcCgpIGlmIHJlc3VsdC5vayBlbHNlICIiCgogICAgZGVmIGdldF9wcm9wcyhzZWxmLCBrZXlzOiBTZXF1ZW5jZVtzdHJdLCBzZXJpYWw6IE9wdGlvbmFsW3N0cl0gPSBOb25lKSAtPiBEaWN0W3N0ciwgc3RyXToKICAgICAgICByZXN1bHQ6IERpY3Rbc3RyLCBzdHJdID0ge30KICAgICAgICBmb3Iga2V5IGluIGtleXM6CiAgICAgICAgICAgIHZhbHVlID0gc2VsZi5nZXRfcHJvcChrZXksIHNlcmlhbCkKICAgICAgICAgICAgaWYgdmFsdWU6CiAgICAgICAgICAgICAgICByZXN1bHRba2V5XSA9IHZhbHVlCiAgICAgICAgcmV0dXJuIHJlc3VsdAoKICAgIGRlZiBiYXR0ZXJ5KHNlbGYsIHNlcmlhbDogT3B0aW9uYWxbc3RyXSA9IE5vbmUpIC0+IERpY3Rbc3RyLCBvYmplY3RdOgogICAgICAgICIiIuivu+WPlueUtemHj+S4juWFheeUteeKtuaAge+8jOino+aekOWksei0pei/lOWbnuepuuWtl+WFuOOAgiIiIgogICAgICAgIHJlc3VsdCA9IHNlbGYuc2hlbGwoWyJkdW1wc3lzIiwgImJhdHRlcnkiXSwgc2VyaWFsLCB0aW1lb3V0PTIwKQogICAgICAgIGluZm86IERpY3Rbc3RyLCBvYmplY3RdID0ge30KICAgICAgICBpZiBub3QgcmVzdWx0Lm9rOgogICAgICAgICAgICByZXR1cm4gaW5mbwogICAgICAgIGZvciBsaW5lIGluIHJlc3VsdC5zdGRvdXQuc3BsaXRsaW5lcygpOgogICAgICAgICAgICBtYXRjaCA9IHJlLm1hdGNoKHIiXHMqbGV2ZWw6XHMqKFxkKykiLCBsaW5lKQogICAgICAgICAgICBpZiBtYXRjaDoKICAgICAgICAgICAgICAgIGluZm9bImxldmVsIl0gPSBpbnQobWF0Y2guZ3JvdXAoMSkpCiAgICAgICAgICAgIG1hdGNoID0gcmUubWF0Y2gociJccypVU0IgcG93ZXJlZDpccyoodHJ1ZXxmYWxzZSkiLCBsaW5lLCByZS5JKQogICAgICAgICAgICBpZiBtYXRjaDoKICAgICAgICAgICAgICAgIGluZm9bInVzYl9wb3dlcmVkIl0gPSBtYXRjaC5ncm91cCgxKS5sb3dlcigpID09ICJ0cnVlIgogICAgICAgICAgICBtYXRjaCA9IHJlLm1hdGNoKHIiXHMqQUMgcG93ZXJlZDpccyoodHJ1ZXxmYWxzZSkiLCBsaW5lLCByZS5JKQogICAgICAgICAgICBpZiBtYXRjaDoKICAgICAgICAgICAgICAgIGluZm9bImFjX3Bvd2VyZWQiXSA9IG1hdGNoLmdyb3VwKDEpLmxvd2VyKCkgPT0gInRydWUiCiAgICAgICAgcmV0dXJuIGluZm8KCiAgICBkZWYgaXNfcm9vdChzZWxmLCBzZXJpYWw6IE9wdGlvbmFsW3N0cl0gPSBOb25lKSAtPiBib29sOgogICAgICAgIHJldHVybiAidWlkPTAiIGluIHNlbGYuc2hlbGwoWyJpZCJdLCBzZXJpYWwsIHRpbWVvdXQ9MjApLnN0ZG91dAoKICAgIGRlZiBsaXN0X3BhcnRpdGlvbnMoc2VsZiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gTGlzdFtzdHJdOgogICAgICAgICIiIuWIl+WHuiAvZGV2L2Jsb2NrL2J5LW5hbWUg5LiL55qE5YiG5Yy677yI6ZyAIHJvb3Qg5oiWIHJlY292ZXJ577yJ44CCIiIiCiAgICAgICAgcmVzdWx0ID0gc2VsZi5zaGVsbChbImxzIiwgIi9kZXYvYmxvY2svYnktbmFtZSJdLCBzZXJpYWwsIHRpbWVvdXQ9MjApCiAgICAgICAgaWYgbm90IHJlc3VsdC5vazoKICAgICAgICAgICAgcmV0dXJuIFtdCiAgICAgICAgcmV0dXJuIFtsaW5lLnN0cmlwKCkgZm9yIGxpbmUgaW4gcmVzdWx0LnN0ZG91dC5zcGxpdGxpbmVzKCkgaWYgbGluZS5zdHJpcCgpXQoKICAgIGRlZiByZWJvb3Qoc2VsZiwgdGFyZ2V0OiBzdHIgPSAibm9ybWFsIiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICAiIiJ0YXJnZXQ6IG5vcm1hbCAvIHJlY292ZXJ5IC8gYm9vdGxvYWRlciAvIGZhc3Rib290IC8gZWRs44CCIiIiCiAgICAgICAgYWxsb3dlZCA9IHsibm9ybWFsIjogIiIsICJyZWNvdmVyeSI6ICJyZWNvdmVyeSIsICJib290bG9hZGVyIjogImJvb3Rsb2FkZXIiLAogICAgICAgICAgICAgICAgICAgImZhc3Rib290IjogImZhc3Rib290IiwgImVkbCI6ICJlZGwifQogICAgICAgIGlmIHRhcmdldCBub3QgaW4gYWxsb3dlZDoKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIuS4jeaUr+aMgeeahOmHjeWQr+ebruagh++8mnt0YXJnZXR9IikKICAgICAgICBhcmdzID0gWyJyZWJvb3QiXSArIChbYWxsb3dlZFt0YXJnZXRdXSBpZiBhbGxvd2VkW3RhcmdldF0gZWxzZSBbXSkKICAgICAgICBsb2cuaW5mbygi6YeN5ZCv6K6+5aSH5YiwICVzIiwgdGFyZ2V0KQogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5ydW4oc2VsZi5fYmFzZShzZXJpYWwpICsgYXJncywgdGltZW91dD0zMCkKCiAgICBkZWYgcHVzaChzZWxmLCBsb2NhbDogUGF0aCwgcmVtb3RlOiBzdHIsIHNlcmlhbDogT3B0aW9uYWxbc3RyXSA9IE5vbmUpIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgcmV0dXJuIHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKHNlcmlhbCkgKyBbInB1c2giLCBzdHIobG9jYWwpLCByZW1vdGVdLCB0aW1lb3V0PTYwMCkKCiAgICBkZWYgcHVsbChzZWxmLCByZW1vdGU6IHN0ciwgbG9jYWw6IFBhdGgsIHNlcmlhbDogT3B0aW9uYWxbc3RyXSA9IE5vbmUpIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgcmV0dXJuIHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKHNlcmlhbCkgKyBbInB1bGwiLCByZW1vdGUsIHN0cihsb2NhbCldLCB0aW1lb3V0PTkwMCkKCiAgICBkZWYgZXhlY19vdXRfdG9fZmlsZShzZWxmLCByZW1vdGVfYXJnczogU2VxdWVuY2Vbc3RyXSwgb3V0cHV0OiBQYXRoLAogICAgICAgICAgICAgICAgICAgICAgICAgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSwgdGltZW91dDogaW50ID0gOTAwKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgICIiIuaKiiBhZGIgZXhlYy1vdXQg55qE5LqM6L+b5Yi26L6T5Ye655u05o6l6JC955uY44CCIiIiCiAgICAgICAgcmV0dXJuIHN0cmVhbV90b19maWxlKAogICAgICAgICAgICBzZWxmLl9iYXNlKHNlcmlhbCkgKyBbImV4ZWMtb3V0IiwgKltzdHIoYSkgZm9yIGEgaW4gcmVtb3RlX2FyZ3NdXSwKICAgICAgICAgICAgb3V0cHV0LCB0aW1lb3V0LAogICAgICAgICkK
+"""ADB 命令封装。
+
+设备号、属性名等一律作为参数数组传递，绝不使用 shell 拼接。
+"""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+from typing import Dict, List, Optional, Sequence, Tuple
+
+from ..utils import paths
+from ..utils.logger import get_logger
+from .command import CommandResult, CommandRunner, stream_to_file
+from ..utils.i18n import tr
+
+log = get_logger("adb")
+
+_SERIAL_RE = re.compile(r"^[A-Za-z0-9_.:-]+$")
+_PROP_RE = re.compile(r"^[A-Za-z0-9._/-]+$")
+
+
+class AdbWrapper:
+    """ADB 命令的最小可靠封装。"""
+
+    def __init__(self, binary: Optional[Path] = None, runner: Optional[CommandRunner] = None) -> None:
+        self.binary = Path(binary) if binary else paths.executable("adb")
+        self.runner = runner or CommandRunner(timeout=60)
+
+    def available(self) -> bool:
+        return self.binary.is_file()
+
+    def _base(self, serial: Optional[str] = None) -> List[str]:
+        cmd = [str(self.binary)]
+        if serial:
+            if not _SERIAL_RE.match(serial):
+                raise ValueError(f"非法设备号：{serial}")
+            cmd += ["-s", serial]
+        return cmd
+
+    def devices(self) -> List[Tuple[str, str]]:
+        """返回 [(序列号, 状态)]，状态通常为 device / unauthorized / offline。"""
+        if not self.available():
+            return []
+        result = self.runner.run(self._base() + ["devices"])
+        devices: List[Tuple[str, str]] = []
+        for line in result.stdout.splitlines()[1:]:
+            parts = line.split()
+            if len(parts) >= 2:
+                devices.append((parts[0], parts[1]))
+        return devices
+
+    def shell(self, args: Sequence[str], serial: Optional[str] = None,
+              timeout: int = 60) -> CommandResult:
+        """执行 adb shell <args...>。"""
+        if not self.available():
+            return CommandResult([], -1, "", "", 0.0, tr("adb 不存在"))
+        return self.runner.run(self._base(serial) + ["shell", *[str(a) for a in args]], timeout)
+
+    def get_prop(self, key: str, serial: Optional[str] = None) -> str:
+        """读取单个 system property。"""
+        if not _PROP_RE.match(key):
+            raise ValueError(f"非法属性名：{key}")
+        result = self.shell(["getprop", key], serial, timeout=20)
+        return result.stdout.strip() if result.ok else ""
+
+    def get_props(self, keys: Sequence[str], serial: Optional[str] = None) -> Dict[str, str]:
+        result: Dict[str, str] = {}
+        for key in keys:
+            value = self.get_prop(key, serial)
+            if value:
+                result[key] = value
+        return result
+
+    def battery(self, serial: Optional[str] = None) -> Dict[str, object]:
+        """读取电量与充电状态，解析失败返回空字典。"""
+        result = self.shell(["dumpsys", "battery"], serial, timeout=20)
+        info: Dict[str, object] = {}
+        if not result.ok:
+            return info
+        for line in result.stdout.splitlines():
+            match = re.match(r"\s*level:\s*(\d+)", line)
+            if match:
+                info["level"] = int(match.group(1))
+            match = re.match(r"\s*USB powered:\s*(true|false)", line, re.I)
+            if match:
+                info["usb_powered"] = match.group(1).lower() == "true"
+            match = re.match(r"\s*AC powered:\s*(true|false)", line, re.I)
+            if match:
+                info["ac_powered"] = match.group(1).lower() == "true"
+        return info
+
+    def is_root(self, serial: Optional[str] = None) -> bool:
+        return "uid=0" in self.shell(["id"], serial, timeout=20).stdout
+
+    def list_partitions(self, serial: Optional[str] = None) -> List[str]:
+        """列出 /dev/block/by-name 下的分区（需 root 或 recovery）。"""
+        result = self.shell(["ls", "/dev/block/by-name"], serial, timeout=20)
+        if not result.ok:
+            return []
+        return [line.strip() for line in result.stdout.splitlines() if line.strip()]
+
+    def reboot(self, target: str = "normal", serial: Optional[str] = None) -> CommandResult:
+        """target: normal / recovery / bootloader / fastboot / edl。"""
+        allowed = {"normal": "", "recovery": "recovery", "bootloader": "bootloader",
+                   "fastboot": "fastboot", "edl": "edl"}
+        if target not in allowed:
+            raise ValueError(f"不支持的重启目标：{target}")
+        args = ["reboot"] + ([allowed[target]] if allowed[target] else [])
+        log.info(tr("重启设备到 %s"), target)
+        return self.runner.run(self._base(serial) + args, timeout=30)
+
+    def push(self, local: Path, remote: str, serial: Optional[str] = None) -> CommandResult:
+        return self.runner.run(self._base(serial) + ["push", str(local), remote], timeout=600)
+
+    def pull(self, remote: str, local: Path, serial: Optional[str] = None) -> CommandResult:
+        return self.runner.run(self._base(serial) + ["pull", remote, str(local)], timeout=900)
+
+    def exec_out_to_file(self, remote_args: Sequence[str], output: Path,
+                         serial: Optional[str] = None, timeout: int = 900) -> CommandResult:
+        """把 adb exec-out 的二进制输出直接落盘。"""
+        return stream_to_file(
+            self._base(serial) + ["exec-out", *[str(a) for a in remote_args]],
+            output, timeout,
+        )

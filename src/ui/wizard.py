@@ -1,1 +1,209 @@
-IiIi5paw5omL5byV5a+85ZCR5a+877ya5LiA5q2l5LiA5q2l6LWw5a6M5qOA5rWLIC0+IOagoemqjCAtPiDlpIfku70gLT4g56Gu6K6kIC0+IOWIt+acuuOAggoK5ZCR5a+85Y+q5byA5pS+5a6J5YWo6YCJ6aG577yM6auY6aOO6Zmp5YiG5Yy65LiO5qC85byP5YyW5pON5L2c5LiN5Lya5Ye6546w5Zyo5ZCR5a+86YeM44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpmcm9tIFB5UXQ1LlF0V2lkZ2V0cyBpbXBvcnQgKAogICAgUUNoZWNrQm94LCBRRmlsZURpYWxvZywgUUxhYmVsLCBRTGluZUVkaXQsIFFQdXNoQnV0dG9uLAogICAgUVRleHRFZGl0LCBRVkJveExheW91dCwgUVdpemFyZCwgUVdpemFyZFBhZ2UsCikKCmZyb20gLi51dGlscyBpbXBvcnQgcGF0aHMKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgoKbG9nID0gZ2V0X2xvZ2dlcigid2l6YXJkIikKCgpjbGFzcyBJbnRyb1BhZ2UoUVdpemFyZFBhZ2UpOgogICAgIiIi5YWN6LSj5aOw5piO56Gu6K6k6aG144CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudD1Ob25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0VGl0bGUoIuesrCAxIOatpe+8mumYheivu+WFjei0o+WjsOaYjiIpCiAgICAgICAgdGV4dCA9IFFMYWJlbCgKICAgICAgICAgICAgIuWIt+acuuaciemjjumZqe+8jOaTjeS9nOS4jeW9k+WPr+iDveWvvOiHtOiuvuWkh+WPmOegluaIluaVsOaNruawuOS5heS4ouWkseOAglxuXG4iCiAgICAgICAgICAgICLmnKzova/ku7bku4XnlKjkuo7mioDmnK/kuqTmtYHvvIzkvZzogIXkuI3lr7norr7lpIfmjZ/lnY/kuI7mlbDmja7kuKLlpLHmib/mi4XotKPku7vjgIJcbiIKICAgICAgICAgICAgIuivt+ehruiupOS9oOW3suiHquihjOWkh+S7vemHjeimgei1hOaWme+8jOW5tuS6huino+acuuWei+WvueW6lOeahOWIt+acuua1geeoi+OAgiIKICAgICAgICApCiAgICAgICAgdGV4dC5zZXRXb3JkV3JhcChUcnVlKQogICAgICAgIHNlbGYuYWdyZWUgPSBRQ2hlY2tCb3goIuaIkeW3sumYheivu+W5tueQhuino+S4iui/sOWFjei0o+WjsOaYjiIpCiAgICAgICAgc2VsZi5yZWdpc3RlckZpZWxkKCJkaXNjbGFpbWVyIiwgc2VsZi5hZ3JlZSkKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQodGV4dCkKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHNlbGYuYWdyZWUpCgogICAgZGVmIG5leHRJZChzZWxmKSAtPiBpbnQ6CiAgICAgICAgcmV0dXJuIDEgaWYgc2VsZi5maWVsZCgiZGlzY2xhaW1lciIpIGVsc2UgLTEKCgpjbGFzcyBEZXZpY2VQYWdlKFFXaXphcmRQYWdlKToKICAgICIiIuiuvuWkh+ajgOa1i+mhteOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb250cm9sbGVyLCBwYXJlbnQ9Tm9uZSkgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKHBhcmVudCkKICAgICAgICBzZWxmLmNvbnRyb2xsZXIgPSBjb250cm9sbGVyCiAgICAgICAgc2VsZi5zZXRUaXRsZSgi56ysIDIg5q2l77ya5qOA5rWL6K6+5aSHIikKICAgICAgICBzZWxmLmluZm8gPSBRVGV4dEVkaXQoKQogICAgICAgIHNlbGYuaW5mby5zZXRSZWFkT25seShUcnVlKQogICAgICAgIGJ1dHRvbiA9IFFQdXNoQnV0dG9uKCLph43mlrDmo4DmtYsiKQogICAgICAgIGJ1dHRvbi5jbGlja2VkLmNvbm5lY3Qoc2VsZi5fZGV0ZWN0KQogICAgICAgIGxheW91dCA9IFFWQm94TGF5b3V0KHNlbGYpCiAgICAgICAgbGF5b3V0LmFkZFdpZGdldChRTGFiZWwoIuivt+WwhuiuvuWkh+i/nuaOpeWIsOeUteiEke+8jOW5tuagueaNruaPkOekuui/m+WFpeWvueW6lOaooeW8j+OAgiIpKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoYnV0dG9uKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5pbmZvKQogICAgICAgIHNlbGYuX2NvbXBsZXRlID0gRmFsc2UKCiAgICBkZWYgX2RldGVjdChzZWxmKSAtPiBOb25lOgogICAgICAgIHRyeToKICAgICAgICAgICAgZGV2aWNlID0gc2VsZi5jb250cm9sbGVyLmRldGVjdG9yLmRldGVjdCgpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoZiLmo4DmtYvlpLHotKXvvJp7ZXhjfSIpCiAgICAgICAgICAgIHNlbGYuX2NvbXBsZXRlID0gRmFsc2UKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgc2VsZi5jb250cm9sbGVyLl9vbl9kZXZpY2VfZGV0ZWN0ZWQoZGV2aWNlKQogICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoCiAgICAgICAgICAgIGYi54q25oCB77yae2RldmljZS5tb2RlfVxu5Z6L5Y+377yae2RldmljZS5tb2RlbCBvciAn5pyq55+lJ31cbiIKICAgICAgICAgICAgZiLku6Plj7fvvJp7ZGV2aWNlLmNvZGVuYW1lIG9yICfmnKrnn6UnfVxu55S16YeP77yaIgogICAgICAgICAgICBmIntzdHIoZGV2aWNlLmJhdHRlcnkpICsgJyUnIGlmIGRldmljZS5iYXR0ZXJ5IGlzIG5vdCBOb25lIGVsc2UgJ+acquefpSd9IgogICAgICAgICkKICAgICAgICBzZWxmLl9jb21wbGV0ZSA9IGRldmljZS5jb25uZWN0ZWQKICAgICAgICBzZWxmLmNvbXBsZXRlQ2hhbmdlZC5lbWl0KCkKCiAgICBkZWYgaXNDb21wbGV0ZShzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBzZWxmLl9jb21wbGV0ZQoKCmNsYXNzIEZpcm13YXJlUGFnZShRV2l6YXJkUGFnZSk6CiAgICAiIiLlm7rku7bpgInmi6nkuI7moKHpqozpobXjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29udHJvbGxlciwgcGFyZW50PU5vbmUpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhwYXJlbnQpCiAgICAgICAgc2VsZi5jb250cm9sbGVyID0gY29udHJvbGxlcgogICAgICAgIHNlbGYuc2V0VGl0bGUoIuesrCAzIOatpe+8mumAieaLqeW5tuagoemqjOWbuuS7tiIpCiAgICAgICAgc2VsZi5wYXRoX2VkaXQgPSBRTGluZUVkaXQoKQogICAgICAgIHNlbGYucGF0aF9lZGl0LnNldFBsYWNlaG9sZGVyVGV4dCgi6YCJ5oup5a6Y5pa55oiW5Y+v5L+h5p2l5rqQ55qE5Y2h5Yi3IFpJUCAvIElNRyIpCiAgICAgICAgYnJvd3NlID0gUVB1c2hCdXR0b24oIua1j+iniOKApiIpCiAgICAgICAgYnJvd3NlLmNsaWNrZWQuY29ubmVjdChzZWxmLl9icm93c2UpCiAgICAgICAgdmFsaWRhdGUgPSBRUHVzaEJ1dHRvbigi5qCh6aqM5Zu65Lu2IikKICAgICAgICB2YWxpZGF0ZS5jbGlja2VkLmNvbm5lY3Qoc2VsZi5fdmFsaWRhdGUpCiAgICAgICAgc2VsZi5yZXN1bHQgPSBRVGV4dEVkaXQoKQogICAgICAgIHNlbGYucmVzdWx0LnNldFJlYWRPbmx5KFRydWUpCgogICAgICAgIGxheW91dCA9IFFWQm94TGF5b3V0KHNlbGYpCiAgICAgICAgbGF5b3V0LmFkZFdpZGdldChzZWxmLnBhdGhfZWRpdCkKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KGJyb3dzZSkKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHZhbGlkYXRlKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5yZXN1bHQpCiAgICAgICAgc2VsZi5fY29tcGxldGUgPSBGYWxzZQoKICAgIGRlZiBfYnJvd3NlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgcGF0aCwgXyA9IFFGaWxlRGlhbG9nLmdldE9wZW5GaWxlTmFtZShzZWxmLCAi6YCJ5oup5Zu65Lu2IiwgIiIsICLlm7rku7YgKCouemlwICouaW1nICoubWJuKSIpCiAgICAgICAgaWYgcGF0aDoKICAgICAgICAgICAgc2VsZi5wYXRoX2VkaXQuc2V0VGV4dChwYXRoKQogICAgICAgICAgICBzZWxmLl9jb21wbGV0ZSA9IEZhbHNlCiAgICAgICAgICAgIHNlbGYuY29tcGxldGVDaGFuZ2VkLmVtaXQoKQoKICAgIGRlZiBfdmFsaWRhdGUoc2VsZikgLT4gTm9uZToKICAgICAgICBwYXRoID0gc2VsZi5wYXRoX2VkaXQudGV4dCgpLnN0cmlwKCkKICAgICAgICBpZiBub3QgcGF0aCBvciBub3Qgc2VsZi5jb250cm9sbGVyLmRldmljZS5jb25uZWN0ZWQ6CiAgICAgICAgICAgIHNlbGYucmVzdWx0LnNldFBsYWluVGV4dCgi6K+35YWI6L+e5o6l6K6+5aSH5bm26YCJ5oup5Zu65Lu2IikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgY2FjaGUgPSBwYXRocy51c2VyX2RhdGFfZGlyKCkgLyAiZmlybXdhcmVfY2FjaGUiIC8gZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoIiVZJW0lZF8lSCVNJVMiKQogICAgICAgIHRyeToKICAgICAgICAgICAgdmFsaWRhdGlvbiA9IHNlbGYuY29udHJvbGxlci52YWxpZGF0b3IudmFsaWRhdGUoUGF0aChwYXRoKSwgc2VsZi5jb250cm9sbGVyLmRldmljZSwgIiIsIGNhY2hlKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICBzZWxmLnJlc3VsdC5zZXRQbGFpblRleHQoZiLmoKHpqozlvILluLjvvJp7ZXhjfSIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuY29udHJvbGxlci5fb25fdmFsaWRhdGlvbl9kb25lKHZhbGlkYXRpb24pCiAgICAgICAgbGluZXMgPSBbZiJb6ZSZ6K+vXSB7aXRlbX0iIGZvciBpdGVtIGluIHZhbGlkYXRpb24uZXJyb3JzXQogICAgICAgIGxpbmVzICs9IFtmIlvorablkYpdIHtpdGVtfSIgZm9yIGl0ZW0gaW4gdmFsaWRhdGlvbi53YXJuaW5nc10KICAgICAgICBsaW5lcy5hcHBlbmQoIue7k+iuuu+8miIgKyAoIumAmui/hyIgaWYgdmFsaWRhdGlvbi5vayBlbHNlICLmnKrpgJrov4ciKSkKICAgICAgICBzZWxmLnJlc3VsdC5zZXRQbGFpblRleHQoIlxuIi5qb2luKGxpbmVzKSkKICAgICAgICBzZWxmLl9jb21wbGV0ZSA9IGJvb2wodmFsaWRhdGlvbi5vayBhbmQgdmFsaWRhdGlvbi5pbmZvKQogICAgICAgIHNlbGYuY29tcGxldGVDaGFuZ2VkLmVtaXQoKQoKICAgIGRlZiBpc0NvbXBsZXRlKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuX2NvbXBsZXRlCgoKY2xhc3MgQmFja3VwUGFnZShRV2l6YXJkUGFnZSk6CiAgICAiIiLlvLrliLblpIfku73pobXjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29udHJvbGxlciwgcGFyZW50PU5vbmUpIC0+IE5vbmU6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhwYXJlbnQpCiAgICAgICAgc2VsZi5jb250cm9sbGVyID0gY29udHJvbGxlcgogICAgICAgIHNlbGYuc2V0VGl0bGUoIuesrCA0IOatpe+8muWkh+S7veWFs+mUruWIhuWMuiIpCiAgICAgICAgc2VsZi5pbmZvID0gUVRleHRFZGl0KCkKICAgICAgICBzZWxmLmluZm8uc2V0UmVhZE9ubHkoVHJ1ZSkKICAgICAgICBidXR0b24gPSBRUHVzaEJ1dHRvbigi56uL5Y2z5aSH5Lu95YWz6ZSu5YiG5Yy6IikKICAgICAgICBidXR0b24uY2xpY2tlZC5jb25uZWN0KHNlbGYuX2JhY2t1cCkKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoUUxhYmVsKCJFRlPjgIHln7rluKbnrYnliIbljLrml6Dms5Xova/ku7bkv67lpI3vvIzliLfmnLrliY3lv4XpobvlpIfku73jgIIiKSkKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KGJ1dHRvbikKICAgICAgICBsYXlvdXQuYWRkV2lkZ2V0KHNlbGYuaW5mbykKICAgICAgICBzZWxmLl9jb21wbGV0ZSA9IEZhbHNlCgogICAgZGVmIF9iYWNrdXAoc2VsZikgLT4gTm9uZToKICAgICAgICB0YXJnZXRzID0gc2VsZi5jb250cm9sbGVyLmRldmljZS5jcml0aWNhbF9wYXJ0aXRpb25zCiAgICAgICAgaWYgbm90IHRhcmdldHM6CiAgICAgICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoIuacquajgOa1i+WIsOWPr+Wkh+S7veeahOWFs+mUruWIhuWMuu+8m+iLpeiuvuWkh+W3siByb29077yM6K+35Zue5Li755WM6Z2i5omn6KGM5YWo5YiG5Yy65aSH5Lu944CCIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXN1bHQgPSBzZWxmLmNvbnRyb2xsZXIuYmFja3Vwcy5jcmVhdGVfYmFja3VwKHNlbGYuY29udHJvbGxlci5kZXZpY2UsIHRhcmdldHMpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoZiLlpIfku73lvILluLjvvJp7ZXhjfSIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuY29udHJvbGxlci5fb25fYmFja3VwX2RvbmUocmVzdWx0KQogICAgICAgIGlmIHJlc3VsdC5vazoKICAgICAgICAgICAgc2VsZi5fY29tcGxldGUgPSBUcnVlCiAgICAgICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoZiLlpIfku73lrozmiJDvvJp7cmVzdWx0LmRpcmVjdG9yeX0iKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYuaW5mby5zZXRQbGFpblRleHQoIlxuIi5qb2luKHJlc3VsdC5lcnJvcnMpKQogICAgICAgIHNlbGYuY29tcGxldGVDaGFuZ2VkLmVtaXQoKQoKICAgIGRlZiBpc0NvbXBsZXRlKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuX2NvbXBsZXRlCgoKY2xhc3MgQ29uZmlybVBhZ2UoUVdpemFyZFBhZ2UpOgogICAgIiIi5omL5Yqo6L6T5YWl56Gu6K6k5paH5a2X6aG144CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudD1Ob25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0VGl0bGUoIuesrCA1IOatpe+8muacgOe7iOehruiupCIpCiAgICAgICAgc2VsZi5lZGl0ID0gUUxpbmVFZGl0KCkKICAgICAgICBzZWxmLmVkaXQuc2V0UGxhY2Vob2xkZXJUZXh0KCLlnKjmraTovpPlhaXvvJrnoa7orqTmiafooYwiKQogICAgICAgIHNlbGYuZWRpdC50ZXh0Q2hhbmdlZC5jb25uZWN0KHNlbGYuY29tcGxldGVDaGFuZ2VkLmVtaXQpCiAgICAgICAgc2VsZi5yZWdpc3RlckZpZWxkKCJjb25maXJtVGV4dCIsIHNlbGYuZWRpdCkKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoUUxhYmVsKAogICAgICAgICAgICAi5o6l5LiL5p2l5bCG6L+b5YWlIEZhc3Rib290IOaooeW8j+W5tuaMieiuoeWIkuWIt+acuuOAguWIt+WGmei/h+eoi+S4reivt+WLv+aWreW8gCBVU0LjgIJcbiIKICAgICAgICAgICAgIuivt+i+k+WFpeOAjOehruiupOaJp+ihjOOAjeS7pee7p+e7re+8miIKICAgICAgICApKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5lZGl0KQoKICAgIGRlZiBpc0NvbXBsZXRlKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuZWRpdC50ZXh0KCkuc3RyaXAoKSA9PSAi56Gu6K6k5omn6KGMIgoKCmNsYXNzIEJlZ2lubmVyV2l6YXJkKFFXaXphcmQpOgogICAgIiIi5paw5omL5ZCR5a+85Li75a+56LGh44CC5a6M5oiQ5ZCO55Sx5Li756qX5Y+j5o6l566h5Yi35py65omn6KGM44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvbnRyb2xsZXIsIHBhcmVudD1Ob25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0V2luZG93VGl0bGUoIuaWsOaJi+WIt+acuuW8leWvvCIpCiAgICAgICAgc2VsZi5zZXRXaXphcmRTdHlsZShRV2l6YXJkLk1vZGVyblN0eWxlKQogICAgICAgIHNlbGYuY29udHJvbGxlciA9IGNvbnRyb2xsZXIKICAgICAgICBzZWxmLmFkZFBhZ2UoSW50cm9QYWdlKCkpCiAgICAgICAgc2VsZi5hZGRQYWdlKERldmljZVBhZ2UoY29udHJvbGxlcikpCiAgICAgICAgc2VsZi5hZGRQYWdlKEZpcm13YXJlUGFnZShjb250cm9sbGVyKSkKICAgICAgICBzZWxmLmFkZFBhZ2UoQmFja3VwUGFnZShjb250cm9sbGVyKSkKICAgICAgICBzZWxmLmFkZFBhZ2UoQ29uZmlybVBhZ2UoKSkKICAgICAgICBsb2cuaW5mbygi5paw5omL5byV5a+85ZCR5a+85bey5omT5byAIikK
+"""新手引导向导：一步一步走完检测 -> 校验 -> 备份 -> 确认 -> 刷机。
+
+向导只开放安全选项，高风险分区与格式化操作不会出现在向导里。
+"""
+
+from __future__ import annotations
+
+from datetime import datetime
+from pathlib import Path
+
+from PyQt5.QtWidgets import (
+    QCheckBox, QFileDialog, QLabel, QLineEdit, QPushButton,
+    QTextEdit, QVBoxLayout, QWizard, QWizardPage,
+)
+
+from ..utils import paths
+from ..utils.logger import get_logger
+from ..utils.i18n import tr
+
+log = get_logger("wizard")
+
+
+class IntroPage(QWizardPage):
+    """免责声明确认页。"""
+
+    def __init__(self, parent=None) -> None:
+        super().__init__(parent)
+        self.setTitle(tr("第 1 步：阅读免责声明"))
+        text = QLabel(
+            tr("刷机有风险，操作不当可能导致设备变砖或数据永久丢失。\n\n"
+               "本软件仅用于技术交流，作者不对设备损坏与数据丢失承担责任。\n"
+               "请确认你已自行备份重要资料，并了解机型对应的刷机流程。")
+        )
+        text.setWordWrap(True)
+        self.agree = QCheckBox(tr("我已阅读并理解上述免责声明"))
+        self.registerField("disclaimer", self.agree)
+        layout = QVBoxLayout(self)
+        layout.addWidget(text)
+        layout.addWidget(self.agree)
+
+    def nextId(self) -> int:
+        return 1 if self.field("disclaimer") else -1
+
+
+class DevicePage(QWizardPage):
+    """设备检测页。"""
+
+    def __init__(self, controller, parent=None) -> None:
+        super().__init__(parent)
+        self.controller = controller
+        self.setTitle(tr("第 2 步：检测设备"))
+        self.info = QTextEdit()
+        self.info.setReadOnly(True)
+        button = QPushButton(tr("重新检测"))
+        button.clicked.connect(self._detect)
+        layout = QVBoxLayout(self)
+        layout.addWidget(QLabel(tr("请将设备连接到电脑，并根据提示进入对应模式。")))
+        layout.addWidget(button)
+        layout.addWidget(self.info)
+        self._complete = False
+
+    def _detect(self) -> None:
+        try:
+            device = self.controller.detector.detect()
+        except Exception as exc:
+            self.info.setPlainText(f"检测失败：{exc}")
+            self._complete = False
+            return
+        self.controller._on_device_detected(device)
+        self.info.setPlainText(
+            tr("状态：") + device.mode + "\n"
+            + tr("型号：") + (device.model or tr("未知")) + "\n"
+            + tr("代号：") + (device.codename or tr("未知")) + "\n"
+            + tr("电量：") + (str(device.battery) + "%" if device.battery is not None else tr("未知"))
+        )
+        self._complete = device.connected
+        self.completeChanged.emit()
+
+    def isComplete(self) -> bool:
+        return self._complete
+
+
+class FirmwarePage(QWizardPage):
+    """固件选择与校验页。"""
+
+    def __init__(self, controller, parent=None) -> None:
+        super().__init__(parent)
+        self.controller = controller
+        self.setTitle(tr("第 3 步：选择并校验固件"))
+        self.path_edit = QLineEdit()
+        self.path_edit.setPlaceholderText(tr("选择官方或可信来源的卡刷 ZIP / IMG"))
+        browse = QPushButton(tr("浏览…"))
+        browse.clicked.connect(self._browse)
+        validate = QPushButton(tr("校验固件"))
+        validate.clicked.connect(self._validate)
+        self.result = QTextEdit()
+        self.result.setReadOnly(True)
+
+        layout = QVBoxLayout(self)
+        layout.addWidget(self.path_edit)
+        layout.addWidget(browse)
+        layout.addWidget(validate)
+        layout.addWidget(self.result)
+        self._complete = False
+
+    def _browse(self) -> None:
+        path, _ = QFileDialog.getOpenFileName(self, tr("选择固件"), "", tr("固件 (*.zip *.img *.mbn)"))
+        if path:
+            self.path_edit.setText(path)
+            self._complete = False
+            self.completeChanged.emit()
+
+    def _validate(self) -> None:
+        path = self.path_edit.text().strip()
+        if not path or not self.controller.device.connected:
+            self.result.setPlainText(tr("请先连接设备并选择固件"))
+            return
+        cache = paths.user_data_dir() / "firmware_cache" / datetime.now().strftime("%Y%m%d_%H%M%S")
+        try:
+            validation = self.controller.validator.validate(Path(path), self.controller.device, "", cache)
+        except Exception as exc:
+            self.result.setPlainText(f"校验异常：{exc}")
+            return
+        self.controller._on_validation_done(validation)
+        lines = [f"[错误] {item}" for item in validation.errors]
+        lines += [f"[警告] {item}" for item in validation.warnings]
+        lines.append(tr("结论：") + (tr("通过") if validation.ok else tr("未通过")))
+        self.result.setPlainText("\n".join(lines))
+        self._complete = bool(validation.ok and validation.info)
+        self.completeChanged.emit()
+
+    def isComplete(self) -> bool:
+        return self._complete
+
+
+class BackupPage(QWizardPage):
+    """强制备份页。"""
+
+    def __init__(self, controller, parent=None) -> None:
+        super().__init__(parent)
+        self.controller = controller
+        self.setTitle(tr("第 4 步：备份关键分区"))
+        self.info = QTextEdit()
+        self.info.setReadOnly(True)
+        button = QPushButton(tr("立即备份关键分区"))
+        button.clicked.connect(self._backup)
+        layout = QVBoxLayout(self)
+        layout.addWidget(QLabel(tr("EFS、基带等分区无法软件修复，刷机前必须备份。")))
+        layout.addWidget(button)
+        layout.addWidget(self.info)
+        self._complete = False
+
+    def _backup(self) -> None:
+        targets = self.controller.device.critical_partitions
+        if not targets:
+            self.info.setPlainText(tr("未检测到可备份的关键分区；若设备已 root，请回主界面执行全分区备份。"))
+            return
+        try:
+            result = self.controller.backups.create_backup(self.controller.device, targets)
+        except Exception as exc:
+            self.info.setPlainText(f"备份异常：{exc}")
+            return
+        self.controller._on_backup_done(result)
+        if result.ok:
+            self._complete = True
+            self.info.setPlainText(f"备份完成：{result.directory}")
+        else:
+            self.info.setPlainText("\n".join(result.errors))
+        self.completeChanged.emit()
+
+    def isComplete(self) -> bool:
+        return self._complete
+
+
+class ConfirmPage(QWizardPage):
+    """手动输入确认文字页。"""
+
+    def __init__(self, parent=None) -> None:
+        super().__init__(parent)
+        self.setTitle(tr("第 5 步：最终确认"))
+        self.edit = QLineEdit()
+        self.edit.setPlaceholderText(tr("在此输入：确认执行"))
+        self.edit.textChanged.connect(self.completeChanged.emit)
+        self.registerField("confirmText", self.edit)
+        layout = QVBoxLayout(self)
+        layout.addWidget(QLabel(
+            tr("接下来将进入 Fastboot 模式并按计划刷机。刷写过程中请勿断开 USB。\n"
+               "请输入「确认执行」以继续：")
+        ))
+        layout.addWidget(self.edit)
+
+    def isComplete(self) -> bool:
+        return self.edit.text().strip() == tr("确认执行")
+
+
+class BeginnerWizard(QWizard):
+    """新手向导主对象。完成后由主窗口接管刷机执行。"""
+
+    def __init__(self, controller, parent=None) -> None:
+        super().__init__(parent)
+        self.setWindowTitle(tr("新手刷机引导"))
+        self.setWizardStyle(QWizard.ModernStyle)
+        self.controller = controller
+        self.addPage(IntroPage())
+        self.addPage(DevicePage(controller))
+        self.addPage(FirmwarePage(controller))
+        self.addPage(BackupPage(controller))
+        self.addPage(ConfirmPage())
+        log.info(tr("新手引导向导已打开"))

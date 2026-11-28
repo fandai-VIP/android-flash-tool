@@ -1,1 +1,108 @@
-IiIiRmFzdGJvb3Qg5ZG95Luk5bCB6KOF44CCCgrmiYDmnInliLflhpnliqjkvZzpg73nu4/ov4fmmL7lvI/mlrnms5XvvIzkvr/kuo7lronlhajpl6jmjqfnu5/kuIDmi6bmiKrjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgcmUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBEaWN0LCBMaXN0LCBPcHRpb25hbAoKZnJvbSAuLnV0aWxzIGltcG9ydCBwYXRocwpmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCmZyb20gLmNvbW1hbmQgaW1wb3J0IENvbW1hbmRSZXN1bHQsIENvbW1hbmRSdW5uZXIKCmxvZyA9IGdldF9sb2dnZXIoImZhc3Rib290IikKCl9QQVJUSVRJT05fUkUgPSByZS5jb21waWxlKHIiXlthLXpBLVpdW2EtekEtWjAtOV8uLV17MCw2M30kIikKCgpjbGFzcyBGYXN0Ym9vdFdyYXBwZXI6CiAgICAiIiJGYXN0Ym9vdCDlkb3ku6TnmoTmnIDlsI/lj6/pnaDlsIHoo4XjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgYmluYXJ5OiBPcHRpb25hbFtQYXRoXSA9IE5vbmUsIHJ1bm5lcjogT3B0aW9uYWxbQ29tbWFuZFJ1bm5lcl0gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHNlbGYuYmluYXJ5ID0gUGF0aChiaW5hcnkpIGlmIGJpbmFyeSBlbHNlIHBhdGhzLmV4ZWN1dGFibGUoImZhc3Rib290IikKICAgICAgICBzZWxmLnJ1bm5lciA9IHJ1bm5lciBvciBDb21tYW5kUnVubmVyKHRpbWVvdXQ9NjApCgogICAgZGVmIGF2YWlsYWJsZShzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBzZWxmLmJpbmFyeS5pc19maWxlKCkKCiAgICBkZWYgX2Jhc2Uoc2VsZiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gTGlzdFtzdHJdOgogICAgICAgIGNtZCA9IFtzdHIoc2VsZi5iaW5hcnkpXQogICAgICAgIGlmIHNlcmlhbDoKICAgICAgICAgICAgaWYgbm90IF9QQVJUSVRJT05fUkUubWF0Y2goc2VyaWFsKToKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLpnZ7ms5Xorr7lpIflj7fvvJp7c2VyaWFsfSIpCiAgICAgICAgICAgIGNtZCArPSBbIi1zIiwgc2VyaWFsXQogICAgICAgIHJldHVybiBjbWQKCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgdmFsaWRhdGVfcGFydGl0aW9uKG5hbWU6IHN0cikgLT4gc3RyOgogICAgICAgIGlmIG5vdCBfUEFSVElUSU9OX1JFLm1hdGNoKG5hbWUpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi6Z2e5rOV5YiG5Yy65ZCN77yae25hbWV9IikKICAgICAgICByZXR1cm4gbmFtZQoKICAgIGRlZiBkZXZpY2VzKHNlbGYpIC0+IExpc3Rbc3RyXToKICAgICAgICBpZiBub3Qgc2VsZi5hdmFpbGFibGUoKToKICAgICAgICAgICAgcmV0dXJuIFtdCiAgICAgICAgcmVzdWx0ID0gc2VsZi5ydW5uZXIucnVuKHNlbGYuX2Jhc2UoKSArIFsiZGV2aWNlcyJdLCB0aW1lb3V0PTIwKQogICAgICAgIHJldHVybiBbbGluZS5zcGxpdCgpWzBdIGZvciBsaW5lIGluIHJlc3VsdC5zdGRvdXQuc3BsaXRsaW5lcygpIGlmIGxpbmUuc3RyaXAoKV0KCiAgICBkZWYgZ2V0dmFyKHNlbGYsIG5hbWU6IHN0ciwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSwgdGltZW91dDogaW50ID0gMjApIC0+IHN0cjoKICAgICAgICAiIiLor7vlj5bljZXkuKogZ2V0dmFyIOWPmOmHj+OAgiIiIgogICAgICAgIHNlbGYudmFsaWRhdGVfcGFydGl0aW9uKG5hbWUpCiAgICAgICAgcmVzdWx0ID0gc2VsZi5ydW5uZXIucnVuKHNlbGYuX2Jhc2Uoc2VyaWFsKSArIFsiZ2V0dmFyIiwgbmFtZV0sIHRpbWVvdXQpCiAgICAgICAgZm9yIGxpbmUgaW4gcmVzdWx0LnN0ZG91dC5zcGxpdGxpbmVzKCk6CiAgICAgICAgICAgIGlmIGxpbmUuc3RhcnRzd2l0aChmIntuYW1lfTogIik6CiAgICAgICAgICAgICAgICByZXR1cm4gbGluZS5zcGxpdCgiOiAiLCAxKVsxXS5zdHJpcCgpCiAgICAgICAgcmV0dXJuICIiCgogICAgZGVmIGdldHZhcl9hbGwoc2VsZiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gRGljdFtzdHIsIHN0cl06CiAgICAgICAgIiIi6Kej5p6QIGZhc3Rib290IGdldHZhciBhbGwg55qE5a6M5pW05Y+Y6YeP6KGo44CCIiIiCiAgICAgICAgcmVzdWx0ID0gc2VsZi5ydW5uZXIucnVuKHNlbGYuX2Jhc2Uoc2VyaWFsKSArIFsiZ2V0dmFyIiwgImFsbCJdLCB0aW1lb3V0PTMwKQogICAgICAgIHZhcmlhYmxlczogRGljdFtzdHIsIHN0cl0gPSB7fQogICAgICAgIGZvciBsaW5lIGluIHJlc3VsdC5zdGRvdXQuc3BsaXRsaW5lcygpOgogICAgICAgICAgICBjbGVhbiA9IHJlLnN1YihyIl5cKGJvb3Rsb2FkZXJcKVxzKiIsICIiLCBsaW5lLnN0cmlwKCkpCiAgICAgICAgICAgIGlmICI6ICIgaW4gY2xlYW4gYW5kIG5vdCBjbGVhbi5zdGFydHN3aXRoKCJPS0FZIikgYW5kIG5vdCBjbGVhbi5zdGFydHN3aXRoKCJGQUlMIik6CiAgICAgICAgICAgICAgICBrZXksIHZhbHVlID0gY2xlYW4uc3BsaXQoIjogIiwgMSkKICAgICAgICAgICAgICAgIHZhcmlhYmxlc1trZXkuc3RyaXAoKV0gPSB2YWx1ZS5zdHJpcCgpCiAgICAgICAgcmV0dXJuIHZhcmlhYmxlcwoKICAgIGRlZiBmbGFzaChzZWxmLCBwYXJ0aXRpb246IHN0ciwgaW1hZ2U6IFBhdGgsIHNlcmlhbDogT3B0aW9uYWxbc3RyXSA9IE5vbmUsCiAgICAgICAgICAgICAgdGltZW91dDogaW50ID0gMzAwKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgICIiIuWIt+WGmeWNleS4quWIhuWMuuOAguiwg+eUqOaWueW/hemhu+W3sumAmui/h+WuieWFqOmXqOaOp+OAgiIiIgogICAgICAgIHNlbGYudmFsaWRhdGVfcGFydGl0aW9uKHBhcnRpdGlvbikKICAgICAgICBpbWFnZSA9IFBhdGgoaW1hZ2UpCiAgICAgICAgaWYgbm90IGltYWdlLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmV0dXJuIENvbW1hbmRSZXN1bHQoW10sIC0xLCAiIiwgIiIsIDAuMCwgZiLplZzlg4/kuI3lrZjlnKjvvJp7aW1hZ2V9IikKICAgICAgICBsb2cud2FybmluZygi5YeG5aSH5Yi35YaZ5YiG5Yy6ICVzIDwtICVzIiwgcGFydGl0aW9uLCBpbWFnZS5uYW1lKQogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5ydW4oc2VsZi5fYmFzZShzZXJpYWwpICsgWyJmbGFzaCIsIHBhcnRpdGlvbiwgc3RyKGltYWdlKV0sIHRpbWVvdXQpCgogICAgZGVmIGVyYXNlKHNlbGYsIHBhcnRpdGlvbjogc3RyLCBzZXJpYWw6IE9wdGlvbmFsW3N0cl0gPSBOb25lKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgIHNlbGYudmFsaWRhdGVfcGFydGl0aW9uKHBhcnRpdGlvbikKICAgICAgICBsb2cud2FybmluZygi5YeG5aSH5pOm6Zmk5YiG5Yy6ICVzIiwgcGFydGl0aW9uKQogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5ydW4oc2VsZi5fYmFzZShzZXJpYWwpICsgWyJlcmFzZSIsIHBhcnRpdGlvbl0sIHRpbWVvdXQ9MTIwKQoKICAgIGRlZiBmb3JtYXQoc2VsZiwgcGFydGl0aW9uOiBzdHIsIHNlcmlhbDogT3B0aW9uYWxbc3RyXSA9IE5vbmUpIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgc2VsZi52YWxpZGF0ZV9wYXJ0aXRpb24ocGFydGl0aW9uKQogICAgICAgIGxvZy53YXJuaW5nKCLlh4blpIfmoLzlvI/ljJbliIbljLogJXMiLCBwYXJ0aXRpb24pCiAgICAgICAgcmV0dXJuIHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKHNlcmlhbCkgKyBbImZvcm1hdCIsIHBhcnRpdGlvbl0sIHRpbWVvdXQ9MTgwKQoKICAgIGRlZiBib290KHNlbGYsIGltYWdlOiBQYXRoLCBzZXJpYWw6IE9wdGlvbmFsW3N0cl0gPSBOb25lKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgIGltYWdlID0gUGF0aChpbWFnZSkKICAgICAgICBpZiBub3QgaW1hZ2UuaXNfZmlsZSgpOgogICAgICAgICAgICByZXR1cm4gQ29tbWFuZFJlc3VsdChbXSwgLTEsICIiLCAiIiwgMC4wLCBmIumVnOWDj+S4jeWtmOWcqO+8mntpbWFnZX0iKQogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5ydW4oc2VsZi5fYmFzZShzZXJpYWwpICsgWyJib290Iiwgc3RyKGltYWdlKV0sIHRpbWVvdXQ9MTgwKQoKICAgIGRlZiBzZXRfYWN0aXZlKHNlbGYsIHNsb3Q6IHN0ciwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICBpZiBzbG90IG5vdCBpbiB7ImEiLCAiYiJ9OgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi6Z2e5rOV5qe95L2N77yae3Nsb3R9IikKICAgICAgICByZXR1cm4gc2VsZi5ydW5uZXIucnVuKHNlbGYuX2Jhc2Uoc2VyaWFsKSArIFsic2V0X2FjdGl2ZSIsIHNsb3RdLCB0aW1lb3V0PTYwKQoKICAgIGRlZiByZWJvb3Qoc2VsZiwgdGFyZ2V0OiBzdHIgPSAibm9ybWFsIiwgc2VyaWFsOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICBhcmdzID0gW10gaWYgdGFyZ2V0ID09ICJub3JtYWwiIGVsc2UgKFt0YXJnZXRdIGlmIHRhcmdldCBpbiB7ImJvb3Rsb2FkZXIiLCAicmVjb3ZlcnkiLCAiZmFzdGJvb3QifSBlbHNlIFtdKQogICAgICAgIGlmIHRhcmdldCBub3QgaW4geyJub3JtYWwiLCAiYm9vdGxvYWRlciIsICJyZWNvdmVyeSIsICJmYXN0Ym9vdCJ9OgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYi5LiN5pSv5oyB55qE6YeN5ZCv55uu5qCH77yae3RhcmdldH0iKQogICAgICAgIGxvZy5pbmZvKCJGYXN0Ym9vdCDph43lkK/liLAgJXMiLCB0YXJnZXQpCiAgICAgICAgcmV0dXJuIHNlbGYucnVubmVyLnJ1bihzZWxmLl9iYXNlKHNlcmlhbCkgKyBbInJlYm9vdCIsICphcmdzXSwgdGltZW91dD02MCkK
+"""Fastboot 命令封装。
+
+所有刷写动作都经过显式方法，便于安全门控统一拦截。
+"""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from ..utils import paths
+from ..utils.logger import get_logger
+from .command import CommandResult, CommandRunner
+from ..utils.i18n import tr
+
+log = get_logger("fastboot")
+
+_PARTITION_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9_.-]{0,63}$")
+
+
+class FastbootWrapper:
+    """Fastboot 命令的最小可靠封装。"""
+
+    def __init__(self, binary: Optional[Path] = None, runner: Optional[CommandRunner] = None) -> None:
+        self.binary = Path(binary) if binary else paths.executable("fastboot")
+        self.runner = runner or CommandRunner(timeout=60)
+
+    def available(self) -> bool:
+        return self.binary.is_file()
+
+    def _base(self, serial: Optional[str] = None) -> List[str]:
+        cmd = [str(self.binary)]
+        if serial:
+            if not _PARTITION_RE.match(serial):
+                raise ValueError(f"非法设备号：{serial}")
+            cmd += ["-s", serial]
+        return cmd
+
+    @staticmethod
+    def validate_partition(name: str) -> str:
+        if not _PARTITION_RE.match(name):
+            raise ValueError(f"非法分区名：{name}")
+        return name
+
+    def devices(self) -> List[str]:
+        if not self.available():
+            return []
+        result = self.runner.run(self._base() + ["devices"], timeout=20)
+        return [line.split()[0] for line in result.stdout.splitlines() if line.strip()]
+
+    def getvar(self, name: str, serial: Optional[str] = None, timeout: int = 20) -> str:
+        """读取单个 getvar 变量。"""
+        self.validate_partition(name)
+        result = self.runner.run(self._base(serial) + ["getvar", name], timeout)
+        for line in result.stdout.splitlines():
+            if line.startswith(f"{name}: "):
+                return line.split(": ", 1)[1].strip()
+        return ""
+
+    def getvar_all(self, serial: Optional[str] = None) -> Dict[str, str]:
+        """解析 fastboot getvar all 的完整变量表。"""
+        result = self.runner.run(self._base(serial) + ["getvar", "all"], timeout=30)
+        variables: Dict[str, str] = {}
+        for line in result.stdout.splitlines():
+            clean = re.sub(r"^\(bootloader\)\s*", "", line.strip())
+            if ": " in clean and not clean.startswith("OKAY") and not clean.startswith("FAIL"):
+                key, value = clean.split(": ", 1)
+                variables[key.strip()] = value.strip()
+        return variables
+
+    def flash(self, partition: str, image: Path, serial: Optional[str] = None,
+              timeout: int = 300) -> CommandResult:
+        """刷写单个分区。调用方必须已通过安全门控。"""
+        self.validate_partition(partition)
+        image = Path(image)
+        if not image.is_file():
+            return CommandResult([], -1, "", "", 0.0, f"镜像不存在：{image}")
+        log.warning(tr("准备刷写分区 %s <- %s"), partition, image.name)
+        return self.runner.run(self._base(serial) + ["flash", partition, str(image)], timeout)
+
+    def erase(self, partition: str, serial: Optional[str] = None) -> CommandResult:
+        self.validate_partition(partition)
+        log.warning(tr("准备擦除分区 %s"), partition)
+        return self.runner.run(self._base(serial) + ["erase", partition], timeout=120)
+
+    def format(self, partition: str, serial: Optional[str] = None) -> CommandResult:
+        self.validate_partition(partition)
+        log.warning(tr("准备格式化分区 %s"), partition)
+        return self.runner.run(self._base(serial) + ["format", partition], timeout=180)
+
+    def boot(self, image: Path, serial: Optional[str] = None) -> CommandResult:
+        image = Path(image)
+        if not image.is_file():
+            return CommandResult([], -1, "", "", 0.0, f"镜像不存在：{image}")
+        return self.runner.run(self._base(serial) + ["boot", str(image)], timeout=180)
+
+    def set_active(self, slot: str, serial: Optional[str] = None) -> CommandResult:
+        if slot not in {"a", "b"}:
+            raise ValueError(f"非法槽位：{slot}")
+        return self.runner.run(self._base(serial) + ["set_active", slot], timeout=60)
+
+    def reboot(self, target: str = "normal", serial: Optional[str] = None) -> CommandResult:
+        args = [] if target == "normal" else ([target] if target in {"bootloader", "recovery", "fastboot"} else [])
+        if target not in {"normal", "bootloader", "recovery", "fastboot"}:
+            raise ValueError(f"不支持的重启目标：{target}")
+        log.info("Fastboot 重启到 %s", target)
+        return self.runner.run(self._base(serial) + ["reboot", *args], timeout=60)
