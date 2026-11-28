@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 from . import paths
+from .i18n import tr
 
 _LOGGER_NAME = "android_flash_tool"
 _configured = False

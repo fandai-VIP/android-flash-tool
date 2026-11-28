@@ -6,7 +6,7 @@ import logging
 from pathlib import Path
 from typing import Callable
 
-from PyQt5.QtCore import QThread, pyqtSignal
+from PyQt5.QtCore import QObject, QThread, pyqtSignal
 from PyQt5.QtWidgets import (
     QFileDialog, QFormLayout, QGroupBox, QHBoxLayout, QLabel,
     QPlainTextEdit, QPushButton, QVBoxLayout, QWidget,
@@ -48,10 +48,14 @@ class TaskWorker(QThread):
             self.error.emit(f"{type(exc).__name__}: {exc}")
 
 
-class QtLogHandler(logging.Handler):
+class QtLogHandler(logging.Handler, QObject):
     """把 Python 日志转发到界面日志面板。"""
 
     message = pyqtSignal(str)
+
+    def __init__(self) -> None:
+        logging.Handler.__init__(self)
+        QObject.__init__(self)
 
     def emit(self, record: logging.LogRecord) -> None:
         try:

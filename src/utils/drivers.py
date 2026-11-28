@@ -11,6 +11,7 @@ import webbrowser
 from typing import Dict, List
 
 from . import paths
+from .i18n import tr
 from .logger import get_logger
 
 log = get_logger("drivers")
