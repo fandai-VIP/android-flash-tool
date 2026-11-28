@@ -1,5 +1,7 @@
 # Android Flash Tool（无损刷机工具）
 
+中文 | [English](README_EN.md)
+
 > 基于官方 ADB / Fastboot 协议的 Windows 桌面端 Android 通用刷机工具。开源、无广告、稳定优先。
 
 > ## ⚠️ 免责声明
@@ -44,16 +46,16 @@
 
 ## 下载地址
 
-- 源码：`git clone https://github.com/USERNAME/android-flash-tool.git`
+- 源码：`git clone https://github.com/fandai-VIP/android-flash-tool.git`
 - 稳定版 exe：仓库右侧 **Releases** 页面（Tag 自动构建发布）。
 - 官方 Platform Tools：<https://developer.android.com/tools/releases/platform-tools>
 
-> 仓库地址中的 `USERNAME` 请替换为实际 GitHub 用户名。本仓库不内置 Google 官方二进制，请自行下载并放入 `bin/`。
+> 本仓库不内置 Google 官方二进制，请自行下载并放入 `bin/`。
 
 ## 快速开始
 
 ```bat
-git clone https://github.com/USERNAME/android-flash-tool.git
+git clone https://github.com/fandai-VIP/android-flash-tool.git
 cd android-flash-tool
 pip install -r requirements.txt
 python -m src.main

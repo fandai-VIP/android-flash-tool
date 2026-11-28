@@ -1,1 +1,40 @@
-IyDotKHnjK7mjIfljZcKCuaEn+iwouS9oOaEv+aEj+iuqei/meS4quW3peWFt+abtOWuieWFqOS4gOeCueOAgui/memHjOeahOavj+S4gOihjOS7o+eggemDveWPr+iDveW9seWTjeWIq+S6uueahOaJi+acuu+8jOivt+iwqOaFjuOAggoKIyMg5byA5Y+R546v5aKDCgotIFdpbmRvd3MgMTAvMTEgKyBQeXRob24gMy4xMCsKLSBgcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dGAKLSBgcHl0aG9uIC1tIHNyYy5tYWluYCDlkK/liqgKCiMjIOaPkOS6pOa1geeoiwoKMS4gRm9yayDku5PlupPvvIzliJvlu7rliIbmlK/vvJpgZmVhdHVyZS94eHhg44CBYGZpeC94eHhg44CBYGRvY3MveHh4YOOAggoyLiDpgbXlroggUEVQOO+8mjQg56m65qC857yp6L+b77yM6KGM5a695bu66K6u5LiN6LaF6L+HIDEyMO+8jOazqOmHiuivtOaYjuOAjOS4uuS7gOS5iOOAjeiAjOS4jeWPquaYr+OAjOWBmuS7gOS5iOOAjeOAggozLiDmlrDlip/og73lv4XpobvpmYTluKbvvJrkvb/nlKjlnLrmma/or7TmmI7jgIHlronlhajlvbHlk43liIbmnpDjgIHnnJ/lrp7orr7lpIfmiJbmqKHmi5/mtYvor5XorrDlvZXjgIIKNC4g5pys5Zyw5omn6KGMIGBweXRob24gLW0gY29tcGlsZWFsbCAtcSBzcmNgIOS4jiBgZmxha2U4IHNyYyAtLW1heC1saW5lLWxlbmd0aD0xMjAgLS1leHRlbmQtaWdub3JlPUU1MDEsVzUwM2DjgIIKNS4g5o+Q5LqkIFBS77yM5o+P6L+w5pS55Yqo6IyD5Zu05LiO6aqM6K+B5pa55byP44CCCgojIyDkuI3lj6/op6bnorDnmoTnuqLnur8KCi0g5LiN5b6X57uV6L+HIGBzcmMvY29yZS9zYWZldHkucHlgIOeahOS6jOasoeehruiupOOAggotIOS4jeW+l+WcqOeUqOaIt+acquehruiupOeahOaDheWGteS4i+aJp+ihjCBgZXJhc2Vg44CBYGZvcm1hdGDjgIFgZmxhc2hg44CCCi0g5LiN5b6X6Z2Z6buY5LiK5Lyg5pel5b+X44CB6K6+5aSH5L+h5oGv5oiW5Zu65Lu25Yiw5Lu75L2V5pyN5Yqh5Zmo44CCCi0g5LiN5b6X5oqK6Z2e5a6Y5pa55oiW5L+u5pS56L+H55qEIFBsYXRmb3JtIFRvb2xzIOS6jOi/m+WItuaPkOS6pOWIsOS7k+W6k+OAggoKIyMgSXNzdWUg6KeE6IyDCgotIEJ1ZyDlj43ppojvvJrkvb/nlKggQnVnIOaooeadv++8jOWKoeW/heWhq+WGmeiuvuWkh+Wei+WPt+OAgeezu+e7n+eJiOacrOOAgeWIt+acuuaooeW8j+OAgeWujOaVtOmUmeivr+aXpeW/l+OAggotIOWKn+iDveW7uuiuru+8muS9v+eUqOW7uuiuruaooeadv++8jOivtOaYjuecn+WunuS9v+eUqOWcuuaZr+S4juabv+S7o+aWueahiOOAggotIOa2ieWPiuWPmOeglueahCBJc3N1ZSDor7fnrKzkuIDml7bpl7TlgZzmraLnu6fnu63liLfmnLrvvIzlubblr7zlh7ror4rmlq3ml6Xlv5fjgIIKCiMjIOihjOS4uuWHhuWImQoK5bCK6YeN5q+P5LiA5L2N6LSh54yu6ICF44CC5LiN6KaB5o+Q5Lqk5ZCr5pyJ5oG25oSP5Luj56CB44CB5bm/5ZGK44CB6YGl5rWL5oiW6Zet5rqQ5L6d6LWW55qE6KGl5LiB44CCCgojIyDorrjlj6/or4EKCuaPkOS6pOWNs+ihqOekuuS9oOWQjOaEj+iHquW3seeahOi0oeeMruS7pSBNSVQg6K645Y+v6K+B5Y+R5biD44CCCg==
+# 贡献指南
+
+中文 | [English](CONTRIBUTING_EN.md)
+
+感谢你愿意让这个工具更安全一点。这里的每一行代码都可能影响别人的手机，请谨慎。
+
+## 开发环境
+
+- Windows 10/11 + Python 3.10+
+- `pip install -r requirements.txt`
+- `python -m src.main` 启动
+
+## 提交流程
+
+1. Fork 仓库，创建分支：`feature/xxx`、`fix/xxx`、`docs/xxx`。
+2. 遵守 PEP8：4 空格缩进，行宽建议不超过 120，注释说明「为什么」而不只是「做什么」。
+3. 新功能必须附带：使用场景说明、安全影响分析、真实设备或模拟测试记录。
+4. 本地执行 `python -m compileall -q src` 与 `flake8 src --max-line-length=120 --extend-ignore=E501,W503`。
+5. 提交 PR，描述改动范围与验证方式。
+
+## 不可触碰的红线
+
+- 不得绕过 `src/core/safety.py` 的二次确认。
+- 不得在用户未确认的情况下执行 `erase`、`format`、`flash`。
+- 不得静默上传日志、设备信息或固件到任何服务器。
+- 不得把非官方或修改过的 Platform Tools 二进制提交到仓库。
+
+## Issue 规范
+
+- Bug 反馈：使用 Bug 模板，务必填写设备型号、系统版本、刷机模式、完整错误日志。
+- 功能建议：使用建议模板，说明真实使用场景与替代方案。
+- 涉及变砖的 Issue 请第一时间停止继续刷机，并导出诊断日志。
+
+## 行为准则
+
+尊重每一位贡献者。不要提交含有恶意代码、广告、遥测或闭源依赖的补丁。
+
+## 许可证
+
+提交即表示你同意自己的贡献以 MIT 许可证发布。

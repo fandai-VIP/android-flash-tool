@@ -1,1 +1,16 @@
-IyBQbGF0Zm9ybSBUb29scyDlrZjmlL7nm67lvZUKCuWHuuS6juiuuOWPr+ivgeS4juS9k+enr+WOn+WboO+8jOacrOS7k+W6kyoq5LiN5YaF572uKiogR29vZ2xlIOWumOaWueS6jOi/m+WItuaWh+S7tuOAggoK6K+35oqK5a6Y5pa5IFBsYXRmb3JtIFRvb2xzIOS4reeahOS7peS4i+aWh+S7tuWkjeWItuWIsOacrOebruW9le+8mgoKLSBgYWRiLmV4ZWAKLSBgZmFzdGJvb3QuZXhlYAotIGBBZGJXaW5BcGkuZGxsYAotIGBBZGJXaW5Vc2JBcGkuZGxsYAoK5a6Y5pa55LiL6L295Zyw5Z2A77yaPGh0dHBzOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL3Rvb2xzL3JlbGVhc2VzL3BsYXRmb3JtLXRvb2xzPgoK5omT5YyF5Y+R5biD5pe277yMYGJ1aWxkLmJhdGAg5Lya5oqK5pW05LiqIGBiaW5gIOebruW9leWkjeWItuWIsCBgZGlzdC9iaW4vYO+8jOeoi+W6j+i/kOihjOaXtuiHquWKqOS7juatpOWkhOivu+WPluWRveS7pOW3peWFt+OAggo=
+# Platform Tools 存放目录
+
+中文 | [English](README_EN.md)
+
+出于许可证与体积原因，本仓库**不内置** Google 官方二进制文件。
+
+请把官方 Platform Tools 中的以下文件复制到本目录：
+
+- `adb.exe`
+- `fastboot.exe`
+- `AdbWinApi.dll`
+- `AdbWinUsbApi.dll`
+
+官方下载地址：<https://developer.android.com/tools/releases/platform-tools>
+
+打包发布时，`build.bat` 会把整个 `bin` 目录复制到 `dist/bin/`，程序运行时自动从此处读取命令工具。
