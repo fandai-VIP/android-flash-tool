@@ -1,1 +1,26 @@
-QGVjaG8gb2ZmCmNoY3AgNjUwMDEgPm51bApzZXRsb2NhbAoKZWNobyBbMS8zXSBJbnN0YWxsaW5nIGRlcGVuZGVuY2llcy4uLgpweXRob24gLW0gcGlwIGluc3RhbGwgLS11cGdyYWRlIHBpcApweXRob24gLW0gcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dAppZiBlcnJvcmxldmVsIDEgZ290byA6ZmFpbAoKZWNobyBbMi8zXSBCdWlsZGluZyBzaW5nbGUtZmlsZSBleGUuLi4KcHl0aG9uIC1tIFB5SW5zdGFsbGVyIC0tb25lZmlsZSAtLW5vY29uc29sZSAtLWNsZWFuIC0tbmFtZSBBbmRyb2lkRmxhc2hUb29sIC1tIHNyYy5tYWluCmlmIGVycm9ybGV2ZWwgMSBnb3RvIDpmYWlsCgplY2hvIFszLzNdIENvcHlpbmcgcGxhdGZvcm0tdG9vbHMgZGlyZWN0b3J5Li4uCmlmIG5vdCBleGlzdCBkaXN0XGJpbiBta2RpciBkaXN0XGJpbgp4Y29weSAvRSAvSSAvWSBiaW4gZGlzdFxiaW4gPm51bAoKZWNoby4KZWNobyBCdWlsZCBzdWNjZWVkZWQ6IGRpc3RcQW5kcm9pZEZsYXNoVG9vbC5leGUKZWNobyBSZW1lbWJlciB0byBwdXQgb2ZmaWNpYWwgYWRiLmV4ZSAvIGZhc3Rib290LmV4ZSBpbnRvIGRpc3RcYmluIGJlZm9yZSBkaXN0cmlidXRpb24uCmV4aXQgL2IgMAoKOmZhaWwKZWNoby4KZWNobyBCdWlsZCBGQUlMRUQuIFNlZSB0aGUgZXJyb3Igb3V0cHV0IGFib3ZlLgpleGl0IC9iIDEK
+@echo off
+chcp 65001 >nul
+setlocal
+
+echo [1/3] Installing dependencies...
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+if errorlevel 1 goto :fail
+
+echo [2/3] Building single-file exe...
+python -m PyInstaller --onefile --noconsole --clean --name AndroidFlashTool -m src.main
+if errorlevel 1 goto :fail
+
+echo [3/3] Copying platform-tools directory...
+if not exist dist\bin mkdir dist\bin
+xcopy /E /I /Y bin dist\bin >nul
+
+echo.
+echo Build succeeded: dist\AndroidFlashTool.exe
+echo Remember to put official adb.exe / fastboot.exe into dist\bin before distribution.
+exit /b 0
+
+:fail
+echo.
+echo Build FAILED. See the error output above.
+exit /b 1

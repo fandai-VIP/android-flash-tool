@@ -1,1 +1,1 @@
-IiIiQW5kcm9pZCBGbGFzaCBUb29sIC0g5Z+65LqO5a6Y5pa5IEFEQi9GYXN0Ym9vdCDljY/orq7nmoTmoYzpnaLliLfmnLrlt6XlhbfjgIIiIiIK
+"""Android Flash Tool - 基于官方 ADB/Fastboot 协议的桌面刷机工具。"""

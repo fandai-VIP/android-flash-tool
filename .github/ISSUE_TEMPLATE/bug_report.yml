@@ -1,1 +1,75 @@
-bmFtZTogQnVnIOWPjemmiApkZXNjcmlwdGlvbjog5Yi35py65aSx6LSl44CB5qOA5rWL5byC5bi45oiW55WM6Z2i6Zeu6aKYCnRpdGxlOiAiW0J1Z10gIgpsYWJlbHM6IFsiYnVnIl0KYm9keToKICAtIHR5cGU6IG1hcmtkb3duCiAgICBhdHRyaWJ1dGVzOgogICAgICB2YWx1ZTogfAogICAgICAgIOaEn+iwouWPjemmiO+8gSoq6K+35YWI5Zyo44CM5pel5b+X44CN6aG15a+85Ye66K+K5pat5YyFKirvvIzlubbmo4Dmn6Xml6Xlv5fkuK3mmK/lkKbljIXlkKvluo/liJflj7fjgIFJTUVJIOetiemakOengeS/oeaBr++8jOW/heimgeaXtuivt+iHquihjOWIoOmZpOOAggoKICAtIHR5cGU6IGlucHV0CiAgICBpZDogZGV2aWNlX21vZGVsCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog6K6+5aSH5Z6L5Y+3CiAgICAgIGRlc2NyaXB0aW9uOiDkvovlpoIgUGl4ZWwgNyAvIOWwj+exsyAxMyAvIE9uZVBsdXMgOQogICAgICBwbGFjZWhvbGRlcjogIlBpeGVsIDciCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKCiAgLSB0eXBlOiBpbnB1dAogICAgaWQ6IGFuZHJvaWRfdmVyc2lvbgogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOezu+e7n+eJiOacrAogICAgICBkZXNjcmlwdGlvbjogQW5kcm9pZCDniYjmnKzmiJbns7vnu5/niYjmnKzlj7cKICAgICAgcGxhY2Vob2xkZXI6ICJBbmRyb2lkIDE0IC8gTUlVSSAxNC4wLjgiCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKCiAgLSB0eXBlOiBkcm9wZG93bgogICAgaWQ6IG1vZGUKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDlj5HnlJ/ml7borr7lpIfmqKHlvI8KICAgICAgb3B0aW9uczoKICAgICAgICAtIOW8gOacuuaooeW8jyAoQURCKQogICAgICAgIC0gUmVjb3ZlcnkKICAgICAgICAtIEZhc3Rib290CiAgICAgICAgLSA5MDA4IChFREwpCiAgICAgICAgLSDmnKrov57mjqUKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQoKICAtIHR5cGU6IGlucHV0CiAgICBpZDogYXBwX3ZlcnNpb24KICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDlt6XlhbfniYjmnKwKICAgICAgcGxhY2Vob2xkZXI6ICJ2MS4wLjAg5oiWIGNvbW1pdCBoYXNoIgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCgogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiByZXByb2R1Y2UKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDlpI3njrDmraXpqqQKICAgICAgcGxhY2Vob2xkZXI6IHwKICAgICAgICAxLiDngrnlh7vjgIzmo4DmtYvorr7lpIfjgI0KICAgICAgICAyLiDpgInmi6nlm7rku7YgeHh4LnppcAogICAgICAgIDMuIOeCueWHu+OAjOW8gOWni+WIt+acuuOAjeWQjuWHuueOsOmUmeivrwogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCgogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiBsb2dzCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog6ZSZ6K+v5pel5b+XCiAgICAgIGRlc2NyaXB0aW9uOiDor7fnspjotLTnm7jlhbPml6Xlv5fniYfmrrXvvIzmiJbkuIrkvKDor4rmlq3ljIUKICAgICAgcmVuZGVyOiBzaGVsbAogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCgogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiBleHBlY3RlZAogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOacn+acm+ihjOS4ugogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiBmYWxzZQo=
+name: Bug 反馈
+description: 刷机失败、检测异常或界面问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！**请先在「日志」页导出诊断包**，并检查日志中是否包含序列号、IMEI 等隐私信息，必要时请自行删除。
+
+  - type: input
+    id: device_model
+    attributes:
+      label: 设备型号
+      description: 例如 Pixel 7 / 小米 13 / OnePlus 9
+      placeholder: "Pixel 7"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: 系统版本
+      description: Android 版本或系统版本号
+      placeholder: "Android 14 / MIUI 14.0.8"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 发生时设备模式
+      options:
+        - 开机模式 (ADB)
+        - Recovery
+        - Fastboot
+        - 9008 (EDL)
+        - 未连接
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: 工具版本
+      placeholder: "v1.0.0 或 commit hash"
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 点击「检测设备」
+        2. 选择固件 xxx.zip
+        3. 点击「开始刷机」后出现错误
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误日志
+      description: 请粘贴相关日志片段，或上传诊断包
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: false

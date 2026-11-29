@@ -1,4 +1,4 @@
-"""主窗口：设备检测、固件校验、备份还原、双模式刷机、救砖工具。"""
+"""主窗口：设备检测、固件校验、备份还原、一键刷机、双模式刷机、救砖工具。"""
 
 from __future__ import annotations
 
@@ -9,10 +9,10 @@ from pathlib import Path
 from PyQt5 import QtCore
 from PyQt5.QtCore import Q_ARG, Q_RETURN_ARG, Qt, pyqtSlot
 from PyQt5.QtWidgets import (
-    QComboBox, QDialog, QFileDialog, QGroupBox, QHBoxLayout, QInputDialog, QLabel,
-    QLineEdit, QListWidget, QMainWindow, QMessageBox, QProgressBar,
-    QPushButton, QTableWidget, QTableWidgetItem, QTabWidget, QTextEdit,
-    QVBoxLayout, QWidget,
+    QApplication, QComboBox, QDialog, QFileDialog, QGroupBox, QHBoxLayout,
+    QInputDialog, QLabel, QLineEdit, QListWidget, QMainWindow, QMessageBox,
+    QProgressBar, QPushButton, QTableWidget, QTableWidgetItem, QTabWidget,
+    QTextEdit, QVBoxLayout, QWidget,
 )
 
 from ..core.backup import BackupManager
@@ -24,7 +24,13 @@ from ..utils import drivers, paths
 from ..utils.config import Config
 from ..utils.logger import get_logger
 from ..utils.i18n import LANG_EN, LANG_ZH, SUPPORTED_LANGUAGES, get_language, load_from_config, set_language, tr
+from .android_home import AndroidStatusBar, HomeScreen, WALLPAPER, apply_android_style
+from .backdrop import BackdropWidget
+from .one_tap import OneTapPage
 from .widgets import DeviceCard, LogPane, QtLogHandler, TaskWorker
+
+TAB_HOME, TAB_DEVICE, TAB_FIRMWARE, TAB_BACKUP = 0, 1, 2, 3
+TAB_ONE_TAP, TAB_FLASH, TAB_TOOLS, TAB_LOG = 4, 5, 6, 7
 
 log = get_logger("ui")
 
@@ -75,24 +81,30 @@ class MainWindow(QMainWindow):
         wizard_action = tools_menu.addAction(tr("新手引导向导"))
         wizard_action.triggered.connect(self._open_wizard)
 
-        central = QWidget(self)
+        central = BackdropWidget(WALLPAPER, self, fallback="#14182b")
+        central.setObjectName("mdCentral")
         self.setCentralWidget(central)
+        apply_android_style(QApplication.instance())
         root = QVBoxLayout(central)
+
+        # 全局状态栏：任务胶囊在所有页面实时显示任务进度
+        self.global_status = AndroidStatusBar(central)
+        root.addWidget(self.global_status)
 
         banner = QLabel(
             tr("⚠ 免责声明：刷机有风险！本软件仅作技术交流，作者不承担设备损坏与数据丢失责任。"
                "操作前请完整备份并阅读文档。")
         )
         banner.setWordWrap(True)
-        banner.setStyleSheet(
-            "background:#fff3cd;color:#8a5300;border:1px solid #ffd97d;"
-            "border-radius:6px;padding:8px 10px;font-weight:bold;"
-        )
+        banner.setObjectName("mdBanner")
         root.addWidget(banner)
 
         toolbar = QHBoxLayout()
-        toolbar.addWidget(QLabel(tr("工作模式：")))
+        mode_label = QLabel(tr("工作模式："))
+        mode_label.setObjectName("mdLabel")
+        toolbar.addWidget(mode_label)
         self.mode_combo = QComboBox()
+        self.mode_combo.setObjectName("mdCombo")
         self.mode_combo.addItem(tr("新手引导模式"), "beginner")
         self.mode_combo.addItem(tr("高级模式"), "advanced")
         index = self.mode_combo.findData(self.config.get("mode", "beginner"))
@@ -102,8 +114,11 @@ class MainWindow(QMainWindow):
         toolbar.addStretch(1)
 
         # 语言切换器：置于工具栏右侧，切换后立即重建界面
-        toolbar.addWidget(QLabel(tr("语言") + "："))
+        lang_label = QLabel(tr("语言") + "：")
+        lang_label.setObjectName("mdLabel")
+        toolbar.addWidget(lang_label)
         self.lang_combo = QComboBox()
+        self.lang_combo.setObjectName("mdCombo")
         for code, label in SUPPORTED_LANGUAGES:
             self.lang_combo.addItem(label, code)
         lang_index = self.lang_combo.findData(get_language())
@@ -112,6 +127,7 @@ class MainWindow(QMainWindow):
         toolbar.addWidget(self.lang_combo)
 
         refresh = QPushButton(tr("重新检测设备"))
+        refresh.setObjectName("mdButton")
         refresh.clicked.connect(self._refresh_device)
         toolbar.addWidget(refresh)
         root.addLayout(toolbar)
@@ -120,17 +136,45 @@ class MainWindow(QMainWindow):
         root.addWidget(self.device_card)
 
         self.tabs = QTabWidget()
+        self.home = HomeScreen(
+            entries=[
+                {"icon": "device", "label": tr("设备"), "index": TAB_DEVICE},
+                {"icon": "firmware", "label": tr("固件"), "index": TAB_FIRMWARE},
+                {"icon": "backup", "label": tr("备份"), "index": TAB_BACKUP},
+                {"icon": "one_tap", "label": tr("一键刷机"), "index": TAB_ONE_TAP},
+                {"icon": "flash", "label": tr("刷机"), "index": TAB_FLASH},
+                {"icon": "rescue", "label": tr("救砖"), "index": TAB_TOOLS},
+                {"icon": "log", "label": tr("日志"), "index": TAB_LOG},
+                {"icon": "wizard", "label": tr("向导"), "action": "wizard"},
+            ],
+            status_provider=lambda: self.status.text() if hasattr(self, "status") else "",
+            status_bar=self.global_status,
+        )
+        self.home.navigate.connect(self.tabs.setCurrentIndex)
+        self.home.quick.connect(self._on_quick_action)
+        self.tabs.addTab(self.home, tr("主屏幕"))
         self.tabs.addTab(self._build_device_tab(), tr("设备与环境"))
         self.tabs.addTab(self._build_firmware_tab(), tr("固件校验"))
         self.tabs.addTab(self._build_backup_tab(), tr("备份与还原"))
+        self.one_tap = OneTapPage(
+            self.detector, self.validator, self.backups, self.engine, self.guard
+        )
+        self.one_tap.device_provider = lambda: self.device
+        self.one_tap.stage.connect(
+            lambda title, phase, percent: self.home.set_task(title, phase, percent)
+        )
+        self.one_tap.task_done.connect(lambda message: self.home.clear_task(message))
+        self.tabs.addTab(self.one_tap, tr("一键刷机"))
         self.tabs.addTab(self._build_flash_tab(), tr("刷机"))
         self.tabs.addTab(self._build_tools_tab(), tr("救砖与工具"))
         self.log_pane = LogPane()
         self.tabs.addTab(self.log_pane, tr("日志"))
         root.addWidget(self.tabs)
+        self.tabs.currentChanged.connect(self._on_tab_changed)
 
         self.status = QLabel(tr("就绪"))
         root.addWidget(self.status)
+        self._on_tab_changed(self.tabs.currentIndex())
 
     def _build_device_tab(self) -> QWidget:
         widget = QWidget()
@@ -323,6 +367,9 @@ class MainWindow(QMainWindow):
         self.progress.setMaximum(max(total, 1))
         self.progress.setValue(index)
         self.status.setText(f"正在刷写 {partition}（{index}/{total}）")
+        if hasattr(self, "home"):
+            self.home.set_task(tr("正在刷机"), partition,
+                               int(index * 100 / max(total, 1)))
         for row in range(self.plan_table.rowCount()):
             if self.plan_table.item(row, 0) and self.plan_table.item(row, 0).text() == partition:
                 self.plan_table.setItem(row, 3, QTableWidgetItem(tr("进行中")))
@@ -347,10 +394,26 @@ class MainWindow(QMainWindow):
 
     # ---------- 异步任务 ----------
 
-    def _run(self, function, *args, on_success=None, on_error=None) -> None:
+    def _run(self, function, *args, on_success=None, on_error=None,
+             task_title: str | None = None) -> None:
+        """后台执行任务；传入 task_title 时任务胶囊会实时显示阶段与结果。"""
+        if task_title and hasattr(self, "home"):
+            self.home.set_task(task_title, tr("准备中"), 0)
         worker = TaskWorker(function, *args)
-        worker.result.connect(lambda value: (on_success(value) if on_success else None))
-        worker.error.connect(lambda message: self._on_error(message, on_error))
+
+        def on_ok(value) -> None:
+            if on_success:
+                on_success(value)
+            if task_title and hasattr(self, "home"):
+                self.home.clear_task()
+
+        def on_fail(message: str) -> None:
+            if task_title and hasattr(self, "home"):
+                self.home.clear_task(tr("任务失败"))
+            self._on_error(message, on_error)
+
+        worker.result.connect(on_ok)
+        worker.error.connect(on_fail)
         worker.finished.connect(lambda: self._workers.remove(worker) if worker in self._workers else None)
         self._workers.append(worker)
         worker.start()
@@ -406,7 +469,8 @@ class MainWindow(QMainWindow):
 
     def _refresh_device(self) -> None:
         self.status.setText(tr("正在检测设备…"))
-        self._run(self.detector.detect, on_success=self._on_device_detected)
+        self._run(self.detector.detect, on_success=self._on_device_detected,
+                  task_title=tr("检测设备"))
 
     def _on_device_detected(self, device: DeviceInfo) -> None:
         self.device = device
@@ -416,9 +480,12 @@ class MainWindow(QMainWindow):
             tr("设备已连接") if device.connected else tr("未检测到设备，请检查连接与驱动")
         )
         self._update_gates()
+        if hasattr(self, "one_tap"):
+            self.one_tap.refresh_compatibility()
 
     def _check_drivers(self) -> None:
-        self._run(drivers.driver_report, on_success=self._on_driver_report)
+        self._run(drivers.driver_report, on_success=self._on_driver_report,
+                  task_title=tr("环境检测"))
 
     def _on_driver_report(self, report: dict) -> None:
         lines = []
@@ -469,7 +536,7 @@ class MainWindow(QMainWindow):
         self.status.setText(tr("正在校验固件…"))
         self._run(
             self.validator.validate, Path(path), self.device, expected, cache,
-            on_success=self._on_validation_done,
+            task_title=tr("校验固件"), on_success=self._on_validation_done,
         )
 
     def _on_validation_done(self, result) -> None:
@@ -501,7 +568,7 @@ class MainWindow(QMainWindow):
             return
         self._run(
             self.backups.create_backup, self.device, targets,
-            on_success=self._on_backup_done,
+            task_title=tr("备份分区"), on_success=self._on_backup_done,
         )
 
     def _on_backup_done(self, result) -> None:
@@ -570,7 +637,7 @@ class MainWindow(QMainWindow):
             return
         self._run(
             self.engine.build_plan, self.validation.info, self.device, None,
-            on_success=self._on_plan_ready,
+            task_title=tr("生成刷机计划"), on_success=self._on_plan_ready,
         )
 
     def _render_plan_table(self) -> None:
@@ -613,7 +680,7 @@ class MainWindow(QMainWindow):
         self._run(
             self.engine.execute, self.plan, self.device,
             on_progress, on_pause,
-            on_success=self._on_flash_done,
+            task_title=tr("正在刷机"), on_success=self._on_flash_done,
         )
 
     def _on_flash_done(self, ok: bool) -> None:
@@ -632,7 +699,25 @@ class MainWindow(QMainWindow):
             self._call_ui("_on_pause_ui", str(message))
 
         self._run(self.engine.resume, self.device, on_progress, on_pause,
-                  on_success=self._on_flash_done)
+                  task_title=tr("断点续刷"), on_success=self._on_flash_done)
+
+    # ---------- 主屏快捷入口 ----------
+
+    def _on_tab_changed(self, index: int) -> None:
+        """主屏页隐藏全局设备卡片，给 Android 图标宫格留出完整空间。"""
+        if hasattr(self, "device_card"):
+            self.device_card.setVisible(index != 0)
+
+    def _on_quick_action(self, action: str) -> None:
+        """主屏图标与快捷控制只转发到既有功能，不改变安全门控。"""
+        if action == "refresh":
+            self._refresh_device()
+        elif action == "drivers":
+            self._check_drivers()
+        elif action == "log":
+            self.tabs.setCurrentIndex(TAB_LOG)
+        elif action == "wizard":
+            self._open_wizard()
 
     # ---------- 工具 ----------
 
@@ -646,7 +731,7 @@ class MainWindow(QMainWindow):
     def _on_wizard_finished(self, result: int) -> None:
         if result != QDialog.Accepted:
             return
-        self.tabs.setCurrentIndex(3)
+        self.tabs.setCurrentIndex(TAB_FLASH)
         self.device_card.set_device(self.device)
         self._update_gates()
         self._prepare_plan()

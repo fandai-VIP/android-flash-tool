@@ -1,1 +1,2 @@
-UHlRdDU+PTUuMTUuOQpQeUluc3RhbGxlcj49Ni4wCg==
+PyQt5>=5.15.9
+PyInstaller>=6.0

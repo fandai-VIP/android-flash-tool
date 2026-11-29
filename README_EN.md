@@ -29,6 +29,8 @@ All dangerous operations are centralized in `SafetyGuard`: the flash button is d
 - **Atomic writes and resume**: verification after every partition, immediate pause with a saved checkpoint on failure, then resume or roll back.
 - **Rescue and helper tools**: one-click reboot modes, cache wipe, format Data (typed confirmation), rescue-guide index, and diagnostic log export.
 - **Bilingual UI**: Chinese by default; the **Language** drop-down in the toolbar switches to English instantly. The preference is saved to the config and restored on next launch. The confirmation token follows the language (Chinese `确认执行` / English `CONFIRM`), and safety rules never relax.
+- **Android Material You home screen**: no iOS icons or dynamic island; Android status bar, task pill, self-drawn adaptive icons and a Material You wallpaper. Task progress is visible on every page.
+- **One-Tap Android Flash**: pick a target from Android 1 to the latest (Android 17). The tool checks installed version, bootloader state, battery and firmware-declared model, then verifies, backs up and flashes automatically.
 
 ## UI Preview
 

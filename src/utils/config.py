@@ -1,1 +1,69 @@
-IiIi55So5oi36YWN572u5oyB5LmF5YyW44CCCgrphY3nva7lj6rljIXlkKvnlYzpnaLlgY/lpb3kuI7lronlhajpmIjlgLzvvIzkuI3kv53lrZjku7vkvZXorr7lpIfpmpDnp4HmlbDmja7jgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQganNvbgppbXBvcnQgdGhyZWFkaW5nCmZyb20gdHlwaW5nIGltcG9ydCBBbnksIERpY3QKCmZyb20gLiBpbXBvcnQgcGF0aHMKCkRFRkFVTFRfQ09ORklHOiBEaWN0W3N0ciwgQW55XSA9IHsKICAgICJtb2RlIjogImJlZ2lubmVyIiwgICAgICAgICAgICAgICMgYmVnaW5uZXIgLyBhZHZhbmNlZAogICAgIm1pbl9iYXR0ZXJ5IjogMjAsICAgICAgICAgICAgICAgIyDkvY7kuo7or6XnlLXph4/lvLrliLbnpoHmraLliLfmnLoKICAgICJhdXRvX2JhY2t1cF9jcml0aWNhbCI6IFRydWUsICAgICMg5paw5omL5qih5byP5by65Yi25aSH5Lu95YWz6ZSu5YiG5Yy6CiAgICAidmVyaWZ5X2FmdGVyX2ZsYXNoIjogVHJ1ZSwgICAgICAjIOWIt+WujOWQjuWwneivleWbnuivu+agoemqjAogICAgImJhY2t1cF9kaXIiOiAiIiwgICAgICAgICAgICAgICAgIyDkuLrnqbrliJnkvb/nlKjpu5jorqTnm67lvZUKICAgICJsYW5ndWFnZSI6ICJ6aC1DTiIsCiAgICAiZmlyc3RfcnVuIjogVHJ1ZSwKICAgICJsYXN0X2Zpcm13YXJlIjogIiIsCiAgICAidGhlbWUiOiAibGlnaHQiLAp9CgoKY2xhc3MgQ29uZmlnOgogICAgIiIi57q/56iL5a6J5YWo55qEIEpTT04g6YWN572u5a+56LGh44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhdGg9Tm9uZSkgLT4gTm9uZToKICAgICAgICBzZWxmLl9wYXRoID0gcGF0aCBvciBwYXRocy5jb25maWdfcGF0aCgpCiAgICAgICAgc2VsZi5fbG9jayA9IHRocmVhZGluZy5STG9jaygpCiAgICAgICAgc2VsZi5fZGF0YSA9IGRpY3QoREVGQVVMVF9DT05GSUcpCiAgICAgICAgc2VsZi5sb2FkKCkKCiAgICBkZWYgbG9hZChzZWxmKSAtPiBOb25lOgogICAgICAgIHdpdGggc2VsZi5fbG9jazoKICAgICAgICAgICAgaWYgc2VsZi5fcGF0aC5pc19maWxlKCk6CiAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgbG9hZGVkID0ganNvbi5sb2FkcyhzZWxmLl9wYXRoLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICAgICAgICAgICAgICBpZiBpc2luc3RhbmNlKGxvYWRlZCwgZGljdCk6CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGYuX2RhdGEudXBkYXRlKGxvYWRlZCkKICAgICAgICAgICAgICAgIGV4Y2VwdCAoT1NFcnJvciwganNvbi5KU09ORGVjb2RlRXJyb3IpOgogICAgICAgICAgICAgICAgICAgICMg6YWN572u5o2f5Z2P5pe25Zue6YCA6buY6K6k5YC877yM5LiN6Zi75pat5ZCv5YqoCiAgICAgICAgICAgICAgICAgICAgcGFzcwoKICAgIGRlZiBzYXZlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBzZWxmLl9wYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgICAgIHRtcCA9IHNlbGYuX3BhdGgud2l0aF9zdWZmaXgoIi5qc29uLnRtcCIpCiAgICAgICAgICAgIHRtcC53cml0ZV90ZXh0KGpzb24uZHVtcHMoc2VsZi5fZGF0YSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MiksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgICAgIHRtcC5yZXBsYWNlKHNlbGYuX3BhdGgpCgogICAgZGVmIGdldChzZWxmLCBrZXk6IHN0ciwgZGVmYXVsdD1Ob25lKToKICAgICAgICB3aXRoIHNlbGYuX2xvY2s6CiAgICAgICAgICAgIHJldHVybiBzZWxmLl9kYXRhLmdldChrZXksIGRlZmF1bHQpCgogICAgZGVmIHNldChzZWxmLCBrZXk6IHN0ciwgdmFsdWU6IEFueSkgLT4gTm9uZToKICAgICAgICB3aXRoIHNlbGYuX2xvY2s6CiAgICAgICAgICAgIHNlbGYuX2RhdGFba2V5XSA9IHZhbHVlCgogICAgZGVmIGFzX2RpY3Qoc2VsZikgLT4gRGljdFtzdHIsIEFueV06CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICByZXR1cm4gZGljdChzZWxmLl9kYXRhKQoKICAgIGRlZiByZXNldChzZWxmKSAtPiBOb25lOgogICAgICAgIHdpdGggc2VsZi5fbG9jazoKICAgICAgICAgICAgc2VsZi5fZGF0YSA9IGRpY3QoREVGQVVMVF9DT05GSUcpCiAgICAgICAgICAgIHNlbGYuc2F2ZSgpCg==
+"""用户配置持久化。
+
+配置只包含界面偏好与安全阈值，不保存任何设备隐私数据。
+"""
+
+from __future__ import annotations
+
+import json
+import threading
+from typing import Any, Dict
+
+from . import paths
+
+DEFAULT_CONFIG: Dict[str, Any] = {
+    "mode": "beginner",              # beginner / advanced
+    "min_battery": 20,               # 低于该电量强制禁止刷机
+    "auto_backup_critical": True,    # 新手模式强制备份关键分区
+    "verify_after_flash": True,      # 刷完后尝试回读校验
+    "backup_dir": "",                # 为空则使用默认目录
+    "language": "zh-CN",
+    "first_run": True,
+    "last_firmware": "",
+    "theme": "light",
+}
+
+
+class Config:
+    """线程安全的 JSON 配置对象。"""
+
+    def __init__(self, path=None) -> None:
+        self._path = path or paths.config_path()
+        self._lock = threading.RLock()
+        self._data = dict(DEFAULT_CONFIG)
+        self.load()
+
+    def load(self) -> None:
+        with self._lock:
+            if self._path.is_file():
+                try:
+                    loaded = json.loads(self._path.read_text(encoding="utf-8"))
+                    if isinstance(loaded, dict):
+                        self._data.update(loaded)
+                except (OSError, json.JSONDecodeError):
+                    # 配置损坏时回退默认值，不阻断启动
+                    pass
+
+    def save(self) -> None:
+        with self._lock:
+            self._path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self._path.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(self._data, ensure_ascii=False, indent=2), encoding="utf-8")
+            tmp.replace(self._path)
+
+    def get(self, key: str, default=None):
+        with self._lock:
+            return self._data.get(key, default)
+
+    def set(self, key: str, value: Any) -> None:
+        with self._lock:
+            self._data[key] = value
+
+    def as_dict(self) -> Dict[str, Any]:
+        with self._lock:
+            return dict(self._data)
+
+    def reset(self) -> None:
+        with self._lock:
+            self._data = dict(DEFAULT_CONFIG)
+            self.save()

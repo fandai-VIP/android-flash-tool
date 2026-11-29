@@ -1,1 +1,76 @@
-IiIi6Lev5b6E6Kej5p6Q5bel5YW344CCCgrnu5/kuIDlpITnkIbjgIzlvIDlj5Hov5DooYzjgI3kuI4gUHlJbnN0YWxsZXIg5Y2V5paH5Lu26L+Q6KGM5Lik56eN5Zy65pmv5LiL55qE6Lev5b6E77yMCumBv+WFjeWIt+acuuW3peWFt+WcqOS4jeWQjOebruW9leS4reaJvuS4jeWIsCBiaW4gLyDlpIfku70gLyDml6Xlv5fjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgb3MKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkFQUF9OQU1FID0gIkFuZHJvaWRGbGFzaFRvb2wiCgoKZGVmIGFwcF9yb290KCkgLT4gUGF0aDoKICAgICIiIui/lOWbnueoi+W6j+agueebruW9leOAguW8gOWPkeaAgeS4uumhueebruagueebruW9le+8jOaJk+WMheaAgeS4uiBleGUg5omA5Zyo55uu5b2V44CCIiIiCiAgICBpZiBnZXRhdHRyKHN5cywgImZyb3plbiIsIEZhbHNlKToKICAgICAgICByZXR1cm4gUGF0aChzeXMuZXhlY3V0YWJsZSkucmVzb2x2ZSgpLnBhcmVudAogICAgcmV0dXJuIFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdCgoKZGVmIHNyY19yb290KCkgLT4gUGF0aDoKICAgICIiIui/lOWbnua6kOeggeebruW9leOAgiIiIgogICAgcmV0dXJuIFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCgoKZGVmIGJpbl9kaXIoKSAtPiBQYXRoOgogICAgIiIi6L+U5Zue5YaF572uIHBsYXRmb3JtLXRvb2xzIOebruW9leOAgiIiIgogICAgcmV0dXJuIGFwcF9yb290KCkgLyAiYmluIgoKCmRlZiBleGVjdXRhYmxlKG5hbWU6IHN0cikgLT4gUGF0aDoKICAgICIiIui/lOWbniBhZGIgLyBmYXN0Ym9vdCDlj6/miafooYzmlofku7bnu53lr7not6/lvoTvvIjoh6rliqjooaUgV2luZG93cyDlkI7nvIDvvInjgIIiIiIKICAgIHN1ZmZpeCA9ICIuZXhlIiBpZiBvcy5uYW1lID09ICJudCIgZWxzZSAiIgogICAgcmV0dXJuIGJpbl9kaXIoKSAvIGYie25hbWV9e3N1ZmZpeH0iCgoKZGVmIHVzZXJfZGF0YV9kaXIoKSAtPiBQYXRoOgogICAgIiIi6L+U5Zue5Y+v5YaZ55So5oi35pWw5o2u55uu5b2V44CCIiIiCiAgICBpZiBvcy5uYW1lID09ICJudCI6CiAgICAgICAgYmFzZSA9IG9zLmVudmlyb24uZ2V0KCJBUFBEQVRBIikgb3Igc3RyKFBhdGguaG9tZSgpIC8gIkFwcERhdGEiIC8gIlJvYW1pbmciKQogICAgICAgIHJldHVybiBQYXRoKGJhc2UpIC8gQVBQX05BTUUKICAgIHJldHVybiBQYXRoLmhvbWUoKSAvIGYiLntBUFBfTkFNRS5sb3dlcigpfSIKCgpkZWYgbG9nc19kaXIoKSAtPiBQYXRoOgogICAgcmV0dXJuIHVzZXJfZGF0YV9kaXIoKSAvICJsb2dzIgoKCmRlZiBiYWNrdXBzX2RpcigpIC0+IFBhdGg6CiAgICBjdXN0b20gPSBvcy5lbnZpcm9uLmdldCgiQUZUX0JBQ0tVUF9ESVIiKQogICAgcmV0dXJuIFBhdGgoY3VzdG9tKSBpZiBjdXN0b20gZWxzZSB1c2VyX2RhdGFfZGlyKCkgLyAiYmFja3VwcyIKCgpkZWYgY2hlY2twb2ludHNfZGlyKCkgLT4gUGF0aDoKICAgIHJldHVybiB1c2VyX2RhdGFfZGlyKCkgLyAiY2hlY2twb2ludHMiCgoKZGVmIGNvbmZpZ19wYXRoKCkgLT4gUGF0aDoKICAgIHJldHVybiB1c2VyX2RhdGFfZGlyKCkgLyAiY29uZmlnLmpzb24iCgoKZGVmIGRvY3NfZGlyKCkgLT4gUGF0aDoKICAgIHJldHVybiBhcHBfcm9vdCgpIC8gImRvY3MiCgoKZGVmIHJlc291cmNlX3BhdGgocmVsYXRpdmU6IHN0cikgLT4gUGF0aDoKICAgICIiIuiOt+WPlumaj+eoi+W6j+WIhuWPkeeahOi1hOa6kOi3r+W+hOOAgiIiIgogICAgcmV0dXJuIGFwcF9yb290KCkgLyByZWxhdGl2ZQoKCmRlZiBlbnN1cmVfZGlycygpIC0+IE5vbmU6CiAgICAiIiLnoa7kv53miYDmnInov5DooYzml7bnm67lvZXlrZjlnKjjgIIiIiIKICAgIGZvciBkaXJlY3RvcnkgaW4gKGxvZ3NfZGlyKCksIGJhY2t1cHNfZGlyKCksIGNoZWNrcG9pbnRzX2RpcigpLCBiaW5fZGlyKCkpOgogICAgICAgIGRpcmVjdG9yeS5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCg==
+"""路径解析工具。
+
+统一处理「开发运行」与 PyInstaller 单文件运行两种场景下的路径，
+避免刷机工具在不同目录中找不到 bin / 备份 / 日志。
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+from pathlib import Path
+
+APP_NAME = "AndroidFlashTool"
+
+
+def app_root() -> Path:
+    """返回程序根目录。开发态为项目根目录，打包态为 exe 所在目录。"""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parents[2]
+
+
+def src_root() -> Path:
+    """返回源码目录。"""
+    return Path(__file__).resolve().parents[1]
+
+
+def bin_dir() -> Path:
+    """返回内置 platform-tools 目录。"""
+    return app_root() / "bin"
+
+
+def executable(name: str) -> Path:
+    """返回 adb / fastboot 可执行文件绝对路径（自动补 Windows 后缀）。"""
+    suffix = ".exe" if os.name == "nt" else ""
+    return bin_dir() / f"{name}{suffix}"
+
+
+def user_data_dir() -> Path:
+    """返回可写用户数据目录。"""
+    if os.name == "nt":
+        base = os.environ.get("APPDATA") or str(Path.home() / "AppData" / "Roaming")
+        return Path(base) / APP_NAME
+    return Path.home() / f".{APP_NAME.lower()}"
+
+
+def logs_dir() -> Path:
+    return user_data_dir() / "logs"
+
+
+def backups_dir() -> Path:
+    custom = os.environ.get("AFT_BACKUP_DIR")
+    return Path(custom) if custom else user_data_dir() / "backups"
+
+
+def checkpoints_dir() -> Path:
+    return user_data_dir() / "checkpoints"
+
+
+def config_path() -> Path:
+    return user_data_dir() / "config.json"
+
+
+def docs_dir() -> Path:
+    return app_root() / "docs"
+
+
+def resource_path(relative: str) -> Path:
+    """获取随程序分发的资源路径。"""
+    return app_root() / relative
+
+
+def ensure_dirs() -> None:
+    """确保所有运行时目录存在。"""
+    for directory in (logs_dir(), backups_dir(), checkpoints_dir(), bin_dir()):
+        directory.mkdir(parents=True, exist_ok=True)
