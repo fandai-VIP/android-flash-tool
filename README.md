@@ -2,6 +2,8 @@
 
 中文 | [English](README_EN.md)
 
+> 📚 [快捷跳转目录 / Quick Navigation](INDEX.md) — 找不到主程序？点这里直达 `src/main.py` 和全部文档。
+
 > 基于官方 ADB / Fastboot 协议的 Windows 桌面端 Android 通用刷机工具。开源、无广告、稳定优先。
 
 > ## ⚠️ 免责声明
