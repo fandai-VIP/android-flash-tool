@@ -2,6 +2,8 @@
 
 [中文](README.md) | English
 
+> 📚 [Quick Navigation / 快捷跳转目录](INDEX.md) — Can't find the main program? Jump directly to `src/main.py` and all docs.
+
 > A general-purpose Windows desktop flashing utility for Android devices, built on the official ADB / Fastboot protocols. Open source, ad-free, stability first.
 
 > ## ⚠️ Disclaimer
